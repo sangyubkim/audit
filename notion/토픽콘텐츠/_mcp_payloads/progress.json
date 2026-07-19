@@ -1,0 +1,152 @@
+{
+  "created_se": [
+    {
+      "title": "7. 소프트웨어아키텍처",
+      "url": "https://app.notion.com/p/3a1d85114ad181e8a805e9a6d5991baa"
+    },
+    {
+      "title": "8. 성숙도모델(CMMI/SPICE/SP)",
+      "url": "https://app.notion.com/p/3a1d85114ad181a99431ea4b3de4d83c"
+    },
+    {
+      "title": "9. 객체지향개념",
+      "url": "https://app.notion.com/p/3a1d85114ad1818bb958fdddc51be212"
+    },
+    {
+      "title": "10. SDLC/개발프로세스",
+      "url": "https://app.notion.com/p/3a1d85114ad18165bae1ca361fd87725"
+    },
+    {
+      "title": "11. 검증·확인(V&V)",
+      "url": "https://app.notion.com/p/3a1d85114ad1811f8addec6fb52b759b"
+    },
+    {
+      "title": "12. 기능점수·비용산정",
+      "url": "https://app.notion.com/p/3a1d85114ad181b58d3ec74c36b62f09"
+    },
+    {
+      "title": "13. 요구공학/분석",
+      "url": "https://app.notion.com/p/3a1d85114ad181f5a112eeddd030ce05"
+    },
+    {
+      "title": "14. 형상·버전관리",
+      "url": "https://app.notion.com/p/3a1d85114ad1818fa755c9143ef450e1"
+    },
+    {
+      "title": "15. 유지보수",
+      "url": "https://app.notion.com/p/3a1d85114ad181a1a670f88202cb012e"
+    },
+    {
+      "title": "16. 구현·리팩토링·CASE",
+      "url": "https://app.notion.com/p/3a1d85114ad181538cf4c1adc01e2981"
+    }
+  ],
+  "pending_subjects": {
+    "시스템구조": [
+      {
+        "file": "half_sys_0.json",
+        "count": 5,
+        "bytes": 16286,
+        "titles": [
+          "103. 네트워크응용(DNS/웹/메일)",
+          "106. 서버·스토리지·백업",
+          "109. 웹·분산처리",
+          "110. 이동통신·IoT/USN",
+          "111. 시스템표준·TA/가이드"
+        ]
+      },
+      {
+        "file": "half_sys_1.json",
+        "count": 5,
+        "bytes": 16461,
+        "titles": [
+          "112. 운영체제·프로세스",
+          "113. AI·신기술(블록체인 등)",
+          "114. 입출력·버스",
+          "115. 벤치마크·용량산정",
+          "116. 정보시스템·프로그래밍환경"
+        ]
+      }
+    ],
+    "데이터베이스": [
+      {
+        "file": "half_db_0.json",
+        "count": 5,
+        "bytes": 17155,
+        "titles": [
+          "206. 관계대수·관계해석",
+          "208. 무결성·키·제약조건",
+          "209. DB기초·DBMS·스키마",
+          "210. 백업·회복·로그",
+          "211. 저장구조·해싱·파일"
+        ]
+      },
+      {
+        "file": "half_db_1.json",
+        "count": 5,
+        "bytes": 16120,
+        "titles": [
+          "212. PL/SQL·프로시저",
+          "213. DW·마이닝·정보검색",
+          "214. NoSQL·분산DB·빅데이터",
+          "215. DB보안·접근통제",
+          "216. 파티션·반정규화"
+        ]
+      }
+    ],
+    "보안": [
+      {
+        "file": "half_sec_0.json",
+        "count": 5,
+        "bytes": 15239,
+        "titles": [
+          "306. 사이버공격·DoS·악성코드",
+          "307. 인증(SSO/IAM/Kerberos)",
+          "308. 접근통제모델",
+          "310. 개인정보보호·법령",
+          "311. 개발보안·시큐어코딩"
+        ]
+      },
+      {
+        "file": "half_sec_1.json",
+        "count": 5,
+        "bytes": 14682,
+        "titles": [
+          "312. 시스템·OS보안",
+          "313. 클라우드·모바일보안",
+          "314. 무선네트워크보안",
+          "315. 위험관리·BCP/DRS",
+          "316. 포렌식·APT·침해대응"
+        ]
+      }
+    ],
+    "감리및사업관리": [
+      {
+        "file": "half_audit_0.json",
+        "count": 6,
+        "bytes": 22524,
+        "titles": [
+          "507. 프로젝트 생애주기",
+          "508. 팀/조직",
+          "509. 데이터품질/AI",
+          "510. 지식재산권",
+          "511. 감리대가산정",
+          "512. 애자일/반복개발"
+        ]
+      },
+      {
+        "file": "half_audit_1.json",
+        "count": 6,
+        "bytes": 21648,
+        "titles": [
+          "513. 일정단축기법",
+          "514. PMBOK/성과영역",
+          "515. 과업이행점검",
+          "516. 장애대응/운영",
+          "517. 정보시스템 운영성과",
+          "518. 기타/미분류"
+        ]
+      }
+    ]
+  }
+}

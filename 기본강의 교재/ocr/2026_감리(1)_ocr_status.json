@@ -1,0 +1,13 @@
+{
+  "source": "기본강의 교재\\2026_감리(1).pdf",
+  "method": "overlay_existing_ocr_txt+images",
+  "pages_total": 154,
+  "pages_ocrd": 154,
+  "success": true,
+  "notes": "Built searchable PDF from existing OCR txt + page images. dpi=160",
+  "txt": "기본강의 교재\\ocr\\2026_감리(1).txt",
+  "searchable_pdf": "기본강의 교재\\ocr\\2026_감리(1)_searchable.pdf",
+  "elapsed_sec": 151.2,
+  "finished_at": "2026-07-18T18:01:23.294556+00:00",
+  "hangul_chars": 87664
+}

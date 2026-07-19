@@ -1,0 +1,314 @@
+[
+  {
+    "page_id": "3a1d85114ad181e8a805e9a6d5991baa",
+    "title": "7. 소프트웨어아키텍처",
+    "subject": "소프트웨어공학",
+    "content_len": 1324
+  },
+  {
+    "page_id": "3a1d85114ad181a99431ea4b3de4d83c",
+    "title": "8. 성숙도모델(CMMI/SPICE/SP)",
+    "subject": "소프트웨어공학",
+    "content_len": 1683
+  },
+  {
+    "page_id": "3a1d85114ad1818bb958fdddc51be212",
+    "title": "9. 객체지향개념",
+    "subject": "소프트웨어공학",
+    "content_len": 1824
+  },
+  {
+    "page_id": "3a1d85114ad18165bae1ca361fd87725",
+    "title": "10. SDLC/개발프로세스",
+    "subject": "소프트웨어공학",
+    "content_len": 1902
+  },
+  {
+    "page_id": "3a1d85114ad1811f8addec6fb52b759b",
+    "title": "11. 검증·확인(V&V)",
+    "subject": "소프트웨어공학",
+    "content_len": 1356
+  },
+  {
+    "page_id": "3a1d85114ad181b58d3ec74c36b62f09",
+    "title": "12. 기능점수·비용산정",
+    "subject": "소프트웨어공학",
+    "content_len": 1776
+  },
+  {
+    "page_id": "3a1d85114ad181f5a112eeddd030ce05",
+    "title": "13. 요구공학/분석",
+    "subject": "소프트웨어공학",
+    "content_len": 1327
+  },
+  {
+    "page_id": "3a1d85114ad1818fa755c9143ef450e1",
+    "title": "14. 형상·버전관리",
+    "subject": "소프트웨어공학",
+    "content_len": 1789
+  },
+  {
+    "page_id": "3a1d85114ad181a1a670f88202cb012e",
+    "title": "15. 유지보수",
+    "subject": "소프트웨어공학",
+    "content_len": 1248
+  },
+  {
+    "page_id": "3a1d85114ad181538cf4c1adc01e2981",
+    "title": "16. 구현·리팩토링·CASE",
+    "subject": "소프트웨어공학",
+    "content_len": 2021
+  },
+  {
+    "page_id": "3a1d85114ad1811297daceb39beee025",
+    "title": "103. 네트워크응용(DNS/웹/메일)",
+    "subject": "시스템구조",
+    "content_len": 1913
+  },
+  {
+    "page_id": "3a1d85114ad181999f7fcafa91af4245",
+    "title": "106. 서버·스토리지·백업",
+    "subject": "시스템구조",
+    "content_len": 1202
+  },
+  {
+    "page_id": "3a1d85114ad18147aa1af33e3c460571",
+    "title": "109. 웹·분산처리",
+    "subject": "시스템구조",
+    "content_len": 1845
+  },
+  {
+    "page_id": "3a1d85114ad1816baa0af43b940627c3",
+    "title": "110. 이동통신·IoT/USN",
+    "subject": "시스템구조",
+    "content_len": 1673
+  },
+  {
+    "page_id": "3a1d85114ad181c3b380d0fb6322fca7",
+    "title": "111. 시스템표준·TA/가이드",
+    "subject": "시스템구조",
+    "content_len": 1524
+  },
+  {
+    "page_id": "3a1d85114ad1819db95cf142b009cb35",
+    "title": "112. 운영체제·프로세스",
+    "subject": "시스템구조",
+    "content_len": 1870
+  },
+  {
+    "page_id": "3a1d85114ad18153a6e6d26faed4d974",
+    "title": "113. AI·신기술(블록체인 등)",
+    "subject": "시스템구조",
+    "content_len": 1337
+  },
+  {
+    "page_id": "3a1d85114ad18100901feb4c015df884",
+    "title": "114. 입출력·버스",
+    "subject": "시스템구조",
+    "content_len": 1692
+  },
+  {
+    "page_id": "3a1d85114ad181179e41fb2e20c3bcb7",
+    "title": "115. 벤치마크·용량산정",
+    "subject": "시스템구조",
+    "content_len": 1585
+  },
+  {
+    "page_id": "3a1d85114ad181d6ac26dc6e6c4ceb6f",
+    "title": "116. 정보시스템·프로그래밍환경",
+    "subject": "시스템구조",
+    "content_len": 1392
+  },
+  {
+    "page_id": "3a1d85114ad181fda66fca97a0730ec6",
+    "title": "206. 관계대수·관계해석",
+    "subject": "데이터베이스",
+    "content_len": 1538
+  },
+  {
+    "page_id": "3a1d85114ad1818abc44e6393abf8420",
+    "title": "208. 무결성·키·제약조건",
+    "subject": "데이터베이스",
+    "content_len": 1951
+  },
+  {
+    "page_id": "3a1d85114ad181008ebcde2fa11e7551",
+    "title": "209. DB기초·DBMS·스키마",
+    "subject": "데이터베이스",
+    "content_len": 1734
+  },
+  {
+    "page_id": "3a1d85114ad1816ca791da5d66859406",
+    "title": "210. 백업·회복·로그",
+    "subject": "데이터베이스",
+    "content_len": 1500
+  },
+  {
+    "page_id": "3a1d85114ad18161bc5fe305f2b337b4",
+    "title": "211. 저장구조·해싱·파일",
+    "subject": "데이터베이스",
+    "content_len": 1737
+  },
+  {
+    "page_id": "3a1d85114ad18138b6b8d99e7c00c185",
+    "title": "212. PL/SQL·프로시저",
+    "subject": "데이터베이스",
+    "content_len": 1569
+  },
+  {
+    "page_id": "3a1d85114ad181d1aabed5ec2e01c991",
+    "title": "213. DW·마이닝·정보검색",
+    "subject": "데이터베이스",
+    "content_len": 1985
+  },
+  {
+    "page_id": "3a1d85114ad181c8b5aaf32d4e304854",
+    "title": "214. NoSQL·분산DB·빅데이터",
+    "subject": "데이터베이스",
+    "content_len": 1601
+  },
+  {
+    "page_id": "3a1d85114ad181f48f82ccb1db81fd98",
+    "title": "215. DB보안·접근통제",
+    "subject": "데이터베이스",
+    "content_len": 2022
+  },
+  {
+    "page_id": "3a1d85114ad18121b85ee97f03d1014e",
+    "title": "216. 파티션·반정규화",
+    "subject": "데이터베이스",
+    "content_len": 1298
+  },
+  {
+    "page_id": "3a1d85114ad181baaafad4c8279f2d1b",
+    "title": "306. 사이버공격·DoS·악성코드",
+    "subject": "보안",
+    "content_len": 1400
+  },
+  {
+    "page_id": "3a1d85114ad1815aafd7c0daf93b37ba",
+    "title": "307. 인증(SSO/IAM/Kerberos)",
+    "subject": "보안",
+    "content_len": 1333
+  },
+  {
+    "page_id": "3a1d85114ad181fc8462faa7bc5bdee1",
+    "title": "308. 접근통제모델",
+    "subject": "보안",
+    "content_len": 1407
+  },
+  {
+    "page_id": "3a1d85114ad1816590e9fba432d9857d",
+    "title": "310. 개인정보보호·법령",
+    "subject": "보안",
+    "content_len": 1415
+  },
+  {
+    "page_id": "3a1d85114ad181ac8fe6e4ea4919d8b0",
+    "title": "311. 개발보안·시큐어코딩",
+    "subject": "보안",
+    "content_len": 1133
+  },
+  {
+    "page_id": "3a1d85114ad181a2b4d5ec100626dbab",
+    "title": "312. 시스템·OS보안",
+    "subject": "보안",
+    "content_len": 1211
+  },
+  {
+    "page_id": "3a1d85114ad1818f922ec5a26af4c23f",
+    "title": "313. 클라우드·모바일보안",
+    "subject": "보안",
+    "content_len": 1352
+  },
+  {
+    "page_id": "3a1d85114ad181cc8f73c3e745594ba2",
+    "title": "314. 무선네트워크보안",
+    "subject": "보안",
+    "content_len": 1497
+  },
+  {
+    "page_id": "3a1d85114ad181108855f6fc90467fbe",
+    "title": "315. 위험관리·BCP/DRS",
+    "subject": "보안",
+    "content_len": 1289
+  },
+  {
+    "page_id": "3a1d85114ad181de9fd0e32efd9a575c",
+    "title": "316. 포렌식·APT·침해대응",
+    "subject": "보안",
+    "content_len": 1371
+  },
+  {
+    "page_id": "3a1d85114ad181a5b576f5f5a73797e4",
+    "title": "507. 프로젝트 생애주기",
+    "subject": "감리및사업관리",
+    "content_len": 2044
+  },
+  {
+    "page_id": "3a1d85114ad1817396f8fbdf5826eb9b",
+    "title": "508. 팀/조직",
+    "subject": "감리및사업관리",
+    "content_len": 1359
+  },
+  {
+    "page_id": "3a1d85114ad1815cab91fe01c2bd7cbf",
+    "title": "509. 데이터품질/AI",
+    "subject": "감리및사업관리",
+    "content_len": 1733
+  },
+  {
+    "page_id": "3a1d85114ad1812e84e0dd1b7e6c2734",
+    "title": "510. 지식재산권",
+    "subject": "감리및사업관리",
+    "content_len": 2615
+  },
+  {
+    "page_id": "3a1d85114ad181a7b145cae7b49ade9d",
+    "title": "511. 감리대가산정",
+    "subject": "감리및사업관리",
+    "content_len": 1760
+  },
+  {
+    "page_id": "3a1d85114ad181228a48fe65b2ff84e6",
+    "title": "512. 애자일/반복개발",
+    "subject": "감리및사업관리",
+    "content_len": 1483
+  },
+  {
+    "page_id": "3a1d85114ad1812db40df5aa5237a37b",
+    "title": "513. 일정단축기법",
+    "subject": "감리및사업관리",
+    "content_len": 1017
+  },
+  {
+    "page_id": "3a1d85114ad181eab0f1e00e8043996f",
+    "title": "514. PMBOK/성과영역",
+    "subject": "감리및사업관리",
+    "content_len": 1215
+  },
+  {
+    "page_id": "3a1d85114ad181fbab23deab1313a59a",
+    "title": "515. 과업이행점검",
+    "subject": "감리및사업관리",
+    "content_len": 1828
+  },
+  {
+    "page_id": "3a1d85114ad181358a44e0864c6b1657",
+    "title": "516. 장애대응/운영",
+    "subject": "감리및사업관리",
+    "content_len": 1023
+  },
+  {
+    "page_id": "3a1d85114ad18167b724cd90da3b7a55",
+    "title": "517. 정보시스템 운영성과",
+    "subject": "감리및사업관리",
+    "content_len": 2686
+  },
+  {
+    "page_id": "3a1d85114ad1819f9485e314cff898df",
+    "title": "518. 기타/미분류",
+    "subject": "감리및사업관리",
+    "content_len": 2728
+  }
+]

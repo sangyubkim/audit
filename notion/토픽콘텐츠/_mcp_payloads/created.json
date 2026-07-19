@@ -1,0 +1,34 @@
+[
+  {
+    "title": "7. 소프트웨어아키텍처",
+    "url": "https://app.notion.com/p/3a1d85114ad181e8a805e9a6d5991baa",
+    "id": "3a1d85114ad181e8a805e9a6d5991baa",
+    "subject": "소프트웨어공학",
+    "needs_full": true,
+    "src": "pages/se_00.json"
+  },
+  {
+    "title": "8. 성숙도모델(CMMI/SPICE/SP)",
+    "url": "https://app.notion.com/p/3a1d85114ad181a99431ea4b3de4d83c",
+    "id": "3a1d85114ad181a99431ea4b3de4d83c",
+    "subject": "소프트웨어공학",
+    "needs_full": true,
+    "src": "pages/se_01.json"
+  },
+  {
+    "title": "9. 객체지향개념",
+    "url": "https://app.notion.com/p/3a1d85114ad1818bb958fdddc51be212",
+    "id": "3a1d85114ad1818bb958fdddc51be212",
+    "subject": "소프트웨어공학",
+    "needs_full": true,
+    "src": "pages/se_02.json"
+  },
+  {
+    "title": "10. SDLC/개발프로세스",
+    "url": "https://app.notion.com/p/3a1d85114ad18165bae1ca361fd87725",
+    "id": "3a1d85114ad18165bae1ca361fd87725",
+    "subject": "소프트웨어공학",
+    "needs_full": true,
+    "src": "pages/se_03.json"
+  }
+]

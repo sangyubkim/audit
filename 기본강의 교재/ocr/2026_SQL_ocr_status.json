@@ -1,0 +1,14 @@
+{
+  "source": "기본강의 교재\\2026_SQL.pdf",
+  "method": "tesseract_cli_kor+eng_pdf+txt",
+  "pages_total": 158,
+  "pages_ocrd": 158,
+  "success": true,
+  "notes": "DPI=160, errors=0, pdf_text_layer_ok=True, pdf_only=False",
+  "txt": "기본강의 교재\\ocr\\2026_SQL.txt",
+  "searchable_pdf": "기본강의 교재\\ocr\\2026_SQL_searchable.pdf",
+  "elapsed_sec": 689.4,
+  "finished_at": "2026-07-18T18:07:22.243147+00:00",
+  "hangul_chars": 24797,
+  "page_errors": []
+}

@@ -1,0 +1,1 @@
+# OCR Status: 2023년(제23회) 정보시스템 감리사 필기시험 문제지.pdf\n\n- method: pymupdf_text_extract_quality_ok\n- pages: 22\n- success: True\n- notes: hangul_in_5k=2518\n

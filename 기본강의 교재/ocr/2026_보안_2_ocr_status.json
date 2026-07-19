@@ -1,0 +1,14 @@
+{
+  "source": "기본강의 교재\\2026_보안_2.pdf",
+  "method": "tesseract_cli_kor+eng_pdf+txt",
+  "pages_total": 122,
+  "pages_ocrd": 122,
+  "success": true,
+  "notes": "DPI=160, errors=0, pdf_text_layer_ok=True, pdf_only=False",
+  "txt": "기본강의 교재\\ocr\\2026_보안_2.txt",
+  "searchable_pdf": "기본강의 교재\\ocr\\2026_보안_2_searchable.pdf",
+  "elapsed_sec": 889.5,
+  "finished_at": "2026-07-18T18:22:11.788678+00:00",
+  "hangul_chars": 42447,
+  "page_errors": []
+}

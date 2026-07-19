@@ -1,0 +1,338 @@
+[
+  {
+    "file": "se_00.json",
+    "title": "11. 검증·확인(V&V)",
+    "subject": "소프트웨어공학",
+    "bytes": 2991,
+    "parent": "3a1d85114ad1814cb28bfe8320537ad4"
+  },
+  {
+    "file": "se_01.json",
+    "title": "12. 기능점수·비용산정",
+    "subject": "소프트웨어공학",
+    "bytes": 3382,
+    "parent": "3a1d85114ad1814cb28bfe8320537ad4"
+  },
+  {
+    "file": "se_02.json",
+    "title": "13. 요구공학/분석",
+    "subject": "소프트웨어공학",
+    "bytes": 2907,
+    "parent": "3a1d85114ad1814cb28bfe8320537ad4"
+  },
+  {
+    "file": "se_03.json",
+    "title": "14. 형상·버전관리",
+    "subject": "소프트웨어공학",
+    "bytes": 3720,
+    "parent": "3a1d85114ad1814cb28bfe8320537ad4"
+  },
+  {
+    "file": "se_04.json",
+    "title": "15. 유지보수",
+    "subject": "소프트웨어공학",
+    "bytes": 2786,
+    "parent": "3a1d85114ad1814cb28bfe8320537ad4"
+  },
+  {
+    "file": "se_05.json",
+    "title": "16. 구현·리팩토링·CASE",
+    "subject": "소프트웨어공학",
+    "bytes": 3430,
+    "parent": "3a1d85114ad1814cb28bfe8320537ad4"
+  },
+  {
+    "file": "sys_06.json",
+    "title": "103. 네트워크응용(DNS/웹/메일)",
+    "subject": "시스템구조",
+    "bytes": 4019,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_07.json",
+    "title": "106. 서버·스토리지·백업",
+    "subject": "시스템구조",
+    "bytes": 2492,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_08.json",
+    "title": "109. 웹·분산처리",
+    "subject": "시스템구조",
+    "bytes": 3661,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_09.json",
+    "title": "110. 이동통신·IoT/USN",
+    "subject": "시스템구조",
+    "bytes": 3146,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_10.json",
+    "title": "111. 시스템표준·TA/가이드",
+    "subject": "시스템구조",
+    "bytes": 3408,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_11.json",
+    "title": "112. 운영체제·프로세스",
+    "subject": "시스템구조",
+    "bytes": 4008,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_12.json",
+    "title": "113. AI·신기술(블록체인 등)",
+    "subject": "시스템구조",
+    "bytes": 2985,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_13.json",
+    "title": "114. 입출력·버스",
+    "subject": "시스템구조",
+    "bytes": 3630,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_14.json",
+    "title": "115. 벤치마크·용량산정",
+    "subject": "시스템구조",
+    "bytes": 3195,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "sys_15.json",
+    "title": "116. 정보시스템·프로그래밍환경",
+    "subject": "시스템구조",
+    "bytes": 3083,
+    "parent": "3a1d85114ad1811899b1fb77151ad7b0"
+  },
+  {
+    "file": "db_16.json",
+    "title": "206. 관계대수·관계해석",
+    "subject": "데이터베이스",
+    "bytes": 3099,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_17.json",
+    "title": "208. 무결성·키·제약조건",
+    "subject": "데이터베이스",
+    "bytes": 3856,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_18.json",
+    "title": "209. DB기초·DBMS·스키마",
+    "subject": "데이터베이스",
+    "bytes": 3708,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_19.json",
+    "title": "210. 백업·회복·로그",
+    "subject": "데이터베이스",
+    "bytes": 2976,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_20.json",
+    "title": "211. 저장구조·해싱·파일",
+    "subject": "데이터베이스",
+    "bytes": 3956,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_21.json",
+    "title": "212. PL/SQL·프로시저",
+    "subject": "데이터베이스",
+    "bytes": 3423,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_22.json",
+    "title": "213. DW·마이닝·정보검색",
+    "subject": "데이터베이스",
+    "bytes": 3918,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_23.json",
+    "title": "214. NoSQL·분산DB·빅데이터",
+    "subject": "데이터베이스",
+    "bytes": 3037,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_24.json",
+    "title": "215. DB보안·접근통제",
+    "subject": "데이터베이스",
+    "bytes": 3636,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "db_25.json",
+    "title": "216. 파티션·반정규화",
+    "subject": "데이터베이스",
+    "bytes": 2546,
+    "parent": "3a1d85114ad181dcae2cd31f7e7fcd81"
+  },
+  {
+    "file": "sec_26.json",
+    "title": "306. 사이버공격·DoS·악성코드",
+    "subject": "보안",
+    "bytes": 3382,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_27.json",
+    "title": "307. 인증(SSO/IAM/Kerberos)",
+    "subject": "보안",
+    "bytes": 2866,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_28.json",
+    "title": "308. 접근통제모델",
+    "subject": "보안",
+    "bytes": 3560,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_29.json",
+    "title": "310. 개인정보보호·법령",
+    "subject": "보안",
+    "bytes": 3508,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_30.json",
+    "title": "311. 개발보안·시큐어코딩",
+    "subject": "보안",
+    "bytes": 2363,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_31.json",
+    "title": "312. 시스템·OS보안",
+    "subject": "보안",
+    "bytes": 2915,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_32.json",
+    "title": "313. 클라우드·모바일보안",
+    "subject": "보안",
+    "bytes": 3282,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_33.json",
+    "title": "314. 무선네트워크보안",
+    "subject": "보안",
+    "bytes": 2998,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_34.json",
+    "title": "315. 위험관리·BCP/DRS",
+    "subject": "보안",
+    "bytes": 2815,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "sec_35.json",
+    "title": "316. 포렌식·APT·침해대응",
+    "subject": "보안",
+    "bytes": 3112,
+    "parent": "3a1d85114ad181ef8fb9d652a6aa4483"
+  },
+  {
+    "file": "audit_36.json",
+    "title": "507. 프로젝트 생애주기",
+    "subject": "감리및사업관리",
+    "bytes": 4181,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_37.json",
+    "title": "508. 팀/조직",
+    "subject": "감리및사업관리",
+    "bytes": 2928,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_38.json",
+    "title": "509. 데이터품질/AI",
+    "subject": "감리및사업관리",
+    "bytes": 3586,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_39.json",
+    "title": "510. 지식재산권",
+    "subject": "감리및사업관리",
+    "bytes": 5348,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_40.json",
+    "title": "511. 감리대가산정",
+    "subject": "감리및사업관리",
+    "bytes": 3723,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_41.json",
+    "title": "512. 애자일/반복개발",
+    "subject": "감리및사업관리",
+    "bytes": 3308,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_42.json",
+    "title": "513. 일정단축기법",
+    "subject": "감리및사업관리",
+    "bytes": 2128,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_43.json",
+    "title": "514. PMBOK/성과영역",
+    "subject": "감리및사업관리",
+    "bytes": 2736,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_44.json",
+    "title": "515. 과업이행점검",
+    "subject": "감리및사업관리",
+    "bytes": 3909,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_45.json",
+    "title": "516. 장애대응/운영",
+    "subject": "감리및사업관리",
+    "bytes": 2347,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_46.json",
+    "title": "517. 정보시스템 운영성과",
+    "subject": "감리및사업관리",
+    "bytes": 5506,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  },
+  {
+    "file": "audit_47.json",
+    "title": "518. 기타/미분류",
+    "subject": "감리및사업관리",
+    "bytes": 5572,
+    "parent": "3a1d85114ad1818d9f07db8476ff8204"
+  }
+]

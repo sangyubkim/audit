@@ -1,0 +1,15 @@
+# 대용량 PDF는 로컬 보관 (GitHub 권장 용량·100MB/파일 제한)
+*.pdf
+
+# OS / editor / Python
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Tesseract language data (재다운로드 가능)
+tools/tessdata/

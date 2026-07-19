@@ -1,0 +1,4220 @@
+
+
+===== PAGE 1 =====
+
+. 퇴 . 노
+
+x
+
+황 정 연 씀
+
+정 보 시 스 템 감 리 사 완 전 정 복
+
+ta Ese
+정 ㆍ 감 - ㆍ 완
+
+
+
+===== PAGE 2 =====
+
+
+
+===== PAGE 3 =====
+
+출 제 유 형
+
+합 계
+
+비 율
+
+(100%)
+
+SQL 기 본 문 법 ( 언 어 구 분 )
+
+20
+
+26%
+
+유 효 한 5 문장
+
+5%
+
+실 행 결 과 차 수 / 카 디 날 리
+
+10%
+
+SQL 2/0] 해 석
+
+23
+
+30%
+
+실 행 결 과 값
+
+17
+
+22%
+
+sQ.ird
+
+3%
+
+기 타 ( 삽 입 90[, SAsar 등 |
+
+4%
+
+합 계
+
+77
+
+100%
+
+
+
+===== PAGE 4 =====
+
+{헵| 늘 즐 질 솔 Ree ee Wer Wee 흐 흐 겨 라 사 3- Fe 8 i I III IT TT
+
+
+===== PAGE 5 =====
+
+1. 50Ｌ 기 본 (83)
+가 . SQL 개 요
+나 . 00Ｌ
+다 . DML
+라 . 00Ｌ
+마 . 검 색
+
+2. SQL # (P16)
+7}. JOIN
+나 . 집 합 연 산
+다 . Subquery
+라 . 검 색 문 분 석 법
+마 . +a 가 능 조 인 뷰 의 활 용
+
+3. 데 이 터 모 델 링 의 이해 (830)
+가 . 데 이 터 모 델 링 개 요
+나 . 개 념 데 이 터 모 델 링
+다 . 논 리 데 이 터 모 델 링
+라 . Be] 데 이 터 모 델 링
+
+
+===== PAGE 6 =====
+
+. 느 Th Re 효이 회 Wee Wee 되 Wee he Me Pe We Be ee ee ee ee ee I HH I HI 캐 메
+
+
+===== PAGE 7 =====
+
+1. 50Ｌ ㄴ 기 본
+
+가 . 59Ｌ 개 요
+
+1) SQLO|E! 무 엇 인 가 ?
+
+- 구 조 적 HL/0](Structured Query Language)
+— 데 이 터 베 이 스 APS 언어
+
+- 비 절 차 적 , 대 화 식 질 의 어
+
+2) 50Ｌ 의 특 징
+
+- DDL, DML, DCL 5 12 개 정 도 의 기 본 명 령 어로 구성
+
+- sare 가 아 니 라 하 나 의 프 로 그 '
+- 데 이 터 베 이 스 에 게 일 을 시 킬 수 있 는 유 일 한 수 단
+3 를 집 합 적 사 고 로 전 흰
+
+- 절 차형 사 고 :
+
+- 통 일 한 결 과 를 WE 처 리 경 로는 많 으 나 효 율 의 차 이는 큼
+
+SOLE 비 절 차 적 데 이 터 베 이 스 언 어 로 서 JAVA, C++ 과 같 은 절 차 적 인
+일 반 프 로 그 래 밍 언 어 와 는 차 이 가 있 습 니 다 . 집 합 적 인 사 고 가 필 요 하
+Of, 바 로 이 부 분 이 BS 개 발 자 들 이 SQLS 어 려 워 하 는 이유 중 의 하
+나 입 니 다 . CHES 일 반 개 발 자 들 이 SQL Ht 시 고 민 해 야 할 사 항 이
+개 발 자 의 현 주 소 입 니 다 .
+
+테 이 블 의 구 조 와 컬 럼 의 데 이 터 타 입 을 모 르 고 , 50( 을 작 성 한 다 .
+NULL 의 미 와 공 집 합 의 개 념 을 모 른 다 .
+
+NVL/ 158441Ｌ 함 수 를 남 발 한 다 .
+
+불 필 요 한 스 칼 라 서 브 쿼 리 , 함 수 를 남 발 한 다 .
+
+인 덱 스 의 역 할 을 이 해 하 지 못 한 다 .
+
+인 덱 스 사 이 즈 가 테 이 블 보 다 몇 배 크 다 .
+
+성 능 을 고 려 하 지 FD Dynamic 50. 을 작 성 한 다 .
+
+UNION ALLE 고 민 하 지 않 고 , UNIONS 사 용 한 다 .
+
+Multi Column IN List, Correlated Subquery Update, Rollup / Cube
+그 룹 8+, Rank / Dense Rank ALS 함 수 SB 활 용 해 짧 고 최 적 화
+된 SQLS 작 성 하 지 Sa, 50 문 장 을 복 잡 하 고 비 효 율 적 이 고 이 해 하
+기 힘 들 게 작 성 한 다 .
+
+실 행 계 획과 옵 티 마 이 저 의 역 할 에 관 심 이 없 다 . ( 튜 닝 출 발 점 )
+
+
+
+===== PAGE 8 =====
+
+we 디 . Wee Ree Wee 뢰 Wee Wee 리 히 겨 라 격 ee a He He ee I I I TT
+
+
+===== PAGE 9 =====
+
+나 . 00Ｌ ( 데 이 터 정 의 어 )
+- SCHEMA, DOMAIN, TABLE, VIEW, INDEX 등
+OBJECTS 생 성 하 거 나 변 경 또 는 삭 제할 때 사 용 하 는 언어
+- CREATE, ALTER, DROP, RENAME, TRUNCATE
+
+1) CREATE
+- 테 이블 생 성
+
+CREATE TABLE 테 이 블 명
+
+( { 열 이름 데 이 터 타 입 [NOT NULLI[DEFAULT 값 ] }
+
+[ [CONSTRAINT 제 약 이 름 ] PRIMARY KEY ( 열 이 름 ) ]
+{ [ [CONSTRAINT 제 약 이 름 ] UNIQUE(S_0]B) ] }
+
+{ [ [CONSTRAINT 제 약 이 름 ] FOREIGN KEY(S_0]) REFERENCES 참 조 테 이블 ]
+
+[ON DELETE 옵 션 ]
+[ON UPDATE 옵 션 ] }
+
+[ [CONSTRAINT 제 약 이 름 ] CHECK (EAA) ] ) ;
+
+※ 옵 션
+
+- NO ACTION : 참 조 무 결 성이 위 배 되 는 SP 참 조 되 고 WE 튜 플 의 삭 제 가 거 절
+- CASCADE : 참 조 하 고 있 는 튜 플 이 삭 제 될 때 이 튜 플 을 참 조 하 는 FSS 파 급 해 서 삭제 ”
+
+- SET NULL: 외 래 키 는 널 값 으 로 ASN
+- SET DEFAULT : 외 래 키 는 기 정 값 으 로 설 정
+※ { }: 반 복 을 의 미 , [ ] : 생 략 을 의 미 => 이 하 구 문 동 일 적 용
+
+니 다 . 따 라 서 , 밖뻗으 성 공 하 면 되 돌 릴 수 없 습 니 다 .
+
+- TRUNCATES 테 이 블 에 서 모 든 데 이 터 를 빠 르 게 삭 제 합 니 다 . 내 부 테
+이 블 의 데 이 터 를 삭 제 하 는 것 이 지 , 테 이블 자 체 를 삭 제 (2800) 하 는 것
+은 아 닙 니 다 . 이 HSS 보 통 순 차 적 인 COMMIT AAS 내 포 하 기 때
+문에 롤 백 되 지 않 습 니 다 . 0616 와 는 달 리 이 후 롤 백 을 위 한 로 그 가
+기 록 되 지 않 습 니 다 .
+
+- NULL 의 미 와 공 집 합 의 개 념 을 살 펴 보 겠 습 니 다 .
+
+- NULL S¥4(BLANK)O|L} 숫 자 0 과 는 전 혀 므매
+값 이 며 , 조 건
+과 도 다 릅 니 다 .
+
+= NULLS ‘OFA! 정 의 되 지 않 은 미 지 의 놔눌으보푸
+AM 데 이 터 를 입 력 하 지 못 하 는 경 우 ' 를 의 미 합 니
+다
+
+그 리 고 , 문 법 적 으 로 도 명 령 어 가 orl #0174 zt
+수 있 습 니 다 .
+- 오 라 클 인 BP, KS 참 조 SAS 제 약 조 건
+
+(CONSTRAINS 설 정 하 면 기 본 적 으 로 NO
+ACTION 옵 션 으 로 구 동 됩 니 다 . 따 라 서 , 삭제 시 참
+조 되 는 튜 플 이 있 다면 삭 제 가 되 지 않 습 니 다 . 참
+DE 오 라 클 에 서는 551 DEFAULT 옵 션 은 아 직 지
+원 하 지 않 습 니 다 .
+
+
+
+===== PAGE 10 =====
+
+이 Nee ee Ree Wee Wer Cee Wee Dee Wer Wer 9며 ee Toe ee en ee I I I
+
+
+===== PAGE 11 =====
+
+ex) [CREATE TABLE 부 서
+( 부 서 번 호 INTEGER NOT NULL,
+부 서 이름 CHAR(20) NULL,
+PRIMARY KEY ( 부 서 번 호 ) ) ;
+
+CREATE TABLE 직 원
+
+( 직 원 번 호 INTEGER NOT NULL,
+이름 _ CHAR(20) NULL,
+성 별 CHAR(2) 4 니 Ｌ 아 160( 성 별 IN (' 남 '/ 여 '),
+부 서 번 호 INTEGER NULL,
+
+입 사 일 CHAR(8) NULL CHECK(2IAF2! >= '20010101'),
+
+CONSTRAINT 0 직 원 PRIMARY KEY ( 직 원 번 호 ),
+
+FOREIGN KEY ( 부 서 번 호 ) REFERENCES 부 서 ( 부 서 번 호 )
+ON DELETE CASCADE ) ;
+
+CREATE TABLE 부 양 가 족
+
+( 직 원 번 호 INTEGER NOT NULL,
+이름 _ CHAR(20) NOT NULL,
+성 별 CHAR(2)_ NULL);
+
+- 인 덱 스 생 성
+
+CREATE [UNIQUE] INDEX 인 덱 스 명
+ON 테 이블 명 ( { 열 _ 이름 [456 | DESC] } )
+[CLUSTER] ;
+
+CREATE UNIQUE INDEX 부 서 1001
+ON 부 서 ( 부 서 이 름 ASQ) ;
+
+CREATE INDEX 직 원 10%01 ON 직 원 ( 이 름 ) ;
+CREATE INDEX 직 원 |0×02 ON 직 원 ( 부 서 번 호 ) ;
+
+CREATE UNIQUE INDEX 부 양 가 족
+ON 부 양 가 족 ( 직 원 번 호 0656, 이 름 ) ;
+
+예 제 문 에 서 3 개 테 이블 중 직 원 과 부 서 테 이 블 을 표 현 하 면 다 음 과 같
+습 니 다 .
+
+직 부 서
+직 원 번 호 | 이름 ㅣ 성 별 | 부 서 번 호 | 입 사 일 || 부 서 번 호 부 서 이름
+1001 _ | 박 동 호 | 남 1 |20090201 1 총 무 부
+1002 | 이 수 아 | 여 ｜ 1 _ |20110915 2 기 획 부
+1003 | 강 승 희 | 남 2 _ |20110301 3 자 재 부
+1004 | 김 민 지 | 여 2 . |20121201 4 영 업 부
+
+기 본 적 으 로 기 본 키 (), 외 래 키 (『(0) 제 약 조 건이 설 정 되 어 있 습 니 다 . 외
+래 키 제 약 조 건 에 서는 DELETE 옵 션 으 로 CASCADES 정 의 하 여 상 위
+테 이블 삭제 시 함 께 삭 제 되 도록 설 정 하 였 습 니 다 .
+
+예 를 들 어 , “DELETE FROM 부 서 WHERE 부 서 번 호 = 2;” 문 장 을 실
+행 하 면 [ 부 서 ] 테 이 블 의 두 번 째 행 (40\\/) 이 삭 제 되 면 서 [ 직 원 ] 테 이블
+의 부 서 번 호 가 2인 세 번 째 , 네 번 째 행 도 함 께 삭 제 됩 니 다 .
+
+ASCE 대상 AUS 오 름 차 순 으 로 , DESCE 내 림 차 순 으 로 YAS 생
+성 합 니 다 . 생 략 가 능 하 며 , 기 본 값 은 &5< 입 니 다 .
+
+CLUSTER 옵 션 은
+게 묶 어 저 장 합 니 다 . 인 덱 스는 하 나 의 기 본 테 이블 위 에 여 러 개 를 만
+들 수 있 지만 (.05168 가 명 시 된 인 덱 스는 하 나 밖 에 만 들 수 없 습 니
+
+다 .
+
+참 고 로 오 라 클 에 서는 ([05168 객 체 를
+를 생 성 할 수 있 습 니 다 . 예 를 들 면 다 음 과 같 습 니 다 .
+
+예 제 )
+
+CREATE CLUSTER 직 원 .[45168 ( 부 서 번 호 INTEGER) ;
+
+CREATE INDEX 직 원 <(10576810%01 ON CLUSTER 4] @_CLUSTER ;
+
+앞 에 서 생 성 한 3 개 테 이 블 들 에 대 한 인 덱 스 생 성 예 제 입 니 다 .
+오 라 클 인 BS, Pk 제 약 조 건 을 설 정 하 면 자 동 으 로 UNIQUE INDEX}
+생 성이 됩 니 다 .
+
+
+
+===== PAGE 12 =====
+
+me Nee 디으 eee Wee Mee 펀 Wee Bee Wee Bee 96 겨 새 Be Te te he ee I I I IT TT
+
+
+===== PAGE 13 =====
+
+CREATE VIEW 뷰 명 [ ( 열 _ 이 름 … ) ]
+AS SELECT 문
+[ WITH CHECK OPTION ] ;
+
+CREATE VIEW 직 원 뷰
+AS SELECT 직 원 번 호 , 이 름 , 부 서 번 호 , 성 별
+FROM 직 원
+WHERE 부 서 번 호 = '1"
+WITH CHECK OPTION ;
+
+CREATE VIEW 직 원 수 뷰 ( 부 서 번 호 , 직 원 수 )
+AS SELECT 부 서 번 호 , COUNT(*)
+FROM 직 원
+GROUP BY 부 서 번 호 ;
+
+CREATE VIEW 부 양 가 족 뷰
+AS SELECT ㅅ . 이 름 AS 직 원 명
+, 8. 이 름 AS 부 양 가 족 명
+, 8. 성 별
+FROM 직 원 A, 부 양 가 족 8
+WHERE ㅅ . 직 원 번 호 = 8. 직 원 번 호
+AND ㅅ . 입 사 일 >= '20110101' ;
+
+※ Materialized VIEW(A! al3t 뷰 )
+- 뷰 결 과 를 물 리 적 인 테 이 블 로 저장
+- 질 의 처 리 성 능 향 상
+
+뷰 (164/) 는 기 본 적 으 로 다 른 테 이 블 로 부 터 유 도 된 가 상 G10] S(virtual
+table) BUCH He 물 리 적 인 테 이 블 로 구 현 되 어 있 지 않 지 만 , 데 이 터
+검 색 시 기 본 테 이 블 과 동 일 하 게 사 용 됩 니 다 .
+
+AS SELECT BE 일 반 검 색 문 과 같 지 만 , 표 준 50[ 에 서는 UNION 이 나
+ORDER BY 를 사 용 할 수 없 습 니 다 . 그 런 데 , 081/5 에 따 라 서 뷰 에
+ORDER BY SS 허 용 하 는 경 우 가 있 는 데 참 고 로 오 라 클이 그 렇 습 니 다 .
+WITH CHECK OPTION 옵 션 은 INSERT/UPDATE 연 산 을 실 행 할 때 뷰
+정 의 조 건 을 위 반 하 면 실 행 이 거 부 되 는 역 할 을 합 니 다 .
+
+이 러 한 뷰 사 용 의 장 단 점 을 살 펴 보 면 다 음 과 같 습 니 다 .
+
+BA: @ 논 리 적 독 립성 AS, @ 데 이 터 접근 제 어 로 보 안성 제 공 , @
+사 용 자 의 데 이 터 관 리 를 용 이 하 게 함 , @) 뷰 로 SOLES 간 단 하 게 함 ,
+
+© FA 사 용 자 의 상 이 한 응 용 이 나 요 구 지 원
+
+단 점 : @ 뷰 정 의 를 WAS 수 없 음 (281/5 에 따 라 허 용 하 는 경 우 있
+
+음 ), ) 삽 입 , AA, 갱 신 연 산 에 BE 제 한 을 가 짐 ( 이 론 적 으 로 변 경 이
+
+뷰 연 산 제 약 사 항 에 프괄흐밖 뒤 에 서 설 명 할 수 정 가 능 밖으밖쁘 활
+용 에 서 자 세 히 다 루 겠 습 니 다 .
+
+앞 에 서 생 성 한 374 테 이 블 들 에 대 한 뷰 생 성 예 제 입 니 다 .
+WITH CHECK OPTION 을 사 용 한 첫 번 째 예 제 에 서 다 음 과 AS 50Ｌ
+문 을 실 행 하 면 에 러 가 발 생 합 니 다 .
+
+UPDATE 직 원 뷰
+SET 부 서 번 호 = '2'
+WHERE 성 별 = ' 남 ' ;
+
+=> SQL 에 러 발 생
+
+
+
+===== PAGE 14 =====
+
+느 회 되 으 최이 된 이 뢰 지 죄라 eel
+
+
+===== PAGE 15 =====
+
+2) ALTER
+- 기 존 테 이블 변 경
+
+ALTER TABLE 테 이블 명 ADD 열 이름 데 이 터 타 입 ;
+ALTER TABLE 테 이블 명 ALTER 열 이름 581 DEFAULT 값 ;
+ALTER TABLE 테 이블 명 DROP &_0| CASCADE ;
+
+- CASCADES 해 당 열 을 참 조 하 는 뷰 정 의 나 제 약 조 건 도 함 께 삭 제 합 니
+다
+
+ALTER TABLE 직 원 ADD 연 봉 NUMBER(13) NULL ;
+
+- DBMSO] 따 라 명 령 어 문 법 과 옵 션 이 약 간 씩 다 를
+수 있 습 니 다 .
+
+- 테 이 블 에 Chet Bal 주 가 , AS, 삭제 뿐 만 아 니 라
+제 약 조 건 도 주 가 , 삭 제 가 가 능 합 니 다 .
+
+ALTER TABLE 직 원 DROP ( 성 별 ) ;
+
+ALTER TABLE 부 양 가 족 ADD PRIMARY KEY ( 직 원 번 호 , 이 름 ) ;
+
+ALTER TABLE 부 양 가 족 400 FOREIGN KEY ( 직 원 번 호 ) REFERENCES 직 원 ( 직 원 번 호 )
+ON DELETE SET NULL ;
+
+3) DROP
+- SCHEMA, DOMAIN, TABLE, VIEW, INDEX 제거
+
+우 기 본 적 으 로 865110 옵 션 으 로 동 작 하 므 로 참 조 무결
+성 제 약 조 건이 설 정 된 테 이 블 이 참 조 중 이면 삭 제 되 지 않 습 니 다 .
+
+DROP SCHEMA *7|0t_& [CASCADE | RESTRICT] ;
+DROP DOMAIN 도 메인 명 [CASCADE | RESTRICT] ;
+DROP TABLE 테 이블 명 [CASCADE | RESTRICT] ;
+
+DROP VIEW 뷰 명 [CASCADE | RESTRICT] ;
+
+DROP INDEX 인 덱 스 명 ;
+
+※ RESTRICT : 삭 제할 요 소 가 BA 중 이면 삭 제 되 지 SS
+※ CASCADE : 삭 제할 요 소 가 HE 중 이 더 라 도 삭 제됨
+
+
+
+===== PAGE 16 =====
+
+
+
+===== PAGE 17 =====
+
+<i:
+7 65 114
+
+다 . DML ( 데 이 터 조 작 어 )
+- 사 용 자 나 SS 프 로 그 램이 질 의 어 를 통 하 여 DATAS 삽 입 ,
+
+변 경 , 삭 제 , 검 색 할 때 사 용 하 는 언어
+- INSERT, UPDATE, DELETE, SELECT
+
+1) INSERT
+- 테 이 블 에 BS 삽 입
+
+INSERT
+INTO 테 이블 [ ( 열 이 름 … ) ]
+VALUES ( 열 값 리 스 트 ) ;
+
+INSERT INTO 직 원 ( 직 원 번 호 , 이 름 , 부 서 번 호 ) VALUES (1005, ' 이 길 동 ', 4) ;
+
+INSERT INTO 직 원 VALUES (1006/' 홍 길 동 ', 2, '20010101', 10000000);
+
+- 부 속 질 의 문 을 이 용 한 행 삽 입
+
+INSERT
+
+INTO 테 이블 [( S08...) ]
+SELECT 문 ;
+
+INSERT INTO 직 원 SELECT 직 원 번 호 , 이 름 , 부 서 번 호 , 연 봉 FROM
+
+직 원 ㅠ 60 ;
+
+
+
+===== PAGE 18 =====
+
+
+
+===== PAGE 19 =====
+
+2) UPDATE
+
+- 기 존 레 코드 컬 럼 값 을 갱 신
+
+UPDATE 테 이블
+SET { 열 이 름 = 변 경 _ 내 용 }
+
+[WHERE 조 건] ;
+
+UPDATE 직 원 A
+SET 연 봉 = (CASE WHEN 연 봉 15 NULL
+
+THEN 10000000
+
+ELSE 1 * 1.05 END)
+WHERE EXISTS ( SELECT ' '
+FROM 부 서 8
+WHERE ㅅ ^. 부 서 번 호 = 8. 부 서 번 호
+AND 부 서 이름 = ' 기 획 부 ' ) ;
+
+3) DELETE
+- 테 이블 행 을 삭
+
+DELETE FROM 테 이블 [ WHERE 조 건 ] ;
+
+DELETE FROM 직 원
+WHERE 부 서 번 호 = (SELECT 부 서 번 호
+
+FROM 직 원
+WHERE 이름 = ' 김 민 지 ')
+AND 연 봉 10000000 ;
+
+- 예 제 테 이 블 이 다 음 과 같 을 때 쿼 리 실 행 결 과 값 을 살 펴 보 도록 하 겠 습
+니 다 .
+
+직 원 부 서
+직 원 번 호 | 이름 ㅣ 부 서 번 호 | 입 사 일 ㅣ 연 봉 ㅣ | 부 서 번 호 | 부 서 이 름 |
+1001 | 박 동 호 | _ 1 20090201 1 총 무 부
+1002 ㅣ 이 수 아 1 20110915 ㄴ
+1003 | 강 승 희 2 20110301 2 기 획 부
+1004 | 김 민 지 2 20121201 3 자 재 부
+1005 ｜ 이 길 동 | _ 4 4 업 부
+1006 | ㅣ 홍 길 동 | _ 2 20010101 |10000000. sae
+- UPDATE OAL ES 실 행 한 결 과 [ 직 원 ] 테 이 블 은 다 음 과 같 습 니 다 .
+직 원
+직 원 번 호 | 이름 ㅣ 부 서 번 호 | 입 사 일 연 봉
+1001 | 박 동 호 1 20090201
+1002 | 이 수 아 | _ 1 | 20110915.
+1003 | 강 승 희 | _2 _ | 20110301 | 10000000]
+1004 | 김 민 지 ㅣ _2 _ | 20121201 | 10000000]
+1005 [ozs] _ 4
+1006 [#25 [ _2 _ | 20010101 [10500000]
+
+- 앞 서 UPDATE 예 제 문 에 이어 06676 예 제 문 을 실 행 한 Bap [ 직 원 ] 테
+이 블 은 다 음 과 같 습 니 다 .
+
+직 원
+직 원 번 호 | 이름 ｜ 부 서 번 호 | 입 사 일 연 봉
+1001 |｜ 박 동 호 | _1 [20090201
+1002 ｜ 이 수 아 | .1 |20110915
+1003 ｜ 강 승 희 | _2 _ |20110301| 10000000)
+1004 민 지 | _2 _ |20121201| 10000000]
+1005 ㅣ 이 길 동 ㅣ | _ 4
+
+
+
+===== PAGE 20 =====
+
+
+
+===== PAGE 21 =====
+
+4) SELECT
+- 데 이 터 를 검 색
+
+SELECT [ALL | DISTINCT] { 열 이 름 ( 검 색 CHA [ALIAS23] }
+FORM 테 이블 이름
+
+[WHERE 조 건]
+168040 BY 열 이름 [HAVING 조 건] ]
+
+[ORDER BY 열 이름 [&45< | DESC] ] ;
+
+※ SELECT 문장 실 행 순 서
+- 5. SELECT column(s)
+-1.FROM Table(s)
+
+ALL | DISTINCT : 검 색 결 과 레 코 드 의 SSS 허 용 (4 ㄴ ㄴ - 생 략 가 능 ) 하
+거 나 허 용 하 지 않 는 ( 미 51407) SF 사 용 합 니 다 .
+
+ALIASS : 컬 럼 명 에 별 명 을 지 정 합 니 다 . 문 자 스 트 링 , 산 술 식 등 비 교
+적 긴 내 용 의 항 목 에 ASS 지 어 주어 편 리 하 게 사 용 할 수 있 습 니 다 .
+“AS BS" 형 식 이 며 , 여 기 서 ASE 생 략 가 능 합 니 다 .
+
+HAVING : 그 룹 에 대 한 조 건 , GROUP BY 절 과 함 께 사 용 합 니 다 .
+BE OA] BOE : % ㅡ 하 나 이 상 의 문 자 , _ ㅡ 단 일 Bat
+
+※ 부 분 매 치 질 의 문 에 서는 '=' HA! LIKES 사 용 합 니 다 .
+‘A(NULL)% 비 교 시 는 '=' ( 또 는 <>) 대 신 15 (EE IS \07) 을 AS
+합 니 다 .
+
+- 2. [WHERE condition(s)]
+- 3. [GROUP BY column(s]
+- 4. [HAVING condition(s)]
+- 6. [ORDER BY column(s)] ;
+
+SELECT BSOQ| SS ENS 이 해 하 면 옵 티 마 이 저 가 검 색 PSS
+해 석 ( 파 싱 ) 하 고 실 행 계 획 을 만 드 는 지 알 수 있 습 니 다 .
+
+wa] 대상 테 이 블 을 S2SLICh (FROM)
+
+Sa) 대상 데 이 터 가 아 닌 것 은 제 거 합 니 다 . (WHERE)
+
+행 들 을 그 룹 핑 기 준 으 로 소 그 룹 화 SUC. (GROuP By)
+그 룹 핑된 값 의 조 건 에 맞 는 것 만 을 출 력 합 니 다 . (HAVING)
+데 이 터 값 을 출 력 / 계 산 합 니 다 . (566 ㄷ )
+
+데 이 터 를 정 렬 (5081) 합 니 다 . (ORDER BY)
+
+은 번 즌 8 po =
+
+이 BME DBMS 옵 티 마 이 저 가 SQL 문장 에 러 를 점 검 하 는 순 서 이 기
+도 합 니 다 .
+
+GROUP BY 절 을 사 용 하 면 그 룹 핑 기 준 에 사 용 된 컬 럼과 집 계 함 수 에
+사 용 될 수 있 는 데 이 터 컬 럼 들 의 집 합 을 새 로 만 드 는 데 , 개 별 데 이 터
+는 필 요 없 으 므 로 저 장 하 지 않 습 니 다 .
+
+이 때 , GROUP BY 이 후 수 행 절인 SELECT 절 이 나 ORDER BY 절 에 서 개
+별 데 이 터 를 사 용 하 는 경 우 에 러 가 발 생 합 니 다 .
+
+-10-
+
+
+
+===== PAGE 22 =====
+
+느 = =, =, oe 퇴 ee ei te teenie
+
+
+===== PAGE 23 =====
+
+라 . DCL ( 데 이 터 제 어 어 )
+
+- 데 이 터 의 보 안 , FAY, 회 복 , 병 행 수 행 제 어 SS 정 의 할 때
+사 용 하 는 언어
+
+- COMMIT, ROLLBACK, GRANT, REVOKE
+
+1) GRANT
+- 사 용 자 에 게 데 이 터 베 이 스 사 용 권 한 부 여
+
+GRANT 권 한 ON 데 이 터 객 체 TO 사 용 자
+[WITH GRANT OPTION] ;
+
+※ 권 한 : {SELECT | INSERT | UPDATE | DELETE | ALL}
+
+©X) | pga : GRANT INSERT, DELETE ON 직 원 TO U1;
+
+DBA : GRANT SELECT ON 4}! TO U2 WITH GRANT OPTION ;
+
+U2 : GRANT SELECT ON 직 원 10 43 ;
+
+2) REVOKE
+— 사 용 자 의 데 이 터 베 이 스 ALS 권 한 취 소
+
+REVOKE [GRANT OPTION FOR] 권 한 ON 데 이 터 객 체
+FROM 사 용 자 [CASCADE , RESTRICT] ;
+
+DBA : REVOKE SELECT ON 직 원 FROM U2 CASCADE ;
+
+<
+
+SQLE 특 정 데 이 터 와 ANS 특 정 사 용 자 만 이 ABS 수 있 게 권 한
+부 여 를 명 세 할 수 있 는 명 령 문 을 제 공 합 니 다 .
+
+DBMS7t AS 설 치 되 면 SE 자 원 에 대 한 접근 권 한 을 갖 는 084^ 권 한
+이 주 어 지 는 데 , DBAS 다 른 사 용 자 에 게 권 한 일 부 를 부 여 할 수 WS
+니 다 .
+
+또 한 , 테 이 블 을 만 든 생 성 자 만 그 테 이 블 에 대 한 ME 권 한 을 갖 는 게
+
+보 통 인 데 , 이 생 성 자 는 권 한 일 부 를 CE 사 용 자 에 게 궤요뻬 수 있 습
+
+WITH GRANT OPTIONE 사 용 하 여 ASS 부 여 하 게 되 면 권 한 을 부
+여 받 는 사 용 자 도 해 당 권 한 을 다 른 사 용 자 에 게 부 여 할 수 있 습 니 다 .
+예 제 와 같 이 권 한 부 여 가 실 행 되 면 DBAE 02 에 게 직 원 테 이 블 에 대
+한 검 색 권 한 을 부 여 하 면 서 다 른 사 용 자 에 게 도 권 한 을 부 여 할 수 있 게
+해 줍 니 다 . 따 라 서 , 세 번 째 예 제 처 럼 42 는 03 에 게 직 원 테 이 블 에 대 한
+검 색 권 한 을 부 여 할 수 있 습 니 다 .
+
+St, 오 라 클 에 서는 INSERT, UPDATE! 대 하 여 컬 럼 단 위 권 한 부 여 도
+가 능 하 게 해 줍 니 다 .
+
+예 를 들 어 , 직 원 테 이 블 의 AS AA UPDATE ASS 부 여 한 다면 다
+음 과 같 습 니 다 .
+
+GRANT UPDATE ( 연 봉 ) ON 직 원 10 41 ;
+
+08 ㅅ 가 12 에 게 부 여 한 권 한 을 회 수 합 니 다 . CASCADE) 따 라 자 동 적
+으 로 파 급 되 어 취 소 됩 니 다 . 즉 , 이 취 소 된 권 한 을 기 초 로 42 가 43 에 게
+부 여 한 권 한 은 자 동 으 로 취 소 되 는 것 입 니 다 .
+
+만 일 GRANT OPTION 606 가 사 용 되 면 접근 권 한 을 취 소 하 는 것 이
+아 니 라 다 른 사 용 자 에 게 권 한 을 부 여 할 수 있 게 한 권 한 자 체 를 취 소
+하 려 는 것 입 니 다 .
+
+
+
+===== PAGE 24 =====
+
+바 Ne Were Were 퓨이 페 Ree 래대 eee 레 래대 ere Rare Ree ere a ee a ae
+
+
+===== PAGE 25 =====
+
+마 . 검 색 (Query)
+
+|
+1) 연 산 자 의 종 류 |
+. 구 분 연 산 자 설 명
+산 술 항 목 간 의 더 하 기 , 빼 기 , 곱 하 기 ,
++,-.%,/
+연 산 자 나 누 기
+= 같 다
+< ~ 보 다 작 다
+비 교 > ~ 보 다 크다
+연 산 자 <= ~ 보 다 작 거 나 같 다
+= ~ 보 다 크 거 나 같 다 |
+<> 또 는 != 같 지 않 다 <IN 연 산 자 사 용 법 >
+ㅠ 2b 포 함 2 25] 함
+AnD 논 리 곱 값 의 포 함 여 부 로 데 이 터 를 추 출 하 고 자 할 때 사 용
+논 리 논 리 합 1) IN ALS (OR 해 석 )
+연 산 자 OR 논 SELECT * FROM TAB WHERE COL IN (‘A’, 'B’);
+보는 ax => SELECT * FROM TAB WHERE COL = ‘A’ OR COL = '
+NOT 부 정
+비 교 문 자 열 괴 턴이 일 치 하 면
+LIKE ' 비 교 문 자 열 " Le 룬 자 영과 패 본이 월 치 하 2) NOT IN 사 용 (AND 해 석 )
+된 다 (%, _ 사 용 ) SELECT * FROM TAB WHERE COL NOT IN (‘A’, ‘B’);
+=> SELECT * FROM TAB WHERE COL <> ‘A’ AND COL <> 'B';
+BETWEEN a AND 6 | 일 정 범 위 사 이
+sa 리 스 트 ( 조 건 식 ) 에 있 는 값 중 어 ( 주 의 ) 리 스 트 ( 조 건 식 ) 에 NULL 값 이 포 함 될 BS
+malas, ee 으 1) 10 사 용 : NULL 값 은 비 교 되 지 않 으 므 로 제 외 됨
+연 산 자 느 하 나 라 도 일 치 하 면 된다 = Off) IN (1, 3, NULL) -> NULL 값 은 제 외 하 고 IN (1, 3) 조 건 만 검 색
+NULL 값 인 경 우 ( 부 정 형 : 15
+IS NULL NOT NULL 2) NOT IN 사 용 : 다 른 조 건과 비 교 되 지 SHE “COL <> NULL" 조 건 이
+OT NULL) ANDE 연 결 되 어 항 상 거 짓 이 반 환 됨 ( 공 집 합 )
+EXISTS ( 검 색 문 ) | 검 색 문 의 결 과 가 존 재 하 는 경 우 - 예 ) NOT IN (1, 3, NULL) -> SS SAS 반 환
+
+
+
+===== PAGE 26 =====
+
+we 퇴 뢰 르 뢰 뢰 he Ree 차 Bre 겨 겨 Bee ee Ree ee Re Be Thr
+
+
+===== PAGE 27 =====
+
+2) 6456
+- 조 건 을 표 현 할 때 사 용
+CASE { WHEN 조 건 THEN 조 건이 참 인 경 우 반 환 값 }
+
+[ELSE 조 건이 거 짓 인 BS 반 환 값 ]
+END
+
+©X) | CASE WHEN 연 봉 < 10000000 THEN 연 봉 * 0.08
+WHEN 연 봉 < 20000000 THEN 연 봉 *0.1
+WHEN 연 봉 < 30000000 THEN 연 봉 * 0.12
+ELSE 연 봉 * 0.15
+
+END
+
+3) 집 계 함 수
+
+- 여 러 행 들 의 그 룹이 모 여 서 TES 하 나 의 결 과 리 턴
+- SELECT 절 , HAVING 절 , 08068 BY 절 에 사 용 가 능
+
+(1) 집 계 함 수 의 종 류
+
+- CASEZS 다 양 한 조 건 에 따 라 참 과 거 짓 에 대 한 반 환 값 을 자 유 롭 게
+표 현 하 게 해 주 는 유 용 한 명 령 어 입 니 다 . 하 지 만 , 주 의 해 야 할 사 항 은
+하 나 의 CASE Ol] WHENO| 반 복 해 서 나 오 는 BP, WHENS ‘ELSE IF’
+
+의 미 로 해 석 해 야 한 다 는 것 입 니 다 .
+
+- 즉 , 예 제 문 과 같 은 CASERS 다 음 과 ZO] 해 석이 됩 니 다 .
+
+- IF 연 봉 < 10000000 THEN 연 봉 * 0.08
+ELSE IF 연 봉 < 20000000 THEN 연 봉 *0.1
+ELSE IF 연 봉 < 30000000 THEN 연 봉 * 0.12
+ELSE 연 봉 *0.15
+END
+
+- 따 라 서 , 만 약
+는 것 입 니 다 .
+
+- 시 Ｌ: ㅁ 603 옵 션 이 므 로 생 략 가 능 합 니 다 .
+
+- DISTINCT: 같 은 값 을 하 나 의 데 이 터 로 간 주 할
+ASE 옵 션 입 니 다 . 즉 , 중 복 을 제 거 하 는
+옵 션 입 니 다 .
+
+- 예 제 ) [ 직 원 ] 테 이 블 이 다 음 과 같 을 때 아래 쿼
+리 결 과 를 비 교 해 보 겠 습 니 다 .( 빈 항 목 은 NULL)
+
+i 직 원
+집 계 함 수 명 직 원 번 호 | 이름 | 부 서 번 호
+、 1001 | 박 동 호 1
+COUNT(*) NULL 값 을 포 함 한 행 의 수 1002 | 이 수 아 1
+1003 강 승 희 2
+COUNT(##i4!) 표 현 식 의 NULL 값 을 제 외 한 행 의 수 1004 | 김 민 지
+1005 이 길 동 4
+SUM( [DISTINCT | ALL] 표 현 식 ) | HHA NULL 값 을 제 외 한 합 계 1006 ㅣ 홍 길 동 ㅣ 2
+1 … 툴 - SELECT COUNT(*) FROM 직 원 ; > 결 과 : 6
+AVG( [DISTINCT | ALL] 표 현 식 ) | 표 현 식 의 NULL 값 을 제 외 한 평 균 - SELECT 600801( 부 서 번 호 ) FROM 직 원 ;
+MAX( [DISTINCT | ALL] 표 현 식 ) | 표 현 식 의 최 대 값 > 결 과 : 5
+- SELECT COUNT(DISTINCT 부 서 번 호 )
+MIN( [DISTINCT | ALL] 표 현 식 ) | 표 현 식 의 최 소 값 FROM 직 원 ; > 결 과 : 3
+
+~13-
+
+
+
+===== PAGE 28 =====
+
+we he Re Ree Ree re Bee Boe Bre Re Ree ee Te ee ere 겨 ee Tt a
+
+
+===== PAGE 29 =====
+
+(2) 집 계 함 수 와 NULL 처 리 - NULL 42] AH 함 수 는 08\45 마 다 지 원 방 식 이 다 르 나 , 66456 /
+액 ” " NVL / 060006 / ISNULL 등이 있 습 니 다 .
+- 집 계 함 수 는 NULL RS 제 외 하 고 계 산 - CASE 표 현 사 용 시 ELSE BS 생 략 하 게 되 면 Default 값 이 NULL
+- NULL 처 리 를 위 한 함 수 를 내 부 에 사 용 하 면 부 하 발 생 입 니 다 .
+- NULL2 SUM 연 산 시 참 여 하 지 않 으 므 로 아래 결 과는 동 일 합 니
+- CASE 문 에 서 6 ㄴ 56 절 생 략
+* 다음 중 가 장 효 율 적 인 문 장 은 ?( 결 과는 동 일 )
+
+다 .
+SELECT
+
+- 불 필 요 하 게 0' 이 SUM 연 산 에 사 용 되 지 않 게 하 여 자 원 사 용 을
+줄 이는 것 이 바 람 직 합 니 다 .
+- Ol) SUM(CASE MONTH WHEN 1 THEN SAL ELSE 0 END)
+
+@ nvl (SUM(CASE YEAR WHEN '2010' TEHN AMT END),0) Yr2010 => SUM(CASE MONTH WHEN 1 THEN SAL END)
+@ nvl (SUM(CASE YEAR WHEN '2010' TEHN AMT ELSE 0 END),0) Yr2010
+@ SUM (nvl (CASE YEAR WHEN '2010' TEHN AMT END),0)) Yr2010
+
+- AES 1 번 입 니 다 .
+
+- NVL 함 수 ( 오 라 클 ) 가 SUM 함 수 안 에 서 여 러 번 반복 실 행 되
+는 비 효 율 을 줄 이 고 , SUMS NULL UE 연 산 에 참 여 시 키 지
+않 으 므 로 6456 문 의 ELSE BL 불 필 요 한 연 산 입 니 다 .
+
+@ SUM (nvl (CASE YEAR WHEN '2010' TEHN AMT ELSE 0 END),0)) Yr2010
+FROM SALES ;
+
+4) ORDER BY
+
+- 특 정 컬 럼 을 기 준 으 로 정 렬 (&450 ㅇ ㅣ ㅁ 650) 하 여 244
+- ALIAS 명 이 나 컬 럼 순 서 를 LEME SFE AS 가 능
+— DEFAULT = &50( 오 름 차 순 )
+
+ex) | SELECT DNAME, LOC AREA, 00140
+FROM DEPT
+ORDER BY 1, AREA, 3 DESC;
+
+SELECT EMPNO, SUM(SAL) SAL_SUM
+FROM EMP.
+GROUP BY EMPNO
+
+- ORDER BY 절
+Auch
+- 예 제 ) SELECT EMPNO FROM EMP ORDER BY ENAME ;
+
+ORDER BY ENAME ; => ERROR : GROUP BY 표 현 식 아 님
+
+- 단 , SELECT DISTINCTS 지 정 하 거 나 SELECT@Ol| GROUP BY 절 또 는
+UNION 연 산 자 가 있 어 서 정 렬 (5080) 이 발 생 하 여 SSO) 제 거 되 거 나
+열 정 의 가 그 룹 핑 기 준 으 로 변 경 되 는 경 우 , 08068 8 HO HS 기 준
+
+도 변 경 됩 니 다 .
+
+SELECT EMPNO, SUM(SAL) SAL_LSUM
+FROM EMP.
+
+GROUP BY EMPNO
+
+ORDER BY SAL_SUM ;
+
+
+
+===== PAGE 30 =====
+
+oa = oi = te ieee eee
+
+
+===== PAGE 31 =====
+
+10
+
+5) 유 효 한 50Ｌ 문 장
+
+ex)
+
+6) SQL 문장 실 행 결 과
+
+ex)
+
+. SELECT DEPTNO, AVG(SAL) FROM EMP
+GROUP BY DEPTNO
+ORDER BY DEPTNO, SAL ;
+
+. SELECT DEPTNO, AVG(SAL) FROM EMP.
+GROUP BY DEPTNO
+ORDER BY SUM(COMM), MAX(EMPNO), MIN(MGR) ;
+
+. SELECT ENAME, JOB, DEPTNO FROM EMP.
+WHERE (JOB, DEPTNO) IN (SELECT DNAME, DEPTNO FROM DEPT) ;
+
+DELETE FROM STUDENT, ENROL WHERE SNO = 100;
+. INSERT INTO STUDENT(SNO, SNAME, YEAR) VALUES (100, "S28", 4) ;
+
+. INSERT INTO COMPUTER(SNO, SNAME, YEAR)
+SELECT SNO, SNAME, YEAR FROM STUDENT WHERE DEPT = " 컴 퓨 터 ";
+
+7. UPDATE STUDENT SET DEPT = (SELECT DEPT FROM COURSE
+
+WHERE CNO = “C123") WHERE YEAR = 4;
+
+1, SELECT nvl(DEPTNO,9999) FROM EMP WHERE 1 = 2;
+2. SELECT MAX(DEPTNO) FROM EMP WHERE 1 = 2 ;
+
+3, SELECT COUNT(DEPTNO) FROM EMP WHERE 1 = 2;
+
+4. SELECT nvi(MAX(DEPTNO),9999) FROM EMP WHERE 1 = 2 ;
+
+5. SELECT MAX(DEPTNO) FROM EMP WHERE 1 = 2 UNION ALL
+SELECT COUNT(DEPTNO) FROM EMP WHERE 1 = 2;
+
+1 번 , 4 번 은 2H 오 류 가 발 생 합 니 다 .
+
+예 제 의 실 행 결 과는 다 음 과 같 습 니 다 .
+1. 공 집 합
+
+2. NULL
+
+3.0
+
+4, 9999
+
+5. NULL
+0
+
+COUNTS 제 외 한 집 계 딴햐쁘 Scalar
+
+그 외 조 회 된 핵으 없 을 때 의 }팬뻗브캐
+
+구 별 됩 니 다 .
+
+~15-
+
+
+
+===== PAGE 32 =====
+
+eh he le ee Ree ee Be Rare Ree Be re te 에 re re tee hr et 뜨 대 더 버 931 며 때 때 데 대 대 더 대 벼 내 새 더 셔 때 때 때 50 때 때 350 켜 5 때 때 머 에 게게
+
+
+===== PAGE 33 =====
+
+2. SQL 2S
+7}. JOIN
+1) JOIN 개 요
+
+- BE 연 산 자 가 연 결 조 건이 될 수 있 음
+- STANDARD JOIN (INNER JOIN, NATURAL JOIN,
+
+CROSS JOIN, OUTER JOIN )
+
+2) INNER JOIN ( 내 부 29!)
+
+- JOIN 조 건 에 서 동 일 한 값 이 있 는 행 만 반 환
+- JOIN 조 건 을 68010 절 에 서 정 의
+
+- USINGO|L} ON 조 건절 필 수 사 용
+
+조 인 은 관 련된 다 른 집 합 을 찾 아 오 는 것 이 아 니 라 , 집 합 간 의 연 결 로
+새 로 운 집 합 이 만 들 어 지는 것 입 니 다 . 기 본 적 으 로 두 개 의 집 합 간 의
+골 하 기 (*) 연 산 이 이 루 어 집 니 다 .
+
+즉 , 머 리 속 에 집 합 이 복 제 되 어 만 들 어 지는 것 으 로 생 각 해 야 합 니 다 .
+(MjoinN =m*n)
+
+두 개 이 상 의 릴 레 이 션 들 이 조 인 될 + 있 으 나 , 기 본 적 인 조 인 은 단 두
+개 의 집 합 간 에 발 생 하 므 로 , 조 인 으 로 연 이 션 들 이 많 을
+우 순 차 적 으 로 두 개 씩 조 인이 일 어 납 니 다 .
+
+예 를 들 어 , FROM 절 에 A, 8, <, ㅁ 4 개 의 릴 레 이 션 이 조 인 되 는 경 우 옵
+티 마 이 저 는 (A join © join D) join 8) 처 럼 실 행 계 획 을 수 립 하 고 순
+차 적 으 로 AMSA 됩 니 다 . 따 라 서 , 조 인 의 순 서는 일 의 양 을 결 정 짓
+는 중 요 한 요 소 이 기 도 합 니 다 .
+
+INNER JOINS WHEREZ OA] 사 용 하 던 JOINS] DEFAULT 옵 션 입 니 다 .
+따 라 서 , 생 략 이 가 능 하 여 그 냥 )014 이 라 고 도 표 시 할 수 있 습 니 다 .
+STANDARD JOIN 문장 중 에 서 가 장 중 요 한 AS 044 조 건 절 을 사 용 히
+는 것 입 니 다 . 과거 WHERE 절 에 서 JOIN 조 건과 AA 조 건 이 같 이 사 용
+되 어 용 도 가 불 분 명 한 경 우 가 SAS 수 있 었 는 데 , WHERE 절 의 JOIN
+AUS FROM 절 의 ON 조 건 절 로 분 리 하 여 표 시 함 으 로 써 사 용 자 가 이
+해 하 기 쉽 도록 합 니 다 .
+
+〈
+|
+|
+|
+|
+
+| ze 설 명
+
+EQUI-INNER | - 두 테 이블 간 에 컬 럼 값 들 이 서 로 정 확 하 게 일 치 하 는 SF
+
+JOIN <a" 연 산 자 사 용
+
+- 예 제 문 과 같 은 HE Al 문 장 은 Sa} 같 이 일 반 적
+
+NON-EQUI- | - 두 테 이블 간 에 컬 럼 값 들 이 서 로 정 확 하 게 일 치 하 지 Be SP
+INNER JOIN | - "=" 이 외 연 산 자 (8660660, >, >=, <, <= 등 ) AS
+
+인 501 문 장 으 로 변 경 가 능 합 니 다 . 여 기 서 주 의 할 사
+항 한 가 지 는 , 두 Hols 동 일 한 WHO DEPTNOE
+
+561661 절 에 정 확 한 테 이 블 명 ( 또 는 ALIAS) 식 별 자 가
+
+x) | SELECT ADEPTNO, EMPNO, ENAME, DNAME
+FROM EMP A INNER JOIN DEPT B
+ON A.DEPTNO = B.DEPTNO
+
+WHERE EMPNO IN (7782, 7934) ;
+
+반 드 시 필 요 하 다 는 것 입 니 다 .
+
+- SELECT A.DEPTNO, EMPNO, ENAME, DNAME
+FROM EMP A, DEPT B
+WHERE A.DEPTNO = B.DEPTNO
+AND EMPNO IN (7782, 7934) ;
+
+
+
+===== PAGE 34 =====
+
+에 er Wee Re Were ree 1제 Dee Rare Dee re ee Ree Ree re ee hr
+
+
+===== PAGE 35 =====
+
+※ ON 조 건절
+- JOIN 조 건 과 CHECK 조 건 을 분 리
+- 컬 럼 명 이 달 라 도 JOIN 조 건 사 용 가 능
+
+※ USING 조 건 절
+- SUF OES 가 진 컬 럼에 대 해 선 택 적 EQUI JOIN
+- JOING ABE 동 일 한 이 름 의 컬 럼 을 하 나 로 처 리
+
+SELECT DEPTNO, EMPNO, ENAME, DNAME
+
+FROM EMP INNER JOIN DEPT USING (DEPTNO)
+WHERE EMPNO IN (7782, 7934) ;
+
+3) NATURAL JOIN
+- 두 테 이블 간 의 동 일 한 이 름 을 갖 는 SE 컬 럼 들 에 대 해
+EQUI(=) JOIN 수 행
+— JOINO! 사 용 된 동 일 한 이 름 의 컬 럼 을 하 나 로 처 리
+- USING 및 ON 조 건 절 , \1686 절 JOIN 조 건 Bo] 불 가
+
+SELECT DEPTNO, EMPNO, ENAME, DNAME
+
+FROM EMP NATURAL JOIN DEPT
+WHERE EMPNO IN (7782, 7934) ;
+
+ON 조 건 절 에 JOIN 조 건 외 에 도 체 크 BAS 추 가 할 FE ASL, 이
+때 는 \+1686 절 사 용 을 권 장 합 니 다 .
+
+USING FHA 사 용 은 다 음 에 설 명 할 NATURAL JOINS 유 사 한 기
+SS 수 행 합 니 다 . 즉 , JOIN ASE SAS 이 름 의 BAS 하 나 로 처
+리 합 니 다 . 따 라 서 USING 조 건 절 을 NATURAL JOINZ} 함 께 사 용 할 수
+없 습 니 다 . 차 이 점 은 NATURAL ) 이 4 에 비 해 45146 조 건 절 은 동 일 한
+의 름 의 컬 럼 중 에 서 선 택 적 으 로 조 인 을 수 행 할 수 있 다 는 것 입 니 다 .
+예 제 문 은 다 음 과 같 이 일 반 적 인 sq. 문 장 으 로 AS 가 능 하 며 , Bol
+INNER JOIN 예 제 문 과 동 일 한 결 과 를 출 력 합 니 다 .
+
+SELECT A.DEPTNO, EMPNO, ENAME, DNAME
+
+FROM EMP A, DEPT B
+WHERE A.DEPTNO = B.DEPTNO AND EMPNO IN (7782, 7934) ;
+
+NATURAL JOIN® INNER JOIN2| 하 위 개 념 으 로 NATURAL INNER
+JOINO2-DS 표 시 할 수 있 습 니 다 .
+
+별 도 의 JOIN BAS 지 정 하 지 않 았 지 만 , 두 개 테 이 블 에 서 공 통 된 컬
+럼 을 자 동 으 로 ASO} JOINS 처 리 합 니 다 . JOIN 된 컬 럼 들 은
+같 은 데 이 터 유 형 이 어 야 합 니 다 .
+
+028\5 에 따 라 NATURAL JOIN 기 능 을 지 원 하 지 않 기 도 합 니 다 . 참 고
+로 50 ㄴ Ｌ 56『/0( 에 서는 지 원 하 지 SE 기 능 입 니 다 .
+
+예 제 문 에 서 060140 라 는 공 통 된 컬 럼 을 자 동 으 로 인 식 하 여 JOINS
+처 리 합 니 다 .
+예 제 문 은 앞 의 INNER JOIN 예 제 문 과 동 일 한 결 과 를 출 력 합 니 다 .
+
+~17-
+
+
+
+===== PAGE 36 =====
+
+메 Ne he Cee Ree Ree De Cee Bee See
+
+
+===== PAGE 37 =====
+
+4) OUTER JOIN ( 외 부 조 인 )
+- JOIN 조 건 에 서 SUE 값 이 없 는 행 도 반 환 할 때 AS
+
+- OUTER JOINS 두 테 이블 간 조 인 시 조 인 할 상대 인 스 턴 스 가 YS
+
+- JOIN 조 건 을 FROM 절 에 서 Be] "
+— USINGO|L} ON 조 건절 필 수 사 용
+
+다 . 기 본 적 으 로 옵 티 마 이 저 는
+
+이 원 칙 에 위 배 되 는 다 른 실 행 계 획 을 고 려 하 지 않 습 니 다 .
+
+1 조 인 설 명
+
+LEFT OUTER JOIN - 먼 저 표 기 된 좌 측 테 이 블 을 기 준 으 로 반 환
+
+RIGHT OUTER JOIN | - 나 중에 표 기 된 우 측 테 이 블 을 기 준 으 로 반 환
+
+- 좌 측 , 우 측 테 이블 모 두 를 기 준 으 로 반 환
+
+FULL OUTER JOIN 태
+- RIGHT ) 이 비 과 661 JOINS| 결 과 St St(UNION)
+
+) | cect ADEPTNO, DNAME, EMPNO, ENAME, SAL
+
+FROM EMP A LEFT OUTER JOIN DEPT B ON A.DEPTNO = B.DEPTNO ;
+
+SELECT B.DEPTNO, DNAME, EMPNO, ENAME, SAL
+FROM EMP A RIGHT OUTER JOIN DEPT B ON A.DEPTNO = B.DEPTNO ;
+
+SELECT B.DEPTNO, DNAME, EMPNO, ENAME, SAL
+FROM EMP A FULL OUTER JOIN DEPT 8 ON A.DEPTNO = B.DEPTNO ;
+
+※ OUTER JOIN 시 주 의 사 항
+
+ex
+) SELECT B.DEPTNO, DNAME, EMPNO, ENAME, SAL
+
+FROM EMP A RIGHT OUTER JOIN DEPT B
+ON A.DEPTNO = B.DEPTNO AND ASAL > 1000 ;
+
+SELECT B.DEPTNO, DNAME, EMPNO, ENAME, SAL
+FROM EMP A RIGHT OUTER JOIN DEPT B ON A.DEPTNO = B.DEPTNO
+WHERE ASAL > 1000 ;
+
+LEFT/RIGHT/FULL OUTER JOIN 표 현 시 OUTER 키 워 드 를
+생 략 할 수 있 습 니 다 . 즉 , 단 순 히 LEFT/RIGHT/FULL JOINO|
+
+라 표 현 가 능 합 니 다 .
+
+첫 번 째 예 제 문 은 “ASAL > 1000" 조 건 을 ON 조 건 절 에 기
+술 하 였 고 , FHM 예 제 문 은 WHERE 조 건 절 에 기 술 하 였으
+나 , 그 실 행 결 과 값 은 완 전 히 다 릅 니 다 .
+
+OUTER JOIN 시 첫 번
+
+기 술 해 야 합 니 다 .
+첫 번 째 예 제 문 을 일 반 적 인 501 문 장 으 로 표 현 하 면 다 음 과
+같 습 니 다 .
+
+SELECT B.DEPTNO, DNAME, EMPNO, ENAME, SAL
+FROM EMP A, DEPT B
+WHERE A.DEPTNO(+) = B.DEPTNO.
+
+AND ASAL(+) > 1000 ;
+
+-18-
+
+
+
+===== PAGE 38 =====
+
+ee Cee Re Ree re Bee Bee He
+
+
+===== PAGE 39 =====
+
+5) CROSS JOIN
+- 테 이블 간 JOIN 조 건이 RE 경 우 생 길 수 있 는 SE
+데 이 터 의 조 합 반 환
+
+※ CARTESIAN PRODUCTS 이 용 한 ol
+- Lge 컬 럼 을 레 코 드 로 생 성
+
+ex)
+
+SELECT DNAME, ENAME FROM EMP CROSS JOIN DEPT ;
+
+CROSS JOINS 일 반 집 합 연 산 자 의 PRODUCTS] 개 념 입 니 다 .
+CARTESIAN PRODUCT ‘£= CROSS PRODUCTS} 같 은 말 입 니 다 .
+NATURAL JOINS! 경 우 WHERE 절 에 서 JOIN 조 건 을 추 가 할 수 없 지 만 ,
+CROSS JOINS| 경 우 WHERE 절 에 JOIN 조 건 을 주 가 할 수 있 습 니 다 .
+우 는 600055 JOINO] 아 니 라 INNER JOIN} 같 은 결 과 를
+
+CROSS JOINS] 사 용 의 미 가 없 으 므 로
+예 제 문 과 같 은 HE 조 인 문 장 은 Sat 같 이 일 반 적 인 sq. 문 장 으 로
+변 경 가 능 합 니 다 .
+
+SELECT DNAME, ENAME FROM EMP, DEPT ;
+
+/*---- 횡 으 로 나 열 된 컬 럼 을 종 으 로 변 경 ---*/
+INSERT INTO 전 표
+
+정 상 적 인 데 이 터 모 델 이 라 면 CARTESIAN PRODUCT7} 필 요 한 경 우 는
+많지 않 지 만 , 간 혹 성 능 을 위해 튜 닝 하 거 나 리 포 트 를 작 성 하 기 위해
+고 의 적 으 로 사 용 하 는 경 우 가 US 수 있 습 니 다 . 그 리 고 , 데 이 터 웨 어 하
+우 스 ( 미 DIMENSION(A} 21) FACT(AA) 컬 럼과 )014 하 기
+
+전 에 모 든 DIMENSIONS CARTESIAN PRODUCTS 먼 저 구 할 때 유 용
+하 게 사 용 할 수 있 습 니 다 .
+
+( 생 성 일 자 ,
+
+계 정 과 목 , 금 액 , … )
+SELECT :system_date,
+(CASE y.no WHEN 1 THEN ‘1234’
+WHEN 2 THEN '5678"
+
+WHEN 3 THEN ‘9876’ END),
+
+goz 된 항 목 값 을 종 으 로 바 꾸 는 방 법 입 니 다 . 반 대 로 종 을 Boe
+바 꾸 는 것 은 SUM(CASE 활 용 하 여 가 능 한 더 , 뒤 에 서 ABE 50 고
+급 편 의 집 합 함 수 의 활 용 에 서 자 세 히 다 루 겠 습 니 다 .
+
+(CASE y.no WHEN 1 THEN 대 출 금
+
+WHEN 2 THEN 위 약 금 ,
+WHEN 3 THEN 보 험 금 ), ...
+FROM 보 험 정 산 , COPY Ty
+WHERE × 해 약 일 = :input_date
+AND y.NO <= 3 ;
+
+예 제 문 에 서 사 용 된 “COPY_T" 라 는 HOS CARTESIAN PRODUCTS:
+만 들 기 위 해 서 다 음 과 같 은 단 순 한 구 조 와 데 이 터 로 구 성 된 임 의 의 테
+이 블 입 니 다 .
+
+COPY T
+NO
+1
+
+2
+3
+4
+
+-19-
+
+
+
+===== PAGE 40 =====
+
+
+
+===== PAGE 41 =====
+
+- 데 이 터 를 필 요 한 개 수 만 큼 ROWS 복 제 함 으 로 써
+마 치 각 ROWOIC} NHS] 루 프 가 수 행 되 는 것 처 럼 사 용
+ex)
+
+SELECT DEPTNO,
+NO,
+(CASE NO WHEN 1 THEN JOB ELSE ' 소 계 ' END),
+SUM(SUM_SAL)
+FROM ( SELECT DEPTNO,
+JOB,
+SUM(SAL) SUM_SAL
+
+FROM EMP
+WHERE DEPTNO = '20'
+GROUP BY DEPTNO, JOB ) x, COPY_T y
+WHERE y.NO <= 2
+GROUP BY DEPTNO,
+NO, -- 소 계 순 서 가 중 간 에 가 지 못 하 도록 역 할
+(CASE NO WHEN 1 THEN JOB ELSE ' 소 계 ' END)
+ORDER BY 1, 2;
+
+- CARTESIAN PRODUCTS 이 용 한 소 계 처 리 예 제 입 니 다 .
+
+- 부 서 (2601740) 별 , 직 무 ((08) 별 SAGAS 집 계 하 면 서 부 서 별 소 계 까
+
+지 계 산 합 니 다 .
+
+~20-
+
+
+
+===== PAGE 42 =====
+
+
+
+===== PAGE 43 =====
+
+LEFT OUTER JOIN
+
+SELECT X.KEY1, Y.KEY2
+FROM TAB1 X LEFT OUTER JOIN TAB2 Y
+ON ( X.KEY1 = Y.KEY2 )
+
+더
+myo jo fom |B
+
+KEY1_KEY2
+
+B B
+
+ㄷ Cc
+
+INNER JOIN
+
+SELECT X.KEY1, Y.KEY2
+FROM TAB1 X INNER JOIN TAB2 Y
+ON ( X.KEY1 = Y.KEY2 )
+
+RIGHT OUTER JOIN
+
+SELECT X.KEY1, Y.KEY2
+FROM TAB1 X RIGHT OUTER JOIN TAB2 Y
+ON ( X.KEY1 = Y.KEY2 )
+
+KEY1
+
+KEY1_KEY2
+
+CARTESIAN PRODUCT
+
+SELECT X.KEY1, Y.KEY2
+FROM TAB1 X CROSS JOIN TAB2 Y
+
+FULL OUTER JOIN
+
+SELECT X.KEY1, Y.KEY2
+FROM TAB1 X FULL OUTER JOIN TAB2 Y
+ON ( X.KEY1 = Y.KEY2 )
+
+KEY1
+
+Null
+
+Im |0 | foo
+
+Im rm | 1 1D JO 0 1A [0 | | oo
+1A Jo > | Jo > [9 Joo [> | [ow [>
+
+-21-
+
+
+===== PAGE 44 =====
+
+
+
+===== PAGE 45 =====
+
+LE. 연 산
+1) 집 합 연 산 개 요
+- 2 개 이 상 의 질 의 결 과 를 연 결 하 여 하 나 로 결 합
+
+- UNION / UNION ALL, INTERSECT, EXCEPT =
+
+2) UNION
+- 여 러 개 SQLES| 결 과에 대 한 학 집 함 (+)
+- 중 복 된 행 은 ste] 행 으 로 반 환
+
+※ UNION ALL
+
+- SSH 행 도 그 대 로 결 과 로 반 환
+
+※ UNION, GROUP BY Za
+
+- FULL OUTER 조 인 문 제 의 해 결
+
+Xx) | select 년 월 , 50\/( 예 입 금 액 , 501/( 대 출 금 액 )
+FROM ( SELECT 관 리 번 호 ,
+54658( 예 금 일 자 ,1,6) 년 월 ,
+원 화 금 액 예 입 금 액 ,
+
+0 대 출 금 액
+FROM 예 금 내 역
+WHERE 예 금 일 자 BETWEEN 10 0216 AND :end_date
+UNION ALL
+SELECT 관 리 번 호 ,
+
+54650( 대 출 일 자 ,1,6)_ Ae,
+0 예 입 금 액 ,
+원 화 금 액 대 출 금 액
+FROM 대 출 내 역
+WHERE 대 출 일 자 BETWEEN :in_date AND :end_date )
+GROUP BY 년 월 ;
+
+집 합 연 산 자 는 사 용 상 제 약 조 건이 SISLICH SELECT 절 의 컬 럼 수기
+동 일 해 야 하 며 , 동 일 위 치 컬 럼 의 데 이 터 타 입이 상호 호 환 가 능 해 야
+합 니 다 . 이 제 약 조 건 만 만 족 한 다면 어 떠 한 형 태 의 SELECT BE 가 능
+
+합 니 다 .
+ORDER BYE 집 합 AMS 적 용 한 AS 결 과에 대 한 정 렬 처 리 이 므 로
+
+UNIONS 조 인 처 럼 일 량이 BH7/S]A] 않 습 니 다 .
+
+(MunionN =m+#n)
+
+UNIONS SSE BS 하 나 로 처 리 하 기 때 문에 내 부 적 으 로 정 렬
+성 능 저 하 의 원 인이 되 기 도 합 니 다 . 하 지만
+UNION 은 그 렇 지 않 습 니 다 .
+
+UNION ALLE 일 반 적 으 로 여 러 질 의 결 과 가 상호 배 타 적 일 때 많 이
+사 용 합 니 다 .
+
+DBMSOlj 따 라 서 FULL OUTER JOINO| 지 원 되 지 Be 경 우 가 있 습 니 다 .
+
+이 때 , UNION ALL 을 이 용 하 여 해 결 가 능 합 니 다 .
+참 고 로 오 라 클 은 91 부 터 FULL OUTER JOINO| 지 원 됩 니 다 .
+
+-22-
+
+
+
+===== PAGE 46 =====
+
+
+
+===== PAGE 47 =====
+
+3) INTERSECT
+- 여 러 개 50Ｌ 문 의 결 과에 대 한 교 짐 할
+- 중 복 된 SE 하 나 의 행 으 로 반 환
+
+SELECT EMPNO 직 원 번 호
+, ENAME 직 원 명
+JOB 직 무
+, SAL 급 여
+
+FROM EMP
+WHERE JOB = ‘CLERK’
+INTERSECT
+
+SELECT EMPNO.
+, ENAME
+, JOB
+, SAL
+FROM EMP.
+WHERE ENAME = 'SMITH'
+ORDER BY 1, 2 ;
+
+4) EXCEPT
+— 앞 의 50Ｌ 문 의 결 과 에 서 뒤 의 50Ｌ 문 의 결 과에 대 한 차 진 함
+
+INTERSECT 연 산 자 는 일 반 적 인 논 리 연 산 자 , EXISTS SEE IN 서 브
+리 의 soL 문 장 으 로 변 경 가 능 합 니 다 . 묘뜨쵸 실 무 에 서는 쿼 리 문 의 간
+
+집 합 연 산 자 를 쑤예아프 않 고 예 제 문 을 cheat 같 이 일 반 적 인 논 리 연
+산 자 로 변 경 할 수 있 습 니 다 .
+
+SELECT EMPNO 직 원 번 호
+, ENAME 직 원 명
+JOB 직 무
+, SAL 급 여
+FROM EMP
+WHERE JOB = ‘CLERK’
+AND ENAME = ‘SMITH’ ;
+
+EXCEPT 연 산 자 는 NOT EXISTS 또 는 NOT IN 서 브 쿼 리 를 이 용 한 50Ｌ
+문 으 로 도 WY 가 능 합 니 다 . 오 라 클 에 서는 660671 연 산 자 대 신
+
+ex) | SELECT EMPNO 직 원 번 호
+, ENAME 직 원 명
+, JOB 직 무
+, SAL 급 여
+FROM EMP
+
+WHERE JOB = 'CLERK'
+
+MINUS
+
+SELECT EMPNO
+
+, ENAME
+
+, JOB
+
+» SAL
+FROM EMP
+WHERE ENAME = 'SMITH'
+ORDER BY 1, 2;
+
+MINUSS 사 용 합 니 다 .
+
+-23-
+
+
+
+===== PAGE 48 =====
+
+
+
+===== PAGE 49 =====
+
+다 . Subquery
+
+1) Subquery 개 요
+
+- 두 테 이블 간 의 관 계 가 주 와 부 의 관 계
+
+- 집 합 의 PES 바 꾸 지는 않 음 ( 체 크 조 건 AE)
+- AA 실 행 되 면 제 공 자 역 할 수 행
+
+- 나 중에 실 행 되 면 확 인 자 역 할 수 행
+- Single Row, Multi Row, Multi Column
+
+2) MSA 역 할
+- 서 브 쿼 리 가 한 번 만 먼 저 실 행 하 여 DRIVING 조 건 으 로 AS
+
+- 서 브 쿼 리 내 메 인 쿼 리 컬 럼이 없 어 야 함 ( 비 연 관 서 브 쿼 리 )
+
+ex) | SELECT COL1, 6012, ......
+FROM _ TAB1 x
+
+WHERE KEY1 IN ( SELECT KEY2
+FROM TAB2 y
+
+WHERE y.COL1
+AND_ y.COL2..
+
+3) 확 인 자 역 할
+- 서 브 쿼 리 가 반복 실 행 하 여 CHECK 조 건 으 로 제 공
+- 서 브 쿼 리 내 메 인 쿼 리 컬 럼이 있 음 ( 연 관 서 브 쿼 리 )
+
+SELECT COL1, COL2,
+FROM TAB1 x
+
+WHERE EXISTS ( SELECT 1
+FROM TAB2 y
+WHERE y.COL1 = x.COL1 … ) ;
+
+조 인 은 두 테 이블 간 의 관 계 가 동 격 인 반 면 , 서 브 쿼 리 는 주 와 부 의 관
+계 가 있 습 니 다 .
+
+서 브 쿼 리 를 문 법 적 으 로 구 분 하 는 가 장 쉬 운 방 법 은 괄 호 로 묶
+
+ESOL 문 장 은 서 브 쿼 리 입 니 다 . 조 인과 서 브 쿼 리 를 논 리 적 으 로 구 분
+하 는 가 장 SS YAS 두 개 의 테 이블 위 치 를 바 꾸 어 보는 것 입 니 다 .
+조 인 은 두 개 의 테 이블 위 치 를 바 꾸 어 보 더 라 도 같 은 AD} 나 오며
+서 브 쿼 리 의 경 우 는 FSO 관 계 이 므 로 일 반 적 으 로 다 른 결 과 가 ye
+Al SIL} ch
+
+만 약 , 서 브 쿼 리 에 서 두 개 의 테 이블 AAS 바 꾸 었 는 데 도 같 은 결 과 가
+나 온 다 면 , 조 인 으 로 바 꿀 수 있 다 는 얘 기 가 되 므 로 가 능 하 면 서 브 쿼 리
+를 집 합 적 개 념 을 사 용 할 수 있 는 조 인 으 로 바 꾸 어 야 합 니 다 .
+
+서 브 쿼 리 집 합 은 메 인 쿼 리 와 연 결 하 기 위해 UNIQUESHOF 하 므 로 집 합
+을 UNIQUES}A| 만 들 기 위해 5081 가 발 생 합 니 다 ..
+
+Sort-Merge, Hash 조 인 으 로 수 행 될 HE ASA ASS 하 지 못 합 니
+다 .
+
+서 브 쿼 리 내 에 메 인 쿼 리 컬 럼 이 있 으 면 제 공 자 로 한 번 만 실 행 되 지 않
+습 니 다 . 체 크 조 건 으 로 반복 실 행 될 수 있 습 니 다 .
+
+특 히 , 64575 문 은 결 과 를 제 공 받 을 메 인 쿼 리 컬 럼이 존 재 하 지 않 으 므
+로 대 개 확 인 자 역 할 을 합 니 다 . 서 브 쿼 리 가 확 인 자 역 할 을 수 행 할 경
+우 때 에 따 라 서는 심 각 한 오 버 헤 드 가 발 생 하 기 도 합 니 다 .
+
+-24-
+
+
+
+===== PAGE 50 =====
+
+
+
+===== PAGE 51 =====
+
+4) Scalar Subquery |
+
+|
+- SELECT 절 에 사 용 되 는 서 브 쿼 리 - ABA 서 브 쿼 리 는 한 행 , 한 BAAS 반 환 합 니 다 . 따 라 서 , 결 과 가 2
+" 건 이상 반 환 되 면 50[ 문 은 CFS 발 생 합 니 다 .
+- 실 질 적 으 로는 하 나 의 함 수 와 같 은 특 성 ( 행 마 다 수 행 ) -
+gen il AA 되 므 로 , 22 결 과 가 나 을 수 있 다면 Zoe 대 체 하 는 싯으 뺀
+ex) | SELECT EMPNO 요 합 니 다 .
+SPeeees BNAMIE - 그 러 나 , 함 수 에 비 해 서 간 단 한 코 드 명 을 가 져 오 는 경 우 aAlicache) 기
+" 804068 능 으 로 스 칼 라 서 브 쿼 리 가 유 용 한 경 우 도 있 습 니 다 .
+
+WHERE B.DEPTNO = A.DEPTNO ) DNAME
+, JOB
+, SAL
+
+FROM EMP A;
+5) Inline View
+- FROM 절 에 사 용 되 는 서 브 쿼 리 -
+_ S22 SQ. 더 많 은 역 할 을 할 수 UES 기 여 하 였 습 니 다 .
+- Dynamic Table 로 서 브 쿼 리 의 컬 럼 을 조 인 처 럼 메인 - 뷰 병 합 이 없 다면 일 반 적 으 로 인 라 인 뷰 가 먼 저 실 행 됩 니 다 .
+쿼 리 에 서 도 사 용 가 능
+
+eX) ] 56160 부 서 명 , 6. 직 원 번 호 ,
+AVG_AMT*CNT * (CASE WHEN 6. 직 무 = ' 써 ' THEN 0.12 ELSE 0.11 END)
+FROM 부 서 .
+
+직 원 b LEFT OUTER JOIN
+(SELECT 직 원 번 호 , COUNT(*) CNT
+FROM 가 족
+WHERE 부 양 여 부 = ‘y’ GROUP BY 직 원 번 호 ) ㅇ 이 4 <. 직 원 번 호 = 6. 직 원 번 호
+LEFT OUTER JOIN
+
+(SELECT 직 원 번 호 , 4\6( 급 여 총 액 ) AVG_AMT
+FROM 급 여
+WHERE ‘4 BETWEEN :st_date AND :end_date
+GROUP BY HHS) 4 ONdAAHS = 6. 직 원 번 호
+WHERE 6. 부 서 번 호 = 3. 부 서 번 호
+AND 3. 부 서 번 호 = :066 ㄴ ㅇ ;
+
+-25-
+
+
+===== PAGE 52 =====
+
+
+
+===== PAGE 53 =====
+
+라 . 검 색 문 분 석 법
+1) 검 색 문 분 석 법 의 개 요
+
+- 실 행 결 과 차 수 / 카 디 날 리 티 , 검 색 문 의 미 해 석 , 실 행 결 과 값
+~ 검 색 문 의 BMS 많 은 시 간 소 요
+
+- 검 색 문에 대 한 BAS 아래 4 단 계 로 접근
+
+검 색 문 의 BAS 위 한 방 법 과 절 차 에 대 해 서 설 명 합 니 다 . 정 확 한 실 행
+결 과 값 을 빠 른 시 간 이 내 에 도 출 하 기 위 해 서는 이 론 을 바 탕 으 로 원 리
+를 OSSD, 무 엇 보 다 도 BS 연 습 이 필 요 합 니 다 . 여 기 서 소 개 하 는 4
+단 계 접근 방 법 론 을 삐아호 연 습 을 하 고 궁 극 적 으 로는 단 계 별 사 고 를
+
+적 인 쿼 리 문 분 석 을 위 하 여 하 나 의 방 법 을 제 시 하 는 것 임 을 명 심 하 시
+고 많 은 연 습 을 통 하 여 자 신 만 의 분 석 능 력 을 개 발 하 셔 야 합 니 다 .
+
+(1) 조 인 조 건 을 기 준 으 로 집 합 분 해
+(2) 모 집 합 찾 기
+
+(3) 체 크 조 건 확 인
+
+(4) 논 리 조 합
+
+2) 조 인 조 건 을 기 준 으 로 집 합 분 해 (1 단 계 )
+
+- 조 인 의 원 리 이 해 (50Ｌ BS 조 인 부 분 BH)
+
+- Boll 대상 집 합 : FROM 절 테 이 블 , 뷰 ( 인 라 인 뷰 )
+- 조 인 조 건 BH sel
+
+Ah
+
+쿼 리 문 의 AAS 여 러 단 위 집 합 들 이 집 합 ANS 통 하 여 새 로 운 집 합
+을 만 들 어 We 과 정 입 니 다 . 따 라 서 , 검 색 문 을 분 석 하 기 위 해 서는 제
+일 먼 저 이 집 합 구 조 를 파 악 해 야 합 니 다 . 집 합 간 의 조 인 조 건 을 기 준
+으 로 단 위 집 합 으 로 분 해 하 는 과 정 이 반 드 시 필 요 합 니 다 .
+
+조 인 방 법 은 앞 단 원 에 서 설 명 한 바 와 같 이 여 러 가 지 데 이 터 연 결 방
+법 이 있 습 니 다 .
+
+— 조 인 BHA : INNER, OUTER, 카 티 션 곱 등
+
+-26-
+
+
+
+===== PAGE 54 =====
+
+
+
+===== PAGE 55 =====
+
+3) 모 집 합 찾 기 (2 단 계 )
+- 분 해 된 집 합 중 실 행 결 과 카 디 날 리 티 기 준 이 되 는 집 합
+- 두 테 이블 간 의 조 인 형 태 에 따 른 모 집 합 비 교
+
+ㅜ ㅅ 81 TAB2 | 모 집 합
+
+1 1 TAB1, 1482
+
+1 M TAB2
+
+M 1 TABI
+
+M M 카 티 션 곱
+1+) 1 TAB2
+1+) M TAB2
+M(+) 1 ??
+
+ex)
+
+고 객 ( 고 객 번 호
+
+=> SHY: 고 객 ㅅ
+
+상 품 번 호
+
+세 개 의 릴 레 이 션 이 다 음 과 같 다 고 가 정 합 니 다 . 단 ,
+
+고 객 이 름 , 주 소 , 전 화 번 호 )
+상 품 ( 상 품 번 호 , 상 품 이 름 , 무 게 , 가 격 )
+주 문 ( 고 객 번 호
+
+아래 SQL 각 각 의 모 집 합 을 분 석 하 면 Sat 같 습 니 다 .
+
+1. SELECT 고 객 이 름 , 상 품 이 름 , 수 량 FROM 고 객 , 상 품 , FB
+WHERE 고 객 . 고 객 번 호 = 주 문 . 고 객 번 호 AND 상 품 . 상 품 번 호 = 주 문 . 상 품 번 호
+=> 모 집 합 : FE
+
+2. SELECT 고 객 이 름 , 수 량 합
+FROM 고 객 ㅅ LEFT OUTER JOIN ( SELECT 고 객 번 호 , 501/( 수 량 ) 수 량 합 FROM 주 문 60040 BY 고 객 번 호 ) 8
+ONADAHS = 8. 고 객 번 호
+
+집 합 을 분 해 하 여 단 위 집 합 이 파 악 되 었 다면 다 음 은 그 중 에 서 최 종 카
+디 날 리 티 기 준 이 되 는 모 집 합 을 찾 아 야 합 니 다 .
+
+두 테 이 블 의 조 인 형 태 중 1481 : TAB2 = M: 1 인 경 우 , 통 상 적 인 \
+쪽 SSO= LEFT OUTER ]014. 이 면 모 집 합 은 당 연 히 MHel TAB10
+됩 니 다 만 , 만 약 RIGHT OUTER JOINO|H 모 집 합 은 모 호 해 집 니 다 . 왜
+냐 하 면 실 무 하 지 않 는 형 태 이 기 때 문 입 니 다 .
+
+예 를 들 어 , 테 이블 EMP, DEPT (M:1 관 계 ) 에 서 RIGHT OUTER JOINS
+한 다면 일 단 \/ 쪽 집 합 인 EMP 기 준 으 로 카 디 날 리 티 가 형 성이 되 고 추
+가 적 으 로 00168 ) 이 4 이 1 쪽 집 합 으 로 걸 려 있 으 므 로 조 인 에 서 빠 지
+는 0601 튜 플 이 추 가 적 으 로 생 성이 됩 니 다 . 모 든 부 서 가 표 시 되 면 서
+직 원 정 보 를 확 인 하 는 oan 힐 >。〉「[ 하 지 만 , 실 무 적 으 로
+는 아래 예 제 2 번 과 같 은 형 태 로 서 브 쿼 리 를 밖뺄요 1 쪽 집 합 기 준 으
+로 맞 추 어 OUTER JOINSHE 것 이 일 반 적 이라 할 수 있 습 니 다 .
+
+밑 줄 친 속 성은 기 본 키 를 Versuch.
+
+수 량 , 날 짜 )
+
+고 객 주 문 상 품
+# 고 객 번 호 # 고 객 번 호 # 상 품 번 호
+고 객 이름 | ^ # 상 품 번 호 Pr] 상 품 이름
+주 쇠 수 량 무 게
+전 화 번 호 날 짜 가 격
+
+-27-
+
+
+
+===== PAGE 56 =====
+
+
+
+===== PAGE 57 =====
+
+4) 체 크 조 건 확 인 (3 단 계 )
+- 조 인 조 건 외 조 건 으 로 집 합 단 위 를 SOE 역 할
+- 최 종 결 과 FES 줄 이 는 SELECTION AM 기 능
+
+SELECT 고 객 이름
+
+, SUM( 2)
+FROM i174, 상 품 , 주 문
+WHERE 고 객 . 고 객 번 호 = 주 문 . 고 객 번 호
+AND 상 품 . 상 품 번 호 = 주 문 . 상 품 번 호
+GROUP BY 고 객 . 고 객 이름
+HAVING COUNT(*) > 10;
+
+=> 체 크 조 건 : COUNT(*) > 10
+
+5) 논 리 조 합 (4 단 계 )
+- 개 별 집 합 단 위 를 논 리 또 는 집 합 연 산 으 로 조 합
+
+WHERE 절 의 조 건 은 드 라 이 빙 조 건 ( 조 인 aus 체 크 조 건 으 로 나 누
+어 집 니 다 . 집 합 간 의 기 본 적 인 조 인
+
+조 건 이라 하 며 , 나 머 지 조 건 을
+
+Drivin sical 조 건 이라 합 니
+ch.
+
+WHERE 절 에 서 일 반 적 인 조 인이 아 닌 조 건 들 은 SS 체 크 조 건 이라 할
+수 있 습 니 다 . 집 합 에 대 하 여 Bel Filter) 기 능 을 합 니 다 .
+특 히 , 체 크 조 건 은 블 이 참 여 하 는 복 합 KO] 문 장 인
+
+별 단 위 집 합 의 크 기를 줄 여 FE ASS 하 므 로 , 조 건 의 실 행 순 서 에
+라 서는 일 량 을 결 정 하 는 중 요 한 요 소 이 기 도 합 니 다 .
+
+AMS 분 석 의 마 지 막 단 계 로 서 대 부 분 의 SOMA 많 이 복 잡 하 지 않
+은 검 색 문 은 3 단 계 까 지 의 분 석 으 로 충 분 합 니 다 만 , 복 잡 한 검 색 문인 경
+우 4 단 계 논 리 SE 집 합 연 산 으 로 조 합 하 는 과 정 이 필 요 합 니 다 .
+
+집 합 이 복 잡 하 거 나 서 브 쿼 리. 조 인 PA 상 여 러 개 의 모 집 합 으 로 분
+리 되 면 최 종 적 으 로 논 리 연 산 (440. OR, 20컵 또 는 집 합 연 산 (404104.
+INTERSECT, 6<<607) 으 로 조 합 해 야 하 는 Zuch
+
+4 개 의 릴 레 이 션 이 다 음 과 같 다 고 가 정 합 니 다 . 단 , WS 친 속 성은 기 본 키 를 LEAYCh
+
+회 원 ( 회 원 번 호 , 회 원 이 름 )
+
+주 문 ( 주 문 번 호 , 음 료 번 호 , JAWS): 회 원 의 Se 주 문 을 저 장 한 테 이블 - 예 제 SQLS 분 석 하 면 다 음 과 같 습 니 다 .
+
+커 피 ( 음 료 번 호 , 커 피 이 름 )
+홍 차 ( 음 료 번 호 , 홍 차 이 름 )
+
+분 석 하 기 위 한 sQLS 다 음 과 같 습 니 다 .
+
+SELECT 회 원 번 호 FROM 회 원
+WHERE EXISTS ( SELECT *
+FROM 주 문 INNER JOIN 커 피 ON 주 문 . 음 료 번 호 = 커 피 . 음 료 번 호
+WHERE 주 문 . 회 원 번 호 = 회 원 . 회 원 번 호 )
+AND EXISTS (SELECT *
+FROM 주 문 INNER JOIN 홍 차 ON 주 문 . 음 료 번 호 = 홍 차 . 음 료 번 호
+WHERE 주 문 . 회 원 번 호 = 회 원 . 회 원 번 호 ) ;
+
+- 1. 조 인 연 산 을 기 준 으 로 YS 분 해
+
+=> 조 인 41466 조 건 : 회 원 번 호 , 음 료 번 호
+- 2. 모 집 합 찾 기 => 회 원 , 주 문 , 커 피 , 홍 차
+- 3. 체 크 조 건 확 인 => AS
+- 4. 논 리 조 합 => AND
+
+-28-
+
+
+===== PAGE 58 =====
+
+
+
+===== PAGE 59 =====
+
+Ob. 수 정 가 능 조 인 뷰 의 활 용
+
+1) 수 정 가 능 조 인 뷰 개 요
+
+- 1:M 조 인 뷰 에 서 반 드 시 키 보 존 테 이 블 만 UPDATE 가 능
+- 조 인 뷰 FA 제 약 사 항
+
+CREATE VIEW 사 원 부 서 뷰 35
+SELECT × 사 번 , × 성 명 , × 직 급 , >/ 부 서 명 , >. 지 역 , >/. 부 서 코드
+FROM Atel x, 부 서 y
+WHERE × 부 서 코 드 = >/. 부 서 코 드 ;
+
+UPDATE 사 원 부 서 뷰
+SET 직 급 = ‘A10'
+
+WHERE 지 역 = ' 서 울 '
+AND 직 급 = ‘B01’ ;
+
+2) 7/2=(Key-preserved) 테 이블
+
+Tas | ㅠ &82 | 키 보 존 테 이블 | 비 고
+1 1 7481 7482 ] | EET RE oh
+1 M TAB2
+M 1 TABI
+M M 없 음
+1(+) 1 TAB2 + Outer Join
+1(+) M TAB2 * Outer Join
+M(+) 1 없 음 ＊ Outer Join
+
+- 키 보 존 테 이 블 이 하 나 -> 삭제 가 능
+- 1:1 관 계 의 조 인 뷰 , 즉 , GS BS 키 보 존 테 이블
+-> 삭제 불 가
+
+집 합 기 준 이 바 뀌 면 0004160845687) 가 불 가 능 합 니 다 . AS 뷰 쿼 리 내
+에 조 인 뷰 수 정 제 약 사 항 을 포 함 하 고 있 으 면 000416 가 불 가 능 합 니
+Ch. 일 반 적 인 조 인 뷰 수 정 제 약 사 항 은 다 음 과 같 습 니 다 .
+
+뷰 의 SO] 상 수 나 AS 연 산 자 EE 함 수 가 사 용 된 산 술 식 으 로 정 의
+된 경 우
+
+집 계 함 수 (<0441, SUM, AVG, MAX, MIN 등 ) 가 사 용 된 경 우
+DISTINCT, GROUP BY, HAVINGO| 사 용 된 경 우
+
+두 개 이 상 의 테 이 블 이 연 관 되 어 정 의 된 BP
+
+변 경 할 수 없 는 HE 기 초 로 정 의 된 SS
+
+기 본 테 이 블 의 기 본 키 를 구 성 하 는 속 성이 포 함 되 지 않 은 경 우
+
+집 합 GAHUNION, UNION ALL, INTERSECT, EXCEPT/MINUS 등 )이 사
+용 된 ae
+
+WITH CHECK OPTIONO| 사 용 된 BF
+
+기타 순 환 관 계 M741 2| (CONNECT BY ... START WITH), ROWNUM 등
+이 사 용 된 경 우
+
+여 러 개 의 뷰 와 조 인 한 HE 실 행 시 반 드 시 AS 뷰 US Be(Merge)
+이 가 능 해 야 합 니 다 .
+
+조 인 뷰 에 서 1:4 의 테 이블 조 인 은 MF] 테 이블 키 가 보 존 됩 니 다 .
+
+-29-
+
+
+
+===== PAGE 60 =====
+
+
+
+===== PAGE 61 =====
+
+가 . 데 이 터 모 델 링 개 요
+1) DBMS2| 목 표
+
+- 접 근 의 유 연 성
+
+- 데 이 터 중 복 제거
+
+- 데 이 터 독 립성
+
+2) 데 이 터 모 델 링 의 목 표
+
+- 데 이 터 무 결 성 ( 엔 터 티 / 참 조 / 도 메인 / 업 무 )
+- 비 즈 니 스 규 칙 이 반 영 된 FAS 모 델
+
+- 가 독 성 있고 단 순 명 료 하 게 잘 표 현 된 680
+
+3) 데 이 터 모 델 링 의 원 칙 ( 추 상 화 )
+- =451(Abstraction) : 현 실 세 계 의 Hel 대상 정 보 를
+분 류 화 , 집 단 화 , 일 반 화 를 통 하 여 구 체 화 하 는 과 정
+
+데 이 터 모 델 링 의 접근 방 식 을 성 공 적 으 로 이 끌 기 위 한 3 가 지 원 칙 이
+있 습 니 다 .
+
+1. 커 뮤 니 케 이 션 원 칙
+2. 상 세 화 원 칙
+3. 논 리 적 표 현 의 원 칙
+
+오 늘 날 의 복 잡 한 현 실 세 계 를 표 현 할 수 있 도록 ABA 7HA|-BA(EE-
+R) 모 델 기 준 의 데 이 터 SAS 원 칙 인 추 상 화 기 법 에 대 하 여 상 세 히
+설 명 하 면 다 음 과 같 습 니 다 .
+
+1. 분 류 화 (<12551163400, IS-MEMBER-OF)
+
+공 통 성 질 들 로 특 성 화 되 어 있 는 현 실 세 계 객 체 의 클 래 스 를 하 나 의 개
+념 으 로 정 의
+
+같 은 성 질 을 갖 는 속 성 US 속 성 타 입 으 로 BF
+
+2. 집 단 화 (499『69240『, IS-PART-OF)
+
+각 각 의 구성 요 소 를 표 현 하 는 다 른 클 래 스 들 의 집 합 으 로 부 터 새 로 운
+클 래 스 를 정 의
+
+부 분 집 합 ( 요 소 )이 SOA 한 개 념 의 집 합 이 되 는 것
+
+속 성 타 입 들 을 엔 터 티 타 입 으 로 집 단 화
+
+3. 일 반 화 (660 라 리 123400, IS-A)
+
+두 개 이 상 의 클 래스 요 소 사 이 의 부 분 집 합 관 계 Bol
+
+유 사 한 성 질 의 클 래 스 를 상 위 클 래 스 로 통 합 하 여 새 로 운 클 래스 정 의
+엔 터 티 들 간 의 부 분 집 합 관 계 를 서 브 타 입 으 로 일 반 화
+
+-30-
+
+
+
+===== PAGE 62 =====
+
+
+
+===== PAGE 63 =====
+
+3. 데 이 터 모 델 링 이해 > 가 . 데 이 터 모 델 링 개 요
+
+【 2026 년 대 비 점 규 과 정 .
+4) 데 이 터 베 이 스 구 축 절 차
+
+Application 요 구 사 항 Information 요 구 사 항
+
+개 념 데 이 터 모 델 링 논 리 데 이 터 모 델 링
+
+FUNCTIONA|S3} E-R Data Model
+
+eee
+
+물 리 데 이 터 모 델 링 부 가 요 소 설 계
+
+‘Table 정 의 , Index, View,
+장 공 간 지 정
+
+DB 생 성 스 크 립 트 데 이 터 이 행 설 계
+
+DATABASE
+
+가 동 시 스 템
+
+정 감 완 HES ㅋ 91=
+
+
+===== PAGE 64 =====
+
+
+
+===== PAGE 65 =====
+
+— 데 이 터 베 이 스 상 세 구 축 절 차 |
+
+단 계 구 분 | $2 활 통 ” 활 동 설 명 주 요 산 출 물 산 출 물 설 명
+ㅠ . | ㆍ 데 이 터 모 델 의 Fe 골 격 에 해 당 하 는 핵 심 엔 밖:패:밝『끊프형 핵 심 엔 터 티 와 그 들 간 의 관 계 를 68 DiagramoZ 표
+Se 1 ㅣ 터 티 와 그 들 간 의 관 계 를 정 의 Diagram 현
+＊ 전 체 데 이 터 모 델 의 PES 잡는 개 념
+A OIE SES) 구 도 화 화 는 캐 빔 엔 터 티 정 의 서 | SSE! 핵 심 엔 터 티 에 대 한 정 의 내 역 을 명 세
+데 이 터
+모 델 링 ㆍ 개 념 데 이 터 모 델 을 상 세 화 하 여 데 이 터 에 대 한 | Relationship | SM SSE 는 리 적 데 이 터 구 조 를 태 Diagramo=
+논 리 데 이 터 ㅣ SAS 구 체 적 인 논 리 적 PAS 정 : Diagram 표 현
+모 텔 림 | ㆍ 사 란이 eet sof ee 사 항 들 이 이 | 엔 터 티 정 의 서 | 도 출 된 SE 엔 터 티 에 대 한 상 세 Bol 내 역 을 명 세
+정
+속 성 정 의 서 | 엔 터 티 별 구성 속 성에 대 한 상 세 Bo] 내 역 을 명 세
+모 델 로 부 터 관 계 형 더 베 이 스 ”
+룰 리 데 이 터 ㅣ eee 으삐탠시바핼낯캐{삐챔삐빼」『햐니 ROBO 실 제 로 데 이 터 를 저 장 하 기 위 한 테 이블 구 조
+= an SRT SSH Tra 테 이블 정 의 서 | 를 정 의 하 고 , 적 절 한 테 이 블 명 과 컬 럼 명 등 을 부 여 함
+모 델 링 | ㆍ 분 산 환 경 이 나 기타 사 안 에 따 라 하 나 의 논 리 테 이 블 명 과 컬 럼 명 은 표 준 단 어 사 전 을 이 용 함
+데 미 테 모 델 로 부 터 여 러 개 의 물 리 모 델 생 성 가 능 eet sees See asees
+베 이 스 설 * 테 이블 구 조 에 더 해 서 HOE 접 근성 향 상 을 _ | 。 。 gory | 테 이 블 에 저 장 된 데 이 터 에 대 한 빠 른 접 근 을 보 장 하
+계 위 한 인 덱 스 , 뷰 , 파 티 셔 닝 등 부 가 적 요 소 를 정 | " ' SA | 는 인 덱 스 의 구 성 을 정 의 함
+부 가 요 소 ㅣ 의
+설 계 _ | ㆍ 데 이 터 저 장 량 을 예 측 하 여 |/ ㅇ 개 선 을 위 한 저 | HBA 설 계 | AB 데 이 터 의 용 량 을 고 려 하 여 테 이 블 스 페 이 스 구
+빼뻬뼈」뻬룻 및 할 당 량 , 테 이블 저장 파 라 미 터 | 서 성 및 할 당 량 , 테 이블 저장 파 라 미 터 등 을 정 의 함
+등 을 정 의
+＊ 데 이 터 베 이 스 설 계 결 과 를 토다 저 장 공 간 상
+08 생 성 스 al ee pasos 토 ee S DB 생 성 스 크 | DB, Tablespace, Table, Index, View, Partition 등에
+크 립 트 작 성 : 및 클 을 위 한 50 스 크 립 트 를 작 립 트 대 한 DDL 문장
+성
+데 이 터
+ao 데 이 터 매 핑 | 현 행 시 스 템 의 테 이 블 , 컬 럼이 목 표 시 스 템 의 어 떤
+드 데 이 터 0 * 현 행 시 스 템에 존 재 하 는 데 이 터 를 목 표 시 스 템 | SSI 테 이 블 , 컬 럼에 어 떤 관 계 로 연 계 되 는 지 를 정 의 함
+으 로 옮 겨 가 기 위 한 HS, 추 출 , SA, 저장 대 매 핑 정 의 서 를 토 대 로 현 행 시 스 템 의 데 이 터 를 목 표
+설 계 상 및 방 법 등에 대 해 정 의 데 이 터 이 행 시 스 템 으 로 옮 기기 위 한 절 차 와 관 련 프 로 그 램 , 작 업
+설 계 서 | 스 템 으 로 Q7/7| 위 한 절 차 와 관 련 프 로 그 램 , 작 업
+
+순 서 , 자 동 화 ( 스 케 줄 링 ) UA 등 을 Bole
+
+-32-
+
+
+===== PAGE 66 =====
+
+
+
+===== PAGE 67 =====
+
+5) WHAI-Z#Al(Entity-Relationship Model) 모 델 링 기 법 |
+
+(41) 7H#l-2474 (Entity-Relationship Model) 모 델
+
+- 구 조 화 된 데 이 터 를 표 현 하 기 위해 사 용 하 는 추 상 화 ,
+개 념 화 된 데 이 터 모 델
+
+— 다 양 한 현 실 세 계 ( 뷰 ) 에 대 한 단 일 화 된 설 계 안 AS
+
+(2) 관 계 형 모 델 이론 |
+
+개 체 - 관 계 모 델 에 서는 시 스 템이 요 구 하 는 데 이 터 와 그 요 구 사 항 에 대
+해 Top-down 방 식 으 로 개 념 화 된 데 이 터 SAS 만 들 어 접 근 합 니 다 .
+개 체 (6086/) 와 그 들 간 의 Zi|(Relationship)S 통 해 데 이 터 를 설 명 하 고
+묘 사 합 니 다 .
+
+(Extended Entity-Relationship Model, EE-R 모 델 ) 이 만 들 어 졌
+일 반 적 으 로 개 체 - 관 계 모 델 이 라 고 하 면 이 확 장 된 개 체 - 관 계 모
+
+델 을 의 미 합 니 다 .
+
+관 계 데 이 터 모 델 의 중 요 한 용 어 를 정 리 하 면 다 음 과 같 습 니 다 .
+
+2124/0] (relation) : EMP
+
+핵 심 요 소 설 명
+데 이 터 구 조 사 용 자 가 데 이 터 를 인 식 하 는 2 차 원 의 관 계
+(Data 54014『6)| 테 이블
+데 이 터 at 사 용 자 가 관 계 테 이 블 에 행 하 는 일 련 의 처
+(Data 리 형 태
+Manipulation)
+데 이 터 무 결 성 관 계 테 이 블 에 존 재 하 는 데 이 터 의 정 확 성 |
+(Data Integrity) | 과 일 관 성 을 유 지 하 기 위 한 AS 규 칙
+(3) Top-down 방 식 데 이 터 구 조 상 세 화
+
+- JHA 데 이 터 모 델 (Conceptual Data Model)
+- 2] 데 이 터 모 델 ( ㄴ 9163! Data Model) |
+- 물 리 데 이 터 모 델 (Physical Data Model) |
+
+애 트 리 뷰 트 | EMPNO | ENAME
+키 형 태 PK
+
+Null/Uniquel_NN,U__| 침장
+견 본 꽤 1001_ | 박 동 호
+
+1002 ㅣ 이 수 아
+
+데 이 터
+강 승 희
+
+DEPTNO 릴 레 이 션
+
+스 키 마
+
+> FZ (tuple)
+
+통
+
+1003
+
+카 디 널 리 티 : 투 플 의 수
+(cardinality)
+
+Yue
+차 수 (469『66) : 4
+
+-33-
+
+
+
+===== PAGE 68 =====
+
+
+
+===== PAGE 69 =====
+
+6) 데 이 터 Fae
+- 업 무 규 칙 에 따 라 데 이 터 의 일 관 성과 정 확 성 유 지
+
+(1) 실 체 무 결 성 4! (entity integrity rule)
+- 주 식 별 자 () 는 Null 값 을 포 함 하 지 BS
+- Unique
+= Not Null
+- Minimal Set
+
+(2) HA FZ 774! (referential integrity rule)
+- 관 계 테 이 블 의 SE 외 래 ABAMFK) 값 은 참 조 되 는
+테 이 블 의 주 식 별 자 ( 만 ) 값과 일 치 하 거 나 NULL Bt
+
+- 입 력 규 칙 00568 미 6)
+: 하 위 실 체 의 Instances 입 력 할 때
+
+- 참 조 무 결 성 규 칙 에 는 입 력 규 칙 과 삭제 규 칙 이 있 습 니 다 .
+
+- 데 이 터 베 이 스 설 계 관 점 에 서 선 택 하 지 말 고 , 사 용 자 의 업 무 규 칙 에 따
+
+라 적 절 한 규 칙 을 선 택 해 야 합 니 다 .
+
+=
+
+Dependent
+
+Automatic
+
+Nullify
+
+Default
+
+Customized
+
+No Effect
+
+~34-
+
+
+
+===== PAGE 70 =====
+
+
+
+===== PAGE 71 =====
+
+— 삭제 / 수 정 74! (Delete / Update Rule)
+: 상 위 실 체 의 Instances 삭 제 하 거 나 그 것 의 주 식 별 자 틀
+수 정 할 때
+[ 게 ㅇ 설 명
+Restrict 대 응 되 는 하 위 실 체 의 Instance7} 없 는 경 우 에 만 상 위 실 체 Instance 삭 제 를 허 용
+
+Cascade 상 위 실 체 instance2| 삭 제 를 항 상 허 용 하 고 , 대 응 되 는 하 위 실 체 의 Instances 자 동 삭제
+
+'
+Nullify Key 2 Null 값 으 로 수 정
+
+상 위 실 체 |105630<6 의 AMS SS 허 용 하 고 , 대 응 되 는 하 위 실 체 의 instance7+ 존 재 하 면 1219] Foreign
+Key 를 기 본 값 으 로 수 정
+
+Default
+
+Customized | 특 정 한 AS 조 건이 만 족 되 는 경 우 에 만 상 위 실 체 instance] 삭 제 를 허 용
+No Effect 상 위 실 체 Instance 삭 제 를 조 건 없 이 허
+
+- Et]2l(omain) |Z 하 나 의 속 성이 취 할 수 있 는 같 은 타 입 의 모 든
+
+네 이블 내 의 무 튼 염에 . 캔 한 무 켈 섬 Al 도 메인 무 결 성 FAS 주 어 진 속 성 값 이 그 속 성이 정 의 된 도 메 인에 속
+- = 1 Sere aes
+
+한 값 이 어 야 SS 규 정 하 는 것 입 니 다 .
+- 데 이 터 타 입 , 길 이 , HS 값 , 기 본 값 , 유 일 성 , Null OF
+
+(3) 도 메 인 무 결 성 규 칙 (400731 ㅁ 10169 rule) 원 자 값 들 의 집 합 을 의 미 합 니 다 .
+등에 관 한 업 무 규 칙 규 정
+|
+
+
+===== PAGE 72 =====
+
+
+
+===== PAGE 73 =====
+
+7) 데 이 터 모 델 구성 3 요 소
+
+3 요 소
+
+： 설 명
+
+EE] (Entity)
+
+* 개 체 또 는 실 체
+
+* 기 업 에 서 지 속 적 으 로 저 장 하 고 관 리 해 야 할 대상
+
+＊ 정 보 로 관 리 되 어 야 하 는 식 별 가 능 한 사 람 , 장 소 , 사 물 , 사 건
+개 념 ((00735 81466, 1992)
+
+* 하 나 의 관 리 대상이 엔 터 티 가 되 기 위 해 서는 두 개 이 상 의 속
+성 을 가 져 야 함
+
+44 (Attribute)
+
+* 실 체 내 에 서 관 리 하 고 자 하 는 정 보 들 의 항 목
+* 더 이상 분 리 되 지 않 는 단 위 값 (001 ㅇ value)
+종 속 되 는 명 사 적 단 어 들 로 생 성 되 어 짐
+
+관 계 (8613005010)
+
+는 연 관 ( 이 항 관 계 모 델 )
+* 데 이 터 간 에 존 재 하 는 업 무 관 계 를 보 여 주 는 것
+
+Go 마 지 막 정 비 밀 자
+Do 등 록 말 스 일 자
+
+차 량 구 분
+
+ㅁ ㅁ 현 재 주 행 계 절 보
+ㄱ ㅁ 기 름 캠 크 릉 량
+
+ㅁ ㅇ 마 디 오 작 족 매 부
+ㅁ 기 준 요 금 400 당 )
+
+분 됩 니 다 .
+- 예 를 들 어 , 실 체 는 AS, SS, 시 설 물 , … 이 라 면 ,
+
+Instance= 김 수 동 , 강 성 순 , 이 진 만 , . 냉 장 고 ,
+비 디 오 , 세 탁 기 , .…. 등 을 말 합 니 다 .
+
+De 고 객 번 호
+Oo 고 객 구 분
+oe ee ons foe
+ㅁ 계 약 일 자 , 52908
+드 ㅁ 문 행 전 주 행 거리
+ㅁ ㅁ 문 행 추 주 행 거리
+0 ㅁ ㅇ 기 준 요 금 000 당 )
+Oo Bano
+10 메 심 렌 탈 시 작 일 자 ㄷ ㅁ 0 운 전 먼 허 랄 급 시도
+ㅁ ㅇ 떼 성 렌 탈 증 료 일 자 0 면 허 번 호
+Do RS 적 성 검 사 릴 자
+
+불 량 고 객 거부
+Do 블 량 모 객 사 뮤
+Clo 자 택 전 화 킨호
+
+Relationship
+
+고 객
+
+-36-
+
+
+
+===== PAGE 74 =====
+
+
+
+===== PAGE 75 =====
+
+8) 데 이 터 모 델 링 표 기 법
+
+- 개 체 - 관 계 모 델 의 표 기 법 사 례
+
+표 기 법
+
+Chen Notation
+
+“Peter ChenO| 제 안 한 논 문 에 서 제 시 (1976)
+* 복 잡 한 모 델 을 표 현 하 기 에 는 공 간 을 많 이 차 지 ( 단 점 )
+
+* 현 재 는 실 무 보 다 주 로 연 구 실 수 준 에 서 사 용
+
+정 보 공 학 표 기 법
+(IE Notation)
+
+* 제 임 스 OFElJames Martin)
+Crow's Foot Model
+* 가 장 널 리 시 는 표 기 법
+
+* 서 브 타 입 과 같 은 개 체 집 합 표 현 에 공 간 을 BO]
+차 지 ( 단 점 )
+
+바 커 표 기 법
+(Barker's Notation)
+
+* 리 차 드 HA (Richard Barker) (1986)
+
+＊ 직 관 적 이 해 성이 뭐 어 나 고 구 체 적 이 고 상 세 한 표 현성
+및 공 간 활 용 의 장 점
+
+ㅁ 구 성 원 런 오
+
+Of 기 업 02090.
+
+IDEF1X
+
+* 미 국 방 부 , 정 보 / 데 이 터 SASS 위 한 표 준 SH (1986)
+
+* 널 리 사 용 되 지는 않 음
+
+비
+
+(> onen 12m» 29009] cin)
+
+tetanan
+
+
+
+===== PAGE 76 =====
+
+
+
+===== PAGE 77 =====
+
+9) 모 델 구 성 요 소 표 현 법
+(1) Mal(Entity) / $8 (Attribute) FH
+- 엔 터 티 명 은 단 수 명 사 로 표 현
+- HA 표 기 법 속 성 표 현 시
+식 별 자 (#) / 필 수 (*) / 선 택 (0) 속 성 구 분 자 사 용
+
+뭄 엔 터 티 명
+
+직 원
+
+<<I/E 표 기 법 >> <<Barker 표 기 법 >>
+
+-38-
+
+
+
+===== PAGE 78 =====
+
+
+
+===== PAGE 79 =====
+
+(2) 관 계 (82184005010) 표 현
+- 두 실 체 사 이에 선과 관 계 명 으 로 표 시
+
+구 분
+
+표 기
+
+2
+뜨
+빈기
+
+식 별
+
+(Identification) ——< 4484
+선 택 : 선 택 적
+(Optionality) : 필 수 적
+
+(Degree, Cardinality)
+
+ee - ㅡ < .: 하 나 이상
+
+모
+완
+누
+
+{ Toe '
+。 # eae
+| _m" * 단 가
+
++ 주 문 금 액
+
+반 드 시 있 으 며 각 EMME 단 하 나 의 주 문 을 반 드 시 포 함 합 니 다 .
+예 제 2)
+
+부 서
+# 부 서 코드
+* 부 서 명
+
+택 성 ) 이 고 1 : \ 관 계 ( 기 수 성 ) 라 고 할 수 있 습 니 다 . 즉 , 각 부 서는 하 나
+
+이 상 의 직 원 이 있 을 수 YOO 각 AAS 단 하 나 의 부 서 에 반 드 시 소
+속 되 어 야 합 니 다 .
+
+Ch 1 :1 기 수 성 의 경 우 에 는 선 택 성이 필 수 인 Fo] 상 위 실 체 이 고 , 선
+택 인 So] 하 위 실 체 입 니 다 . 그 리 고 , M:M 기 수 성은 관 계 실 체 가 도
+출 되 고 1 : \ BAS 해 소 되 어 야 합 니 다 .
+
+드 76 ~39-
+
+
+
+===== PAGE 80 =====
+
+
+
+===== PAGE 81 =====
+
+(3) 서 브 타 입 (6848-1\66) 표 현
+
+— 상 위 집 합 (50668- ㅜ \86) 의 부 분 집 합
+
+- 자 신 의 속 성 이 나 독 립 적 인 관 계 를 가 짐
+- 서 브 타 입 은 ME 중 첩 되 지 않 아 야 하 며 그 전 체 집 합 인
+
+SUPER-TYPE 과 1:1
+
+SUPER-TYPE
+
+<I/E 서 브 타 입 의 예 >
+
+<Barker 서 브 타 입 의 예 >
+
+- 오 늘 날 의 복 잡 한 현 실 HAS 표 현 할 수 UES 확 장 된 개 체 - 관 계 (66-
+R) SAS 서 브 타 입 의 개 념 을 도 입 했 습 니 다 . 정 확 한 의 미 로는 서 브타
+입 (508-106) 엔 터 티 이며 그 것 의 전 체 집 합 인 슈 퍼 타 입 (50868-7/06)
+의 부 분 집 합 입 니 다 .
+
+- 50068-706 이 란 SUB-TYPES 가 지는 64111* 를 말 합 니 다 . SUPER-
+TYPES 각 SUB-TYPESS| 공 통 적 인 속 성과 관 계 를 보 유 합 니 다 .
+
+- 자 신 의 속 성 이 나 관 계 를 가 지 지 Be SUB-TYPES 존 재 할 수 있 으 나
+이런 경 우 는 차 별 성 을 위 하 여 일 반 적 인 속 성 으 로 처 리 하 는 것 이 SE
+니 다 .
+
+- SUPER-TYPES| BE 인 스 턴 스는 508-1\06 중 단 하 나 와 반 드 시 연 결
+됩 니 다 . 그 리 고 , 50068-1\06 과 SUB-TYPES 결 코 부 모 : 자 식 관 계 가
+으[「 Ct. (SALevel)
+
+-40-
+
+
+
+===== PAGE 82 =====
+
+
+
+===== PAGE 83 =====
+
+(4) 배 타 적 (6×01451\6) 관 계 표 현
+- 어 떤 Entity} 두 개 이 상 의 CHE Entity] 합 집 합 과
+RelationshipS 가 지는 것 ( 아 크 ( 사 ㅇ ) 관 계 )
+- 아 크 (300) 내 Relationship 기 수 성이 동 일
+- 배 타 적 관 계 는 항 상 Mandatory0[7{L} Optional
+- 배 타 적 관 계 는 반 드 시 하 나 의 Entity oust 속 해 야 함
+
+하 나 의 관 계
+로 통 합
+
+(5) &#H(recursive) 관 계 표 현
+- 계 층 구 조 의 통 합 ( 수 직 적 통 합 )
+~ 순 환 모 델 은 HEA] Optional 관 계
+
+x
+
+니 다 . 쁘뽀 밴쁘삐 이 해 하 고 씬으으 땐으무 [『미." 째 ×뼈쌔『 HE 관
+
+- #2 모 델 은 AS 구 조 의 6146/ 를 하 나 의 Entity SHS 때 나 타 나는
+구 조 입 니 다 . 따 라 서 , 하 나 의 순 환 6706/ 는 2 Entity2] SE 속 성 을 포
+함 해 야 SUCH. 그 리 고 , 최 상 위 ASS 더 이상 부 모 를 가질 수 gion
+로 반 드 시 양 쪽 BS Optional 관 계 입 니 다 .
+
+유 연 한 구 조 입 니 다 .
+
+
+
+===== PAGE 84 =====
+
+
+
+===== PAGE 85 =====
+
+10) E-R 다 이 어 그 램 £7] (Chen Notation)
+
+표 기
+
+의 미
+
+개 체 타 입
+
+- Chen Notation 표 기 법 에 서 중 요 한 개 념 몇 가 지 를 살 펴 보 겠 습 니 다 .
+
+키 를 명 세 할 수 없 는 개 체 를 의 미 합 니 다 . 반 면에 자 신 의 애 트 리 뷰 트로
+구 성 된 키 를 가 진 개 체 타 입 을 강 한 기
+
+약 한 개 체 타 입
+
+애 트 리 뷰 트
+
+키 애 트 리 뷰 트
+
+부 분 키 애 트 리 뷰 트
+
+다 중 값 애 트 리 뷰 트
+
+복 합 애 트 리 뷰 트
+
+유도 애 트 리 뷰 트
+
+전 체 참 여 개 체 타 임
+
+라 합 니 다 . 그 리 고 , 이 두 개 체 간 에 는 존 재 SS(existence
+
+- Chen Notation 표 기 법 으 로 예 를 들 면 [* 과 같 습 니 다 .
+
+- 위 의 예 를 바 커 표 기 법 으 로 표 현 하 면 다 음 과 같 습 니 다 .
+
+대부
+# 대 부 번 호
+* 대 부 금 액
+
+
+
+===== PAGE 86 =====
+
+
+
+===== PAGE 87 =====
+
+. 2026 년 대 비 정 규 과 정
+LE. 개 념 데 이 터 모 델 링
+
+- 개 념 데 이 터 모 델 링 은 대 상 을 Fe 엔 터 티 로 한 정 한 다 는 것 일 뿐 논 리
+
+1) 개 념 데 이 터 모 델 링 절 차 데 이 터 모 델 링 의 일 부 분 에 포 함 됩 니 다 .
+
+- 데 이 터 모 델 의 주 요 는 핵 심 엔 터 티 - 해 당 조 직 의 업 무 요 건과 표 준 을 고 려 하 여 개 념 모 델 링 작 업과 참 조 모
+TOIL 모 델 의 주 요 골 력 에 해 탕 하 는 핵 심 엔 터 티 와 그 를 텔 링 작 업 을 수 행 한 후 논 리 / 물 리 상 세 모 델 링 을 진 행 합 니 다 . 개 념 모
+간 의 관 계 를 정 의 델 링 및 참 조 모 델 링 작 업 은 논 리 / 물 리 모 델 링 과 별 도 로 조 직 의 업 무
+
+요 건 에 따 라 지 속 적 으 로 개 선 하 고 조 정 하 는 작 업 을 수 행 해 야 합 니 다 .
+
+전 사 모 델 관 리
+
+정 감 완 품 를 르
+
+-43-
+
+
+
+===== PAGE 88 =====
+
+
+
+===== PAGE 89 =====
+
+2) 개 념 데 이 터 모 델 구성 요 소
+- 주 제 영 역 , 핵 심 데 이 터 집 합 , 관 계 , 핵 심 속 성 , 식 별 자 등
+
+주제 영 역 -
+
+＊ 데 이 터 의 집 합
+
+＊ 하 위 주제 영 역 또 는 데 이 터 집 합 틀 로 구성
+업 무 기 능 과 대 응
+
+데 이 터 의 보 관 단 위
+힌;쁘 서 브 젝 트 영 역 에 퀄쏴
+
+데 이 터 집 합 과 데 이 터 집 합 간 의 연 관 관 계
+
+FK (Foreign Key) = 구 현 됨
+
+Se
+= 데 이 터 팬맵쁘 특 성 을 나 타 내 는 항 목 으 로 중 요 속
+성 을 정 의
+
+＊ 、 구 체 적 인 데 이 터 값 을 보 관 하 는 단 위
+( 컬 럼 : Column)
+
+식 별 자 … …
+니 프으모 맵폐뻬 훼맨힌실 끄맨쎌 궤대 빠땐
+＊  PK(Primary Key= 구 현 됨 )
+
+고 객
+Fs DAD
+
+wet” |e By
+af Oo. 고 객 쿠 부
+ㅁ * 고 객 구 분 코드
+
+영 업 조 직
+
+O# 조 직 [0
+[ 시 작 일 자
+[ ㅇ 페 쇄 일 자
+
+Oe 892400 FE
+eS
+
+조 직 변 경 이 력
+
+ㅁ # 조 직 [0(@
+디 # 시 작 열 자
+Os 종 료 일 자
+Oe 밴 경 구 분 코드
+
+-44-
+
+
+===== PAGE 90 =====
+
+
+
+===== PAGE 91 =====
+
+3) 주제 영 역 정 의
+(1) 주 제 영 역 (545]60+^628) 의 개 념
+- 기 업 이 사 용 하 는 데 이 터 의 최 상 위 집 합
+
+(2) 주 제 영 역 정 의 목 적
+- 전 체 데 이 터 의 계 층 적 구 조 파 악 에 도 움
+- 분 석 의 최 상 위 단 위 역 할 로 품 질 확 보 에 기 여
+
+- 주제 SS 계 층 과 AS 기 능 AS 간 의 대 응 관 계 Hel
+
+(3) 주제 영 역 의 명 명
+- 보 편 적 업 무 용 어 , 유 일 한 단 수형 BAL
+- 데 이 터 그 룹 을 의 미 하 는 BO AS
+
+(4) 주제 SS Bel Bat
+
+원 직 및 방 향 성 분 석
+
+AR 모 델 분 석
+
+주제 영 역 은 데 이 터 를 하 향 식 으 로 분 석 하 는 데 도 움 을 주 며 , 주제 영 역
+을 계 층 적 으 로 표 현 할 수 있 어 주제 영 역 을 분 해 하 면 하 위 수 준 의 주
+제 영 역 이 나 엔 터 티 가 나 타 납 니 다 .
+
+(cohesion) = 0} 하 며 넘: 간 의 삐뻗뻔켠몬므랍욘대 낮 아 야 한
+다 는 원 칙 과 도 동 일 한 원 리 입 니 다 . 주제 SY 정 의 는 데 이 터 분 석 과
+정 에 서 데 이 터 통 합 과 밀 접 한 관 련 성이 있 습 니 다 . 어 떻 게 주제 SAS
+분 류 하 는 가 에 따 라 통 합할 데 이 터 집 합 을 용 이 하 게 관 리 할 수 있 기 때
+문에 매 우 중 요 성이 높 습 니 다 .
+
+분 석 대상 데 이 터 를 상 위 수 준 에 서 파 악 하 기 위 하 여 전 사 적 인 관 점 에
+서 GOES 분 류 하 게 됩 니 다 . 그 결 과 를 주제 영 역 이 라 는 이 름 으 로
+
+관 리 하 는 것 입 니 다 .
+
+\
+
+주제 영 역 의 명 칭 은 AA 업 무 에 서 보 편 적 으 로 사 용 하 는 AF SHS
+유 일 한 ASS BAAS 사 용 하 는 것 이 바 람 직 합 니 다 . 예 를 들 어 , 인 사 ,
+회 계 , 판 매 , 생 산 등이 주제 영 역 명 칭 으 로 사 용 될 수 있 습 니 다 .
+
+또 한 , AF BSS 의 미 하 는 SS 배 제 하 고 데 이 터 관 점 의 데 이 터
+ASS 의 미 하 는 이 름 을 사 용 해 야 합 니 다 .
+
+데 이 터 분 류
+지침 정 의
+
+주제 영 역 〉
+도 식 화
+
+* 주 제 영 역 분 류 AA
+과 기 준 도 출
+
+* 주 제 영 역 간 의 AS
+및 관 계 의 도 식 화
+
+-45-
+
+
+
+===== PAGE 92 =====
+
+
+
+===== PAGE 93 =====
+
+(5) 주제 SS SH 원 칙 -
+- 데 이 터 SS 최 소 화
+- 데 이 터 확 장 성 보장
+- 데 이 터 관 련성 및 편 의 성 확 보
+
+데 이 터 설 계 는 흔 히 건축 설 계 와 비 교 되 어 설 명 됩 니 다 . 공 단 이 나 아 파
+트 단 지 를 설 계 할 때 의 블 럭 별 설 계 와 데 이 터 설 계 시 의 주제 영 역 별
+설 계 를 대 비 해 보 면 주제 영 역 설 계 시 고 려 사 항 과 그 에 Ge 분 류 원
+AS 도 출 할 수 있 습 니 다 . SS 건축 및 데 이 터 설 계 시 고 려 하 는 사
+항 입 니 다 .
+
+< 데 이 터 SS 최 소 화 >
+
+동 일 한 기 능 을 하 는 자 원 ( 지 역 및 정 보 )이 SH 정 의 되 어 낭 비 되 지 않
+도록 체 계 적 인 분 류 작 업 필 요 ( 데 이 터 통 합 의 기 반 )
+
+< 데 이 터 확 장 성 보 장 >
+
+향 후 자 원 ( 지 역 및 정 보 )이 추 가 - 확 장 되 는 AS 고 려 하 여 설 계
+
+< 데 이 터 관 련성 및 편 의 성 확 보 >
+
+타 자 원 ( 지 역 및 정 보 ) 과 인 접 성 을 고 려 해 서 설 계
+
+고 객 의 편 의 ( 요 건 ) 를 고 려 한 자 원 내 의 핵 심 적 인 지 역 표 시 ( 공 원 , 놀이
+터 / 핵 심 데 이 터 집 합 )
+
+핵 심 적 인 지 역 간 의 관 계 표 시 ( 도 로 / 데 이 터 관 계 )
+
+참 조 가 능 한 표 준 화 된 타 지 역 설 계 모 델 참 고
+
+- 주제 영 역 분 류 사 례 를 살 펴 보 면 다 음 과 같 습 니 다 .
+
+FASY SLR
+주 4(8'9 APA
+
+데 이 터 관 점 | YS 발 생 시 키 는 주 체 , 대상 및 행 위 등 데 이 터 관 점 에 서
+의 분 류 | FOS 생 성 시 키 고 사 용 하 는 유 형에 근 거 하 여 분 류 함
+업 무 요 건 | . 업 무 요 건 변 경 에 대 해 서 데 이 터 구 조 의 HAS 최 소 화 하
+추 가 에 대 한 ㅣ기 위 해 서는 동 일 한 유 형 의 데 이 터 를 본 질 이 희 석 되 지 않
+유 연 성 보장 | = 한 도 내 에 서 최 대 한 집 합 을 통 합 해 야 함
+
+주제 영 역 간 | SA 부 분 을 YS 상 세 하 게 분 류 하 거 나 , 분 류 방 식 이 타
+균 형 유 지 | 영 역 과 다 른 방 식 으 로 되 지 않 도록 전 체 적 인 BY 유 지 함
+업 무 ASE | Fo] 특 화 시 킬 수 있 는 내 용 과 일 반 화 시 킬 수 Ye 내 용
+고 려 의 적 절 한 조 화 를 통 하 여 최 적 화 된 분 류 체 계 를 수 립 함
+
+1.1 고 객 기 본
+
+
+
+===== PAGE 94 =====
+
+
+
+===== PAGE 95 =====
+
+4) 후 보 엔 터 티 선 정 | | - 엔 터 티 후 보 를 선 정 하 는 과 정 에 서 엔 터 티 를 정 의 하 려 고 하 면 수 평 적
+사 고 가 무 너 지 기 쉽 습 니 다 . BS 일 의 FS 일 정 하 게 가 져 가 야 합 니 다 .
+(1) 엔 터 티 후 보 의 수 집 아래 그 림 의 각 삼 각 형 마 다 잘 못 이 있 으 면 삼 각 형 의 크 기 는 커 지 기 때
+- Reverse ERD, Document 문에 각 삼 각 형 마 다 100 점 을 WES 해 야 하 는 것 이 중 요 합 니 다 .
+
+- 인 터 넷 / 홈 페 이 지 검 색 , Interview
+- 보 고 서 , 현 장 조 사
+
+- 관 련 전 문 서 적 , 타 시 스 템 자 료
+
+주 의 시 황 - 엔 터 티 후 보 의 BSS 없 더 라 도 심 증 만 YOR 일 단 후 보 로 선 정 하 여
+- 엔 터 티 가 능 성이 있 다 고 예 상 되 면 일 단 검 토 대 상에 포 함 ASM 정 련해 나 가 야 합 니 다 . 사 용 자 의 설 명 에 의 존 하 지 말 고 자 신
+
+버루 킴 게 Meee wel 에 터 티 저 격 류 투 1 진 8매 : 폼 나 이 이 해 될 때 까 지 파 악 해 나 가 야 합 니 다 .
+~ 버루 골개 생 락 하 지 밝 고 앤 터 티 자 격 뮤 루 ( 짐 함 / 만 판 단 - 일 단 후 보 로 선 정 했 다면 핵 심 적 인 SAS 머 리 속 에 그 려 두 어 야 합 니
+
+- 비 슷 한 통 의 어 가 있 더 라 도 함 부 로 버 리 지 말 것 다 . 다 양 한 엔 터 티 후 보 들 간 의 관 계 와 업 무 적 SA 용 어 들 로 인 하 여
+- 헤 넘 이 보 추 한 대 삼 은 일 처 토그 게 념 플 장 식 수 준 에 서 이해 스 스 로 혼 란 에 빠 질 수 있 기 때 문 입 니 다 .
+
+될 695 들 - 그 리 고 , 단 어 하 나 하 나 에 집 중 해 서 판 단 해 야 하 며 , 상 식 적 이 라 고 쉼
+- 프 로 세 스 ( 처 리 과 정 ) 에 너 무 연 연 하 지 말 것 게 생 각 하 지 말 아 야 합 니 다 .
+- 예 외 BS (Exception Case) of Lis 집 착 하 지 말 것 | | - Mee 후 보 의 개 념 정 립 에 서는 후 보 의 최 초 상 태 는 단 지 단 어 일 뿐 이
+
+며 애 매 한 대 상 으 로 검 증 할 수 는 없 으 므 로 우선 그 개 념 을 명 확 하 게
+정 립 해 야 합 니 다 . 예 를 들 어 , 직 원 이란 엔 터 티 후 보 가 있 다면 회 사 에
+(2) 엔 터 티 후 보 의 식 별 서 정 규 직 으 로 근 무 하 는 사 람 으 로 만 한 정 할 것 인 지 외 주 직 원 , 아 르 바
+이 트 도 포 함 할 것 인 지 등 여 러 가 지 를 판 단 해 야 합 니 다 . 그 래 서 , 사 전
+
+- 엔 터 티 후 보 의
+2220 적 의 미 보 다 는 OF 개 체 로 구 성 되 는 집 합 인 지 가 중 요 합 니 다 .
+
+- 관 리 대상 후 보 의 선 정 - 관 리 대상 후 보 의 선 정 은 " 우 리 가 관 리 하 고 자 하 는 집 합 인 가 ?" 라 는 간
+
+- SEE] 후 보 의 집 합 여 부 확 인 단 한 질 문 하 나 로 해 답 을 찾 을 수 있 습 니 다 . 현 재 관 리 하 고 있 거 나 앞
+
+으 로 관 리 해 야 하 는 집 합 들 이 있 는 데 이 중 에 서 관 리 해 야 하 는 집 합 이
+무 엇 인 지 선 정 을 하 는 것 입 니 다 .
+- 그 리 고 , 엔 터 티 후 보 의 집 합 여 부 확 인 은 집 합 이 가 로 (3064{6) 와 세
+로 00563066) 를 2 개 이상 가 진 면 적 인 지 여 부 를 확 인 하 는 것 입 니 다 .
+
+-47-
+
+
+===== PAGE 96 =====
+
+
+
+===== PAGE 97 =====
+
+- 뽀싫 데 이 터 뛴뺀 으매으도대 학 생 , 교 수 , 과 목 처 럼 개 체 aes 개 체
+
+(3) 엔 터 티 SES 분 류 |
+
+1. 집 합 의 분 류
+- Wal 집 합 : 모 든 의 주 체 나 대상이 되 는 집 - QEIE]S Key, Main, Action S22 분 류 하 는 목 적 은
+Wal 침함 : 모 든 행 워 의 주 체 나 대상이 되 는 집 합 에 서 우선 AS HSS 선 별 하 기 위 함 입 니 다 . 수 집 된 많 은 엔 터 티 후
+
+- 행 위 집 합 : 개 체 집 합 간 의 관 계 를 통 해 생 성 된 집 합 4 보 중 에 서 어 떤 것 이 중 요 한 것 인 지 , 무 엇 부 터 분 석 해 나 가 야 하 는 것
+
+인 지 를 파 악 해 야 합 니 다 . 숲 을 보 지 못 한 채 잔 가 지 부 터 먼 저 분 석 하
+는 AS AA 실 제 비 즈 니 스 의 복 잡 성에 AAS 빠 지 게 되 는 WES
+| 범 할 + 있 습 니 다 .
+
+2. 엔 터 티 의 분 류
+
+: 분 류 ag 특 징 예 시
+* 데 이 터 발 생 의 주 체 나 목 적 어
+
+10 601 | 7 창 조 된 실 체 ( 시 조 , 줄 기 ) _ | 자 신 의 부 모 를 갖 지 않 음 _ | ㆍ 사 원 , 부 서 , 상 품 , 고 객
+＊ 잘 변 하 지 않 음
+
+imentity | " 부 모 로 부 터 nee 실 체 | Be 자 손 을 가 짐
+14810 6010 | 지만 하 위 에 자 손 을 거 느 | BS ES 가 침 . . | . 게 약 공 사 , 카 드 , 계 좌
+
+린 실 체 ( 원 조 , BS 가 지 )
+“ 하 는 업 무 ( 자 손 , ｜ SA 부 모 를 가 짐 .
+Action Entity | 우제 방 생 하 는 임 무 ( 자 손 . ㅣ . 많 은 부 모 를 가 짐 Het wea, 계 좌 O14, 카
+
+* 자 주 변 경 , 지 속 적 증 가
+
+8. 데 이 터 영 역 별 분 류 - 코 드 성 엔 터 티 의 Key Entity 선 정 기 준 은 다 음 과 같 습 니 다 .
+
+- 엔 터 티 의 명 확 화 - 친 자 식 엔 터 티 , 자 신 만 의 다 양 한 속 성 , 여 러 엔 터 티 및 다 양 한 종 류 의
+- 데 이 터 클 래 스 의 정 의 | 관 계 를 가질 것 인 가 ?
+_ 데 이 터 영 역 ㅇ 대상 엔 터 티 후 보 - SHEL 엔 터 티 후 보 에 대 해 유 사 한 성 격 을 가 졌 는 지 여 부 를
+레 태 = 려 판 단 하 여 데 이 터 영 역 별 로 분 류 합 니 다 . 데 이 터 영 역 별 로 분
+사 람 API, 가 입 자 , 회 원 , 고 객 , 학 생 , 교 사 , 환 자 , 협 력 사 AI, Ba OGM 그 룹 핑 Feet 범 위 를 . 판 단 하 고 이 들 을 CIEE
+물 건 * 부 품 , 원 재 료 , 연 료 , 저 장 품 , 상 품 , 건 물 , 운 송 센 터 , |. 하 는 적 절 한 엔 터 티 정 의 가 쉬 워 집 니 다 .
+
+사 건 ALE, 수 주 , 주 문 , 발 주 , 재 해 , DS, 사 건 , 신 고 , 입 고 , 출 고 ,…
+개 념 * 판 매 목 표 , 생 산 계 획 , 평 가 기 준 , 할 인 기 준 , 배 부 기 준 , 공 법 , ..
+
+4-212 등 뒤 -48-
+
+
+===== PAGE 98 =====
+
+
+
+===== PAGE 99 =====
+
+5) 핵 심 엔 터 티 정 의 니
+
+(1) 엔 터 티 자 격 검 증
+1. 집 합 의 순 수성 Hel
+ex) 피 보 험 자 = 피 보 험 ( 보 험 수 혜 대 상 자 로 위 촉 된 행 위 )
++ 자 ( 보 험 수 혜 대 상 자 가 된 개 체 )
+=> 행 위 와 개 체 의 결 합 이 므 로 관 계 임
+
+]
+
+2. 동 질 성 범 위 결 정
+- 대 상 들 간 에 하 나 의 동 등 한 본성 또 는 성 질 등 을 공 유
+
+- 엔 터 티 자 격 AS 요 소 상 관 관 계
+
+|
+
+- 핵 심 엔 터 티 정 의 란 엔 터 티 후 보 로 도 출 한 대 상 들 이 엔 터 티 요 건 에
+맞 는 지 확 인 하 고 Key 엔 터 티 와 Main 엔 터 티 를 정 의 해 나 아 가 는 과 정
+입 니 다 .
+
+ze | 확 장 성
+
+동 질 성 az 증 가
+
+| Sea ae 감 소
+
+집 합 의 동 질 성과 독 립 성은 상 반 관 계 가 있 습 니 다 . 동 질 성 부 여 에 따 라
+독 립 성이 영 향 을 받 고 , 반 대 로 SAS 부 여 에 따 라 동 질 성이 영 향 을
+받 습 니 다 .
+
+- WB 들 어 , 다 음 과 같 이 직 원 의 동 질 성이 강 조 될 수 록 엔 터 티 들 은 어 떠
+한 성 질 이 같 다 고 판 단 하 게 되 어 하 나 로 합 쳐질 가 능 성이 커 집 니 다 .
+그 만 큼 집 합 의 독 립 성은 줄 어 들 게 됩 니 다 . 반 대 로 독 립 성이 강 조 되 면
+집 합 의 동 질 성은 줄 어 들 게 되 어 명 확 성 , 단 순 성은 증 가 하 나 확 장 성 ,
+융 통 성이 감 소 되 는 것 입 니 다 .
+
+- 집 합 의 순 수 성 , 동 질 성 , 독 립성 관 점 관 계 를 고 려 하 여 엔
+
+터 티 의 자 격 SES 검 증 해 야 합 니 다 . 이 것 은 순 수 하 게 모 델 러 의 역 량
+에 의 존 합 니 다 .
+
+<< 동 질 성 >> << 독 립 성 >>
+
+-49-
+
+
+
+===== PAGE 100 =====
+
+
+
+===== PAGE 101 =====
+
+3. 엔 터 티 명 칭 확 정
+
+- 명 칭 만 으 로 도 어 떤 집 합 인 지 최 대 한 나 타 나 게 부 여
+- 커 뮤 니 케 이 션 오 류 예 방
+
+- 제 3 자 에 게 도 명 확 한 의 미 전 달 가 능
+
+ex) 통 화 -> 화 폐 통 화 , 전 화 통 화
+
+- 집 합 의 톡 립 성 이 란 새 롭 게 정 의 하 고 자 하 는 엔 터 티 가 앞 서 정 의 해 둔
+OF 엔 터 티 에 도 포 함 되 지 SE 독 립 적 인 집 합 인 지 를 확 인 하 는 A
+니 다 . 만 약 다 른 집 합 과 비 교 해 서 집 합 의 독 립 성이 약 하 다면 그 다 른
+집 합 과 의 통 합 을 고 려 해 야 합 니 다 .
+
+- 집 합 의 이 합 집 산 이란 MS 포 함 되 지 SS 집 합 간 에 도 sags 크 게
+확 장 하 면 포 함 될 + 있 고 , 반 대 로 동 질 성 을 구 분 하 면 별 도 로 분 리 될
+수 있 다 는 것 입 니 다 . 따 라 서 , 상 황 에 따 라 종 합 적 이 고 합 리 적 인 판 단
+이 필 요 합 니 다 .
+
+- 의 미 상 의 주 어 란 엔 터 티 탄 생 에 직 접 적 인 역 할 을 한 속 성 들 을 의 미합
+
+(2) 앤 터 티 형 태 결 정 니 다 . 다 음 과 같 이 육 하 원 칙 의 접근 방 법 으 로 찾 아 나 가 면 본 질 식 별 자
+- 유 사 엔 터 티 후 보 와 개 념 조 정 를 확 인 할 수 있 습 니 다 .
+- 집 합 의 독 립성 as 본 질 식 별 자 ” (ase
+- 집 합 의 이 합 집 산 데 이 터 의 발 생 주 체 ane
+- PAM 서 브 타 입 지 정 ( 집 함 의 특 성 을 명 확 하 게 함 ) 데 이 터 가 발 생 한 대상 soe
+데 이 터 발 생 시기 * 주 문 지 점
+
+(3) 본 질 식 별 자 확 정 데 이 터 발 생 장 소 0 FETS
+- 의 미 상 의 주어 = 진 주어 = 본 짐 식 별 자 ES eS
+- 집 함 의 인 스 턴 스 가 생 성 되 는 정 확 한 단 위 를 밝 혀 다 양 한 속 성 * 주 문 일 자
+
+집 합 의 의 미 를 명 확 하 게 함 다 양 한 속 성 . | ee ㅣ
+- 육 하 원 칙 ( 누 가 + 무 엇 을 + 언 제 )
+
+구 본 : 설 명
+
+* 의 미 상 의 진 정 한 식 별 자 ( 직 접 종 속 , 절 대 종 속 )
+
+IAI
+ESAS | sate 하 자 가 없 으 면 본 질 식 별 자 가 곧 실 질 식 별 자
+* 최 종 확 정 된 공 식 적 인 식 별 지
+실 질 식 별 자 ｜` 본 질 식 별 자 의 전 부 나 일 부 를 인 조 속 성 으 로 치 환 하 여 지 정 가 능
+
+* 관 계 를 통 해 상 속 되 는 식 별 자
+
+
+
+===== PAGE 102 =====
+
+
+
+===== PAGE 103 =====
+
+6) 관 계 정 의
+
+(1) 관 계 (8613 ㄴ 005010) 의 미
+
+- 두 엔 터 티 간 의 업 무 적 연 관 성 ( 업 무 규 칙 ) 표 현
+- 관 계 도 일 종 의 집 합
+
+- 당 사 자 간 의 관 계 와 제 3 자 가 보는 관 계
+
+- 직접 관 계 (1 촌 )
+
+- 관 계 정 의 를 통 해 이 집 합 들 에 대 해 어 떤 업 무 가 이 루 어 지 고 있 고 , 집
+합 간 의 관 계 들 을 추 적 하 여 데 이 터 발 생 경 로 와 어 떤 경 로 를 AA 데
+으꼬부 오뺀실 변 화 하 고 껀빤밖대츠삐 알 수 있 어 서 업 무 와 데 이 터 의
+
+- 엔 터 티 사 이 에 는 하 나 이 상 의 뱅쁘브 EMS 수 있 으 며 , 관 계 는 서 로
+다 른 두 엔 터 티 간 에 존 재 하 거 나 자 신과 자 신 사 이에 존 재 할 수 도 있
+습 니 다 .
+
+(2) 관 계 명
+- 역 할 에 대 한 BAS 구 체 적 으 로 지 정
+
+- 관 계 명 은 일 반 적 으 로 명 사 형 태 로 기 술 하 며 즈꿰 후쌌솝 보 아 관 계 가
+
+너 무 분 명 한 경 우
+
+니 다 . 그 러 나 . 두 엔 터 티 간 2 개 이 상 의 뽀뽐포뺀 뽀픈쑤 존 재 하 는 경
+우 관 계 명 을 받 드 시 기 술 해 야 합 니 다 .
+
+- 제 1 자 또 는 제 3 자 의 입 장 에 서 표 현 |
+
+Wie
+관 계 명 3 \
+
+J QE
+
+. 엔 터 티 1이 찔꼬m_m뻬
+
+one |
+
+wo 엔 터 티 2 가 엔 터 티 1 을
+
+(3) 관 계 형 태
+. 1 :1 관 계
+- 현 실 에 서 매 우 드 물 게 나 타 나는 형 태
+
+- 1:1 관 계 SHS OS 들 면 다 음 과 같 습 니 다 .
+
+- 업 무 흐 름 에 따 라 데 이 터 가 설 계 된 형 태 에 서 많 이 나 타 남
+
+
+
+===== PAGE 104 =====
+
+
+
+===== PAGE 105 =====
+
+- 엔 터 티 수 직 분 할 시에 많 이 나 타 남
+
+- @ 1A. eH
+필 수 - 선 택 형 태 - 개 체 - 관 계 모 델 에 서 관 계 정 의 시 선 택 성 (008003000 이 선 택 인 경 우
+- © 필 수 - 필 수 형 태 : 통 치 , 수 직 분 할 가 늘 어 날 수 록 모 델 의 모 호 성 도 증 가 하 므 로 될 수 있 으 면 [ 선 택 - 선 택 ]
+
+관 계 를 [ 필 수 - 선 택 ] 관 계 로 해 소 하 도록 노 력 해 야 합 니 다 .
+
+- @ 선 택 - 선 택 형 태 : 자 주 발 생 되 지 BE 형 태
+
+2. 1 : 관 계
+
+- 가 장 흔 하 게 나 타 나는 관 계 형 태
+
+- © 필 수 - 선 택 형 태 : 가 장 흔 한 형 태 ( 관 계 의 90% 이 상 )
+- ㅇ 필 수 - 필 수 형 태 : 가 끔 발 생 하 는 형 태
+
+- ㅇ 선 택 - 필 수 형 태 : 매 우 드문 형 태 ( 관 계 엔 터 티 로 해 소 )
+- © 선 택 - 선 택 형 태
+
+3.M:M #7]
+- 자 주 발 생 되 는 형 태 ( 개 념 모 델 링 )
+- 데 이 터 구 조 가 불 안 정 한 상 태
+
+(4) 관 계 Bel 방 법
+- 릴 레 이 션 쉽 매 트 릭 스 ( ㅁ 3 ㄴ ㅁ !>) 를 활 용
+~ divide & conquer
+
+l
+
+- 개 념 데 이 터 모 델 링 단 계 에 서는 핵 심 엔 터 티 를 위 주 로 정 의 하 기 때 문
+에 MM 관 계 가 많 이 생 성 됩 니 다 .
+
+- 하 지 만 , 논 리 데 이 터 모 델 이 완 성 되 는 시 점 에 서는 모 든 \ 관 계 는
+해 소 되 어 집 니 다 .
+
+-52-
+
+
+===== PAGE 106 =====
+
+
+
+===== PAGE 107 =====
+
+Ch. 논 리 데 이 터 모 델 :
+
+1) 논 리 데 이 터 모 델 링 개 요
+
+(1) =e] 데 이 터 모 델 링 정 의
+
+- 개 념 데 이 터 모 델 을 바 탕 으 로 상 세 화 WIS 수 행 하 는
+것 으 로 모 든 엔 터 티 / 속 성 / 관 계 를 정 의 하 고 식 별 자 정 의
+및 정 규 화 하 는 단 계 로 물 리 모 델 의 전 단 계 로 데 이 터
+모 델 링 하 는 과 정
+
+(2) 논 리 데 이 터 모 델 링 목 적
+
+- 정 규 화 를 통 해 중 복 속 성 제거 및 데 이 터 블 일 치 최 소 화
+- 데 이 터 의 통 합 및 분 리 의 구 체 화
+
+- 안 정 적 인 데 이 터 베 이 스 설 계 의 토 대 마 련
+
+- 시 스 템 설 계 자 와 업 무 담 당 자 간 명 확 한 의 사 소 통 의 도 구
+- 목 표 시 스 템에 대 한 데 이 터 관 점 의 시 뮬 레 이 션 기 능 제 공
+
+(3) 논 리 데 이 터 모 델 링 필 수 성 공 요 소
+
+- 업 무 에 능 통 한 현 업 사 용 자 와 함 께 데 이 터 모 델 링 진 행
+- 절 차 보 다 는 데 이 터 에 초 점 을 두 고 모 델 링 진 행
+
+- 데 이 터 구 조 와 무 결 성 을 고 려
+
+- 개 념 화 ( 추 상 화 ) 와 정 규 화 기 법 을 활 용
+
+- 데 이 터 모 델 링 을 지 원 하 는 데 이 터 사 전 구 축
+
+— 데 이 터 모 델 링 이 전 에 데 이 터 HE 생 성
+
+논 리 데 이 터 모 델 링 의 의 의 는 Sat 같 습 니 다 .
+
+비 즈 니 스 정 보 의 PAM 규 칙 을 명 확 하 게 표 현
+
+- 데 이 터 모 델 링 이 최 종 적 으 로 완 료 된 상 태
+
+물 리 적 스 키 마 를 설 계 하 기 전 단 계 의 데 이 터 모 델
+전 산 화 와 는 독 립 적
+데 이 터 모 델 링 과 정 에 서 핵 심
+
+-53-
+
+
+
+===== PAGE 108 =====
+
+
+
+===== PAGE 109 =====
+
+데 이 터 모 델 검 증
+최 소 단 위 분 할 의 미 상 주어 확 인 사 례 데 이 터 작 성 ㅣ 」
+단 일 값 판 정 상 속 및 단 절 전 략 」 데 이 터 모 델 보 완 ㅣ
+가 공 속 성 제거 식 별 자 확 정 ) 주 요 속 성 값 정 의 ㅣ
+
+ee
+
+| 이 력 관 리 대상 선 정 ㅣ 엔 터 티 통 합
+이 력 관 리 형 태 결 정 (+445 동 합 )
+
+(5) 데 이 터 모 델 의 잘 못 된 유 형
+
+할 아 버 혹흘싱_
+지
+
+) 의 ee
+
+<< 형 제형 접 근 >> << 족 보 형 , 네 트 워 크형 접 근 >>
+
+-54-
+
+
+===== PAGE 110 =====
+
+
+
+===== PAGE 111 =====
+
+2) 속 성 정 의
+
+(1) 속 성 의 개 념
+
+1. 속 성 의 의 미
+
+- 사 물 의 S88 OFS 고 유 한 특 성 이 나 성 질
+- 본 질 = 근 본 , 원 천 => 원 자 단 위
+
+- OS = 단 하 나 _=> 유 일 하 게 존 재
+
+2. 속 성 의 Sa
+
+- 속 성 도 일 종 의 집 합
+
+- 관 계 (8613 ㄴ 0075110) 도 일 종 의 속 성
+- 속 성 들 간 은 ME 독 립 적
+
+- 속 성은 발 견 과 창 조 로 도 출
+
+3. 속 성 정 의 시 유 의 사 항
+
+- 의 미 가 명 확 한 속 성 명 칭 부 여
+- 최 대 한 복 합 SALAS
+
+- HE 단 어 제 정
+
+- 작 의 적 사 용 ( 전 용 ) 금 지
+
+속 성 들 은 반 드 시 식 별 자 에 종 속 ( 함 수 적 ) 되 어 야 SUCH 따 라 서 , 속 성 들
+간 에 SHS 없 어 야 하 는 제 2 정 규 형과 제 3 정 규 형 을 만 족 해 야 spas
+나 만 이 갖 는 독 립 적 인 존 재 가 치 를 가 집 니 다 .
+
+또 한 , 속 성 들 은 주 변 속 성 들 로 부 터 연 관 되 는 속 성 들 을 유 추 하 여 도 출
+할 수 있 습 니 다 .
+예 ) 고 객
+
+# 고 객 번 호
+
+고 객 우 대 등 급
+결 혼 여 부
+
+기 념 일
+
+아래 예 와 같 이 명 칭이 모 호 하 거 나 지 나 친 약 어 , 단 일 명 사 사 용 등 으
+로 인 하 여 속 성 명 칭이 부 여 되 면 개 발 자 임 의 대 로 해 석 하 여 사 용 한 다
+든 지 본 질 이 훼 손 되 어 정 보 의 가 치 가 하 락 할 수 있 습 니 다 .
+
+보 험 계 약 ose 이름
+# 순 번 aa
+
+1
+차 량 번 호 _ 접 두 사 필 요
+상 태 -
+
+보 험 기 간
+aeudeean pe 접 두 사 필 요
+초 회 납 방 1 3
+
+ne > 지 나 친 약 어 서
+
+숙베 뻔떤뺄쁘므밝′ 접 두 사 필 요
+수 당 2 ae ag
+
+-55-
+
+
+
+===== PAGE 112 =====
+
+
+
+===== PAGE 113 =====
+
+(2) 속 성 후 보 선 정 원 칙
+
+- SA\(source) SYOR 보 이는 SHE 절 대 버 리 지 말 것 Ch 반 대 로 다 른 속 성에 의 해 재 현 가 능 한 속 성 을 중 복 / 추 출 속 성
+
+= 삐 (Derived Attribute)O|7}7 합 니 다 . 성 능 을 목 적 으 로 SS 속 성 을 가
+- 소 그 룸 별 로 후 보 군 을 만 들 고 가 장 근 접 한 엔 터 티 에 배 정 질 수 있 으 나 최 소 화 해 야 합 니 다 . 반 정 규 화 는 Sel 데 이 터 모 델 링 에 서
+- 반 복 적 인 작 업 상 세 하 게 다 루 겠 습 니 다 .
+
+| 삐 |
+
+ae
+
+속 성 후 보 도 출 _ " 속 성 후 보 추 가
+
+- 속 성 을 결 정 할 때 에 도 엔 터 티 처 럼 다 양 한 후 보 를 준 비 하 고 이 들 중에
+서 속 성 의 검 증 규 칙 에 부 합 하 는 것 을 속 성 으 로 최 종 결 정 하 게 됩 니 다 .
+
+- 특 히 이 러 한 후 보 도 출 작 업 은 기 존 현 장 조 사 에 국 한 하 지 않 고 BG
+적 극 적 이 고 개 선 적 인 사 고 를 가 지 고 사 용 자 에 게 많 은 질 문과 확 인 을
+통 하 여 속 성 후 보 를 도 출 합 니 다 .
+
+- 속 성 후 보 수 집 처 로는 구 시 스 템 의 BA 자 료 , 현 업 장 표 / 보 고 서 , DED
+의 DD(Data Dictionary), 사 용 자 와 BEF 등이 있 습 니 다 .
+
+-56-
+
+
+
+===== PAGE 114 =====
+
+
+
+===== PAGE 115 =====
+
+(3) 속 성 검 증
+- SY 후 보 를 엔 터 티 에 배 정 한 후 이 들 을 검 증 하 여 제 자 리 틀
+
+찾 게 해 주 는 일
+
+1. 최 소 E9|(Atomic Value) 분 할
+
+- 가 능 한 최 소 단 위 까 지 분 할 한 후 관 리 필 요 에 따 라 통 합
+
+- 분 할 및 통 합 의 기 준 은 업 무 의 요 구 사 항 에 따 름
+
+- 일 자 , 시 간 , 성 명 , 주 민 등 록 번 호 , 우 편 번 호 SS 일 반 적 으 로
+분 할 하 지 RE 것 이 FS
+
+2. FUF(Single Value) 존 재 AS
+- 속 성 에 서 관 리 되 어 야 할 값 이 반 드 시 하 나 만 존 재 해 야 함
+- 반 복 되 는 SAS 1차 정 규 화 의 대상
+
+3. 중 복 SA (Derived Attribute) 여 부 검 증
+
+- 계 산 속 성 : CHE 속 성 을 참 조 하 여 계 산 된 값
+
+- 중 복 속 성 : CS 엔 터 티 의 속 성 으 로 부 터 FS
+
+- SS 이 슈 로 인 해 추 가 한 SS 속 성 들 은 AM 속 성과
+THE 수 USS 관 리
+
+|
+|
+
+중 복 속 성 여 부 에 대 한 판 단 은 생 각 보 다 AA] 않 으 며 , 주 변 상 황과 관
+
+리 목 적 , AS 내 용 파 악 SS Soy 판 단 해 야 합 니 다 .
+
+-57-
+
+
+
+===== PAGE 116 =====
+
+
+
+===== PAGE 117 =====
+
+(4) 식 별 자 확 정
+1. 식 별 자 정 의
+
+- 엔 터 티 에 서 데 이 터 의 유 일 성 을 보 장 해 FE 속 성 ( 속 성 집 합 )
+
+2. 식 별 자 유 형 |
+} 식 별 자 유 형 설 명
+후 보 식 별 자 * 인 스 턴 스 의 유 일 성 을 보 장 해 주 며 , 하 나 의 엔 터 티 에 는 여 러 개 의 후 보 식 별 자 가 존
+(Candidate UID) | 재 할 수 있 음 ( 유 일 성 + 최 소성 만 족 )
+* 인 스 턴 스 의 SUNS 보 장 해 주 며 , 엔 터 티 ( 집 합 ) 의 인 스 턴 스 가 생 성 되 는 단 위 로 서
+본 질 식 별 자 AED} 직 접 적 이 고 , 절 대 적 으 로 상 속 받 은 속 성 으 로 그 가 없 다면 자 신 이 절 대 로
+(Primary UID, | 생 성 될 수 없 을 때 만 해 당 함
+Intrinsic UID) | ES 식 별 자 로 상 속 18 ABA Sele 때 최 상 위 에 EME 것 이 바 로 핵
+Z(AIzl) Al
+iat eet ae Real 중 에 서 선 택 된 오 직 하 나 의 식 별 자 를 말 하 며 , 일 반 적 으 로 pez 호 칭
+, 는 식 별 지
+Primary Key)
+대 체 ( 보 조 ) 식 별 자
+(Secondary UID, | " 후 보 식 별 자 중 에 서 주 식 별 자 로 선 택 되 고 남 은 나 머 지 후 보 식 별 자
+Alternate Key)
+* 엔 터 티 간 의 관 계 에 서 발 생 하 는 속 성 으 로 참 조 무 결 성에 활 용 되 는 식 별 자
+^뺀멘뺀꿰":『 * 다 른 엔 터 티 의 식 별 자 를 참 조 하 는 속 성 또 는 속 성 들 의 집 합 으 로 참 조 엔 터 티 의
+190 식 별 자
+인 조 키 성 능 이 나 관 리 효 율 성 등 의 이 유로 별 도 의 식 별 자 를 만 들 어 사 용 하 는 식 별 자
+(artificial Key) | AEA7LGR 길 거 나 이 러 개 의 속 성 으 로 구 성 되 어 Ue 경 우 인 위 적 으 로 주 가
+( 대 체 ) 한 식 별 지
+- 유 일 성 만 을 만 족 시 키 고 최 소 성 을 만 족 하 지 못 하 는 식 별 자
+HH 3 129] + 기타 속 성
+(Super Key) * 예 ) 직 원 번 호 가 Key 때 , 직 원 번 호 + 이름
+
+-58-
+
+
+===== PAGE 118 =====
+
+
+
+===== PAGE 119 =====
+
+3. 식 별 자 확 정 원 칙
+- 식 별 자 역 할
+- 정 보 로 서 의 가 치
+
+UID Bar= 엔 터 티 <
+
+영 향 을 미 침
+
+AE 일 반 속 성
+
+UID Bar tO]
+
+4. 식 별 자 의 상 속 과 단 절
+
+10
+
+ASA 확 정 을 위 하 여 다 음 과 같 은 질 문 의 te 구
+해 야 합 니 다 .
+
+엔 터 티 ( 은 AH 엔 터 티 인 ^' 의 니 ㅁ 가 정 보 로 서 필
+요 한 가 ?
+
+엔 터 티 8 는 얼 마 나 많 은 자 식 엔 터 티 를 거 느 리 고 있
+는 개 ?
+
+얼 마 나 BS 자 식 엔 터 티 들 이 AH 엔 터 티 와 친 밀 한
+가 ?
+
+엔 터 티 6 나 그 이 하 의 자 식 엔 터 티 들 이 얼 마 나 조 부
+엔 터 티 의 UDS 정 보 로 서 원 하 는 가 ?
+
+자 식 엔 터 티 중 일 부 만 이 ZH 엔 터 티 의 VIDS Be
+BA 원 한 다면 YAS 단 절 (010 Bar 없 이 ) 시 키 고 물
+리 적 단 계 에 서 접근 경 로 단 축 을 위 하 여 반 정 규 화 를
+고 려 해 볼 수 있 습 니 다 .
+
+- ABA 상 속 시 유 의 사 항 은 다 음 과 같 습 니 다 .
+
+- 여 러 단 계 에 걸 친 식 별 자 상 속 -> 데 이 터 접근 경 로 복 잡 - SF] 엔 터 티 의 식 별 자 전 체 가 하 위 엔 터 티 로 상 속 되 어 야 합 니 다 .
+
+- 절 대 ( 존 재 ) 종 속 인 BS 식 별 자 상 속 이 바 람 직
+- 식 별 자 의 상 속 과 단 절 을 위 한 전 략 적 판 단 필 요
+
+- 상 속 받 은 식 별 자 를 분 리 해 서는 안 됩 니 다 .
+- SS 받 은 복 합 식 별 자 를 단 일 화 해 서는 안 됩 니 다 .
+
+- 상 속 받 은 복 합 식 별 자 가 부 분 적 으 로 441Ｌ/ NOT NULLO| 되 어 서는
+안 됩 니 다 .
+
+-59-
+
+
+
+===== PAGE 120 =====
+
+
+
+===== PAGE 121 =====
+
+5. 배 타 적 관 계 의 식 별 자 지 정
+- 배 타 적 관 계 들 이 의 미 상 의 주 어 일 때
+- ㅇ UID Bar 없 애 고 인 조 키 로 대 체 기「
+- © 배 타 적 관 계 의 상 위 엔 터 티 를 인 조 키 로 대 체
+
+- @ Default 22 지 정 하 여 통 일 ( 모 두 그 대 로 상 속 )
+
+배 타 적 관 계 에 있 는 엔 터 티 들 이 의 미 상 의 주 어 일 때 vip 상 속 형 태 에
+입 니 다 . 배 타 적 관 계 의 상 위 엔 터
+끄뻬쁘 끄뼈겪 구 성이 동 일 하 지 않 은 경 우 이 를 해 결 하 기 위해 몇 가
+
+지 판 단 기 준 이 고 려 되 어 야 합 니 다 .
+
+참 조 엔 터 티 의 UID 속 성
+참 조 엔 터 티 들 의 다 른 하 위 엔 터 티 와 Bac?
+
+자 신 의 하 위 엔 터 티 와 의 관 계 는 ?
+
+식 별 자 지 정 을 위 한 전 략 적 판 단 이 필 요 합 니 다 .
+
+6. 식 별 자 적 용 기 준
+
+_ = 적 용 상 황 - 본 질 식 별 자 를 구 성 하
+
+부 분 의 키 엔 터 티 의 경 우 는 본 질 식 별 자 = 실 질 식 별 자 ( 인 조 키 는 속 성 의 개 수 가 BO
+
+。 。 . |- 대 부 분 의 키 엔 터 티 의 경 우 는 본 질 식 별 자 = 실 질 식 별 자 ( 인 조 키 ) 든 속 성 의 개 수 가 많
+본 질 식 별 자 를 실 질 식 | . 소 성 검 증 단 계 에 서 나 타 난 하 위 엔 터 티 의 식 별 자 면 상 속 받 는 엔 터 티 <
+별 자 로 확 정 하 는 경 우 ㅣ ' ' " 관 계 속 성 복 잡 도 증 가
+
+= ST | mmol 해 소 되 어 만 들 어 진 릴 레 이 션 엔 터 티 의 본 질 식 별 자
+- 자 식 엔 터 티 에 상 속 시 킬 여 러 개 의 속 성 을 대 치 하 여 유 일 한 값 을 만 들 고 자 할 때 ㆍ 무 결 성 보 장 을 위 한 별
+인 조 키 를 사 용 하 여 S| oy, 단 순 성 확 보 를 위 한 인 조 식 별 자 도 조 치 필 요
+줄 칙 별 자 르 지 정 하 는 | aan 변 경 을 대 비 한 인 조 식 별 자 … 사 용 되 지 않 는 인 조 속
+테 * 내 부 적 으 로 만 사 용 하 는 인 조 식 별 자 성 생 성
+
+-60-
+
+
+===== PAGE 122 =====
+
+
+
+===== PAGE 123 =====
+
+_ 2026 년 대 비 정 규 과 정
+
+7. 식 별 자 선 정 조 건
+안 전 성 _ ｜ : 데 이 터 의 전 생 애 에 걸 져 값 이 변 경 되 지 않 는 속 성 을 식 별 자 로 선 정
+최 소성 | : 복 합 식 별 자 로 구 성 되 는 경 우 최 소 한 의 속 성 조 합 으 로 데 이 터 의 유 일 성이 확 보 되 도록 함
+유 일 성 _ ㅣ - 데 이 터 의 인 스 턴 스 를 유 일 하 게 식 별 해 야 함
+AOE] 유 일 성 을 확 보 해 Fe 여 러 개 의 후 보 식 별 자 가 운 데 업 무 적 으 로 많 이 사 용 되 는
+B88 | aye 선 정
+보 안성 _ | : 보 안 성이 요 구 되 는 속 성은 식 별 자 로 선 정 하 지 않 음 ( 암 호 화 대상 고 려 )
+
+BAS th i so
+
+-61-
+
+
+===== PAGE 124 =====
+
+
+
+===== PAGE 125 =====
+
+3) 엔 터 티 상 세 화
+
+(1) B3#3}(Normalization)
+
+- 함 수 적 종 속 이 라 는 하 나 의 원 칙 으 로 관 련 있 는 속 성 을
+묶 어 서 데 이 터 중 복 을 제 거 하 여 데 이 터 중 복 에 의 한
+이상 현 상 을 제 거 하 는 과 정 이 자 도 구
+
+1. 함 수 적 S44 (Functional Dependency : FD)2] 정 의
+- 어 떤 릴 레 이 션 ROA] 속 성 × 의 값 각 각 에 대 해
+속 성 의 값 이 하 나 만 (401046) Az
+- 속 성 XE YS ( 함 수 적 으 로 ) 결 정 : 《 ㅡ
+- ※ : BBA(Determinant), Y : 종 속 자 ( ㅁ 060600601)
+
+학 년 학 번 }
+
+- 함 수 적 종 속 성 의 종 류는 아 래 와 같 습 니 다 .
+
+- ㅇ 완 전 함 수 SA (full functional dependency) :
+tH, 과 목 번 호 } ㅡ 성 적
+StH ㅡ 학 년
+
+- @ 부 분 + S4 (partial functional dependency) :
+{ 학 번 , 과 목 번 호 }) ㅡ 학 년
+
+2. 함 수 종 속 의 추 론 규 칙 (10#6『6006 rule)
+| 추 론 규 칙 설 명
+
+- 표 기 에 서 ACE & ㅁ ( 를 의 미 합 니 다 .
+
+재 귀 / 반 사 규 칙 (8@[16111/ rule)
+
+그 8 이 면 , ㅅ ㅜ 8 이 고 ㅅ ㅜ ㅅ
+
+- 추 가 적 으 로 이 행 규 칙 이 부 가 규 칙 과 합 쳐 져 서 의 사 이 행
+
+“271/74! (Augmentation rule) | A — 8 이 면 , AC > BCO| AC ㅜ 8
+
+Zz TtAl(Pseudotransitivity rule)0|@# 240] 있 습 니 다 .
+- 3,A— 8 이 고 86 ㅜ ㅁ 이 면 , AC ㅜ ㅁ
+
+0/4774! (Transitive rule)
+
+A 8 이 고 B > COI ASC
+
+lz?4! (Decomposition rule)
+
+A BOOo|H, A> BOI ASC
+
+248}! (Union rule)
+
+A Bola ㅅ - ㅡ < 이 면 , A > BC
+
+-62-
+
+
+===== PAGE 126 =====
+
+
+
+===== PAGE 127 =====
+
+3. 정 규 화 장 점
+
+- SSH, NULL# 감 소
+
+- 복 잡 한 코 드 로 데 이 터 무 결 성 보 완 불 필 요
+
+— 업 무 규 칙 의 체 계 화 , Values}
+
+- 새 로 운 요 구 사 항 의 발 견 과 정 에 도 움 |
+
+- 데 이 터 구 조 의 안 정 성 최 대 화
+4. 정 규 화 방 법
+` 정 규형 내 용
+- 릴 레 이 션 에 속 한 모 든 도 메 인이 원 자 값 ( 싸 006 3100) 만 으 로 되 어 있 는 BS
+제 1 정 규형 INF) | oe 속 성은 반 드 시 하 나 의 ate 가 져 야 함 ( 속 성 의 원 자 회 )
+. 릴 레 이 션 8 이 14 이 고 릴 레 이 션 의 기 본 키 가 아 닌 속 성 들 이 기 본 키 에 완 전 히 함
+수 적 으 로 종 속 할 경 우
+제 2 정 규형 NF) | ge 속 성은 반 드 시 UD 전 부 에 종 속 되 어 야 함 ( 기 본 키 에 대 한 SE 함 수 종 속 성
+제 거 )
+- 릴 레 이 션 RO} 24 이 고 기 본 키 가 아 닌 SE 속 성 들 이 기 본 키 에 대 하 여 이 행 적 함
+수 SSH (Transitive FD) 의 관 계 를 가 지 지 않 는 AS, 즉 기 본 키 외 의 속 성 들 간
+제 3 정 규형 (BNF) _ ㅣ이 함 수 적 종 속 성 을 가 지 지 BE 경 우
+
+*0 가 아 닌 BE 속 성 간 에 는 MS 종 속 될 수 없 음 ( 기 본 키 외 의 속 성 간 에 이 행
+함 수 종 속 성 제 거 )
+
+807/06-0000 정 규형
+(BCNF)
+
+* 릴 레 이 션 RO] 결 정 자 가 모 두 후 보 키 인 SP 즉 모 든 결 정 자 가 키 인 릴 레 이 션 이
+어 야 함 - 강 한 AIST (Strong 3NF)
+
+* 어 떤 결 정 자 하 나 라 도 키 가 아 닌 속 성이 없 어 야 함 ( 결 정 자 가 후 보 키 가 아 닌 종속
+제 거 )
+
+ㅣ
+|
+
+PAY Oe BCNF 이
+상 의 정 규 형 은 폭 넓 게
+사 용 되 지 않 습 니 다 .
+
+따 라 서 , 제 3 정 규 형 은
+데 이 터 SSS 제 거 하
+기 위 한 데 이 터 베 이 스
+설 계 의 일 반 적 인 목 표
+입 니 다 .
+
+-63-
+
+
+
+===== PAGE 128 =====
+
+
+
+===== PAGE 129 =====
+
+ieee: nes lbh lm MO A Dot a
+
+(2) M: M 관 계 해 소
+- 새 로 운 릴 레 이 션 엔 터 티 를 추 가 하 여 M: 1 관 계 로 변 경
+
+관 계 엔 터 티
+
+N
+
+1.M:M 관 계 해 소 원 리
+
+-64-
+
+
+
+===== PAGE 130 =====
+
+
+
+===== PAGE 131 =====
+
+고 객 보 험 계 약
+
+# 고 객 10 # SMHS
+ee ee:
+피 보 험 자 피 보 험 자 느
+
+# 피 보 험 자 10
+* 피 보 험 자 구 분 * 피 보 험 자 구 분 * 피 보 험 자 구 분
+
+3.M:M 순 환 관 계
+- BOM(Bill Of Material) 모 델
+
+~ 새 로 운 861300 Entity 추 가 하 여 M: 1 관 계 로
+
+관 계 엔 터 티
+
+
+
+===== PAGE 132 =====
+
+
+
+===== PAGE 133 =====
+
+(3) 데 이 터 모 델 통 합
+- 데 이 터 모 델 의 유 연 성 극 대 화
+
+- 서 브 타 입 정 의
+
+- 테 이블 추 가 가 아 닌 컬 럼 추 가
+- BH 추 가 가 아 닌 데 이 터 추 가
+
+의 미 는 분 명 하 나
+배 타 관 계 증 가
+복 잡 해 지는 구 조
+
+엔 터 티 증 .
+
+가
+
+느 시
+
+융 통 성 증 가
+
+서 브 타 입
+증 가
+
+단 체 보 조 금 내 역 _》{ 《《《《《 -{ 임 의 단 체 }
+
+통 합 설 명
+FAA 통 합 | AS 구 조 의 통 합 ( 데 이 터 모 델 링 이 해 의 순 환 관 계 표 현 내 용 참 조 )
+수 평 적 통 합 ㅣ ｜. 서 브 타 입 을 이 용 한 se
+[ 차 원 적 통 합 | -2 차 원 적 관 계 ( 당 사 자 간 의 Bas ㅠ 차 원 으 로 통 합
+
+-66-
+
+
+===== PAGE 134 =====
+
+
+
+===== PAGE 135 =====
+
+※ 엔 터 티 통 합 의 접근 방 법 및 원 칙
+- 개 체 의 본 질 에 대 한 유 사 성
+
+- 행 위 에 대 한 유 사 성
+
+- 관 계 에 대 한 유 사 성
+
+- 가 능 한 집 합 을 최 대 로 통 합
+
+- 각 집 합 의 동 질 성 유 지 ( 서 브 타 입 )
+
+※ 서 브 타 입 모 델
+- 서 브 타 입 은 한 가 지 이상 존 재 할 수 있 음
+- 독 자 적 인 관 계 SE 속 성 을 가 짐
+
+- EVE] 통 합 뿐 만 아 니 라 엔 터 티 상 세 화 과 정 에 서 집 합 의 활 용 성 및
+수 행 SE 향 상 을 위해 엔 터 티 를 분 리 할 수 도 있 습 니 다 . 성 능 측 면에
+서는 물 리 모 델 링 에 서 고 려 해 야 하 지만 중 요 한 엔 터 티 는 논 리 모 델 링
+과 정 에 서 분 할 을 고 민 해 야 하 는 경 우 가 있 습 니 다 . 이 때 , 분 리 를 결 정
+하 기 이 전 에 집 합 의 원 형 을 명 확 히 밝 히 는 것 이 우 선 입 니 다 .
+
+- 엔 터 티 분 할 에 관 해 서는 물 리 데 이 터 모 델 링 에 서 자 세 히 살 펴 보 도록
+하 겠 습 니 다 .
+
+-67-
+
+
+
+===== PAGE 136 =====
+
+
+
+===== PAGE 137 =====
+
+2. 관 계 의 통 합
+
+- BIS 유 사 성 으 로 통 합 하 면 HE (exclusive) 관 계 생 성
+( 데 이 터 모 델 링 이 해 의 배 타 적 관 계 표 현 내 용 참 조 )
+
+-68-
+
+
+
+===== PAGE 138 =====
+
+
+
+===== PAGE 139 =====
+
+4) 이 력 관 리 정 의
+
+(1) 이 력 관 리 개 요
+
+1. 이 력 관 리 의 미
+
+- 과거 시 점 관 리 ( 시 점 이 력 , 선 분 이 력 )
+- 추 가 적 인 데 이 터 관 리 비 용
+
+- 관 계 변 화 발 생
+
+2. 이 력 데 이 터 의 종 류
+
+기 존 엔 터 티 에 대 하 여 이 력 을 관 리 하 게 되 면 중 요 한 관 계 의 변 화 가 발
+생 합 니 다 . 이 력 관 리 를 논 리 데 이 터 모 델 링 후 반 부 에 정 의 하 는 것 도
+의 러 한 관 계 변 화 로 인 한 모 델 링 의 복 잡 성 을 피 하 기 위 함 입 니 다 .
+어 떤 속 성 을 이 력 관 리 하 면 17/ 엔 터 티 가 생 성 됩 니 다 .
+
+또 한 , 다 음 과 같 이 11 관 계 엔 터 티 를 이 력 관 리 하 면 14 관 계 엔 터 티
+가 되 며 , 다 시 134 관 계 엔 터 티 를 이 력 관 리 하 면 MM 관 계 엔 터 티 가
+됩 니 다 .
+
+종 류 설 명
+- 이 벤 트 가 발 생 시킨 발 생 데 이 터 aa
+발 생 이 력 ｜ - 주 문 내 역 , 거 래 내 역 등 의 이 벤 트 발 생 정 보 # 직 원 |
+- 그 자 체 로 정 보 이며 이 력 데 이 터 는 아 님
+추 력 정 보 를 권 통 화
+ay | " 메 이 터 가 변 경 될 때 마 다 변 경 전 / 후 차 이 의 이 력 정 보 를 관 리 _ | | SE
+BS 이 력 | olay 데 이 터 는 변 경 시 점 의 AEE 데 이 터 를 의 미 국 가
+력
+진 행 oy | PFS 진 행 상 태 에 따 라 업 무 의 상 태 에 대 한 ol gee 관 리 || 싱 형 | . Rear
+진 행 이 력 | . 이 벤 트 가 발 생 시킨 발 생 데 이 터 = eT
+
+3. 이 력 관 리 적 용 절 차
+
+. 절 차 설 명
+
+* 모 든 데 이 터 를 대 상 으 로 하 지 ge
+박. Al
+
+이 력 발 생 대상 식 별 . 이 력 의 종 류 식 별
+
+이 력 관 리 대상 결 정 HAL 이 력 이 발 생 하 는 데 이 터 중 에 서 도 꼭 필 요 한 데 이 터 에 한 정
+* 시 점 이 력 , 선 분 이 력 중에 적 합 한 형 태 결 정
+
+적 절 하 0/21 적 . 래
+
+적 절 한 이 력 모 델 적 용 *800/ SH, COLUMN 중 심 , SUBJECT SA} 중에 적 합 한 ow 결 정
+
+-69-
+
+
+
+===== PAGE 140 =====
+
+
+
+===== PAGE 141 =====
+
+(2) 이 력 관 리 형 태 ( 저 장 방 식 )
+1. 시 점 이 력
+
+- 데 이 터 의 변 경 이 발 생 한 시 점 의 ALyst 데 이 터 Ze]
+
+- MBO] 용 이 하 고 Be] 단 순 ( 장 점 )
+- 특 정 시 점 의 이 력 재 현 에 비 효 율 ( 단 점 )
+
+신 청
+* 신 청 10
+
+2. 선 분 이 력
+- 데 이 터 의 변 경 이 발 생 한 시 작 시 점 부 터 그 상 태 의 종 료 시 점
+
+까 지 의 데 이 터 관 리
+- 종 료 시 점 을 “99991231' 과 같 은 데 이 터 로 관 리
+- 특 정 시 점 의 이 력 재 현 에 효 율 ( 장 점 )
+- 저 장 이 어 렵 고 관 리 복 잡 ( 단 점 )
+
+- 시 점 이 력 관 리 모 델 에 서는 SA 시 점 의 이 력 을 재 현 하 기 위해 50[ 문
+장 을 TAS SS 비 료 율 이 발 생 합 니 다 . 가 령 , 예 제 와 ZS 구 조 일 때
+Creat 같 은 sQl 문 장 으 로 검 색 해 야 합 니 다 .
+
+- SELECT 신 청 10, 신 청 자 , …. FROM 신 청 상 태 이 력
+
+WHERE 신 청 10 = 123
+AND 변 경 일 = (SELECT MAX(#@Q) FROM 신 청 상 태 이 력
+WHERE 신 청 10 = 123 AND 변 경 일 < ‘201003201 ;
+
+—
+
+- 선 분 이 력 관 리 모 델 에 서는 특 정 시 점 의 이 력 을 재 현 하 기 위해 50[ 문
+
+장 을 구 사 할 경 우 조 회 성 능 이 좋 습 니 다 . 예 제 와 같 은 구 조 일 때 다음
+과 같 은 50! 문 장 으 로 ANS 수 있 습 니 다 .
+
+- SELECT 신 청 10, 신 청 자 , … FROM 신 청 상 태 이 력
+
+WHERE 신 청 10 = 123
+AND '20100320' BETWEEN 시 작 일 AND 종 료 일 ;
+
+)시
+
+-70-
+
+
+
+===== PAGE 142 =====
+
+
+
+===== PAGE 143 =====
+
+(3) 이 력 관 리 유 형
+
+유 형 ： 특 징
+2 종 에 하 나 라 도 Baio] 발 생 하 면 전 체 인 스 턴 스 을 관 리 하 는 방 |
+5
+벌
+Row 중 심 | 22.4 데 이 터 저장 시 고 려
+( 인 스 턴 스 레 벨 ) ㅣ ㆍ 변 화 가 빈 번 하 게 발 생 하 는 경 우 유리
+ABO] 용 이 하 나 저장 공 간 낭 비
+- 변 경 속 성 구 분 이 어 려 움
+- 관 리 하 고 자 하 는 속 성 을 코 드 화 하 여 변 경 전 / 후 Zhe 관 리 하 는 방 법
+HE 엔 터 티 와 통 합 이 력 관 리 가 가 능 직 원 직 원 변 경 이 력
+* 특 정 속 성 들 에 변 경 이 집 중 되 는 경 우 나 , 속 성 변 경 가 능 성이 낮 으 면 * 직 원 # SID
+COLUMN 중 심 | “S® S8E0 #20 Basie eu, aa wa 가 능 성이 낮 Ago] #3 시
+ru 서 이 력 관 리 대상 속 성이 매 우 많 은 경 우 유리 ag seas
+( 촉 성 레 벨 ) ㅣ was 속 성 만 을 관 리 하 므 로 저장 공 간 절 약 직 급 변 경 전 값
+* 변 경 속 성 PHO] 쉬 움 핸 드 폰 변 경 후 값
+| * 변 경 속 성 들 에 대 한 데 이 터 를 한 번 에 조 회 할 때 처 리 가 어 려 움
+직 원 직 원 발 령 이 력
+# 직 원 10 [ __ * 직 원 10
+HA 속 성 들 중 내 용 이 유 사 하 거 나 같 이 사 용 될 수 있 는 속 성 들 만 으 || . 성 망
+로 인 스 턴 스 를 생 성 하 여 관 리 하 는 방 법 직
+SUBJECT 중 심 | . 이 스 턴 스 리 벨과 속 성 레 벨 의 장 단 점 을 수 용 ane
+( 속 성 그 룹 레 벨 ) | oo oy 따 라 서 가 장 효 율 적 faa 직 원 연 락 처 이
+
+* 부 문에 따 라 AA 정 도 의 차 이 가 Ast AS 유리
+
+..... # 72D
+* 변 경 일
+
+핸 드 폰
+집 전 화
+
+
+
+===== PAGE 144 =====
+
+
+
+===== PAGE 145 =====
+
+라 . 물 리 데 이 터 모 델 링
+
+1) 물 리 데 이 터 모 델 링 개 요
+
+(1) 물 리 데 이 터 모 델 링 정 의
+
+- 돈 리 모 델 에 서 정 의 한 비 즈 니 스 Salo] 모 델 을 pBmsog|
+특 성 을 고 려 하 여 데 이 터 베 이 스 의 저장 구 조 ( 물 리 데 이 터
+모 델 ) 로 변 환 하 여 모 델 링 을 최 종 적 으 로 완 성 하 는 과 정
+
+(2) Bz] 데 이 터 모 델 링 목 적
+
+- 트 랜 잭 션 패 턴 / 대 용 량 특 성 으 로 테 이블 통 합 / 분 리 wy
+- 구성 및 인 덱 스 특 성 을 감 안 한 물 리 설 계
+
+- 성 능 향 상 을 도 모 하 기 위 하 여 정 규 화 , 반 정 규 화
+
+- HOLS 용 량 및 사 이 즈 에 따 른 파 티 션 테 이블 고 려
+
+(3) 물 리 데 이 터 모 델 링 절 차
+
+[ 제
+
+물 리 데 이 터 모 델 링 의 최 종 목 표 는 다 음 과 같 습 니 다 .
+
+1. 데 이 터 베 이 스 성 능 향 상
+2. 데 이 터 무 결 성
+3. 논 리 데 이 터 모 델 과 의 Alignment 유 지
+
+불 리 요 소 조 사 및 분 석
+
+SIEEED cc
+
+명 명 규 칙 정 의 _ 」
+
+엔 터 티 변 환 ) Hof 테 이블 분 할 }
+
+HM, 57// 자 원 )
+
+속 성 변 환 ㅣ {33 테 이 블 , 컬 럼 |
+
+08 관 련 관 리 요 소 |
+
+관 계 변 환 ]
+
+
+
+===== PAGE 146 =====
+
+
+
+===== PAGE 147 =====
+
+2) 논 리 - 불 리 데 이 터 모 델 변 환
+- 논 리 모 델 각 요 소 들 을 06145 의 물 리 적 06]6 아 로 변 환
+- 논 리 - 물 리 모 델 변 환 용 어
+
+ees:
+
+Entity Table
+Attribute Column
+Primary UID Primary Key
+Secondary(Alternate) UID Unique Key
+Relationship Foreign Key
+Business Constraints Check Constraints
+
+- BH 변 환 절 차
+
+엔 터 티 별 테 이블
+단 위 결 정
+
+(1) 엔 터 티 - 테 이블 변 환
+1, 엔 터 티 별 테 이블 단 위 결 정
+
+- BS 컬 럼 보 유 테 이블 수 직 분 할
+- 슈 퍼 타 입 과 서 브 타 입 의 경 우 트 랜 잭 션 성 격 과 데 이 터 양 에
+
+따 라 테 이블 통 합 / 분 리
+
+~ 동 일 식 별 자 , 1:1 관 계 , 유 사 속 성 성 격 , 항 상 조 인 발 생 하 는
+
+경 우 통 합 검 토
+
+Si le Med — X= A el
+
+제 약 조 건 ,
+AS SH 결 정 / 파 라 미 터 결 정
+- 엔 터 티 를 테 이 블 로 변 환 한 사 례 는 다 음 과 같 습 니 다 .
+테 이블 : EMP
+|_ 컬 럼 명 | EMPNO | ENAME |SEX| DEPTNO
+. . | 키 형 태 PK 601
+~~ |Null/Unique|_NN,U_|__NN NN
+견 본 1001 ㅣ 박 동 호 | 남 1
+데 이 터 1002 ㅣ 이 수 아 | 여 1
+1003 ㅣ 강 승 희 | 남 2
+1004 ㅣ 김 민 지 | 여 2
+
+-73-
+
+
+
+===== PAGE 148 =====
+
+
+
+===== PAGE 149 =====
+
+2. 서 브 타 입 의 변 환
+
+ape 장 단 점 개 념
+* 처 리 시 마 다 SUB-TYPE 유 형 구 분 이 불 필 요 ( 장 점 )
+때뺀뻗쁘 * 단 위 테 이 블 의 크 기 가 감 소 하 고 각 SUBTYPE 처 리 시 성 능 유 리 ( 장 점 ) Ade] » a |
+WISE | . 복 잡 한 Halal 504 통 합 이 어 려 움 ( 단 점 ) 내 즐
+둘 “UID 유 지 관 리 및 여 러 테 이블 트 랜 잭 션 처 리 가 어 려 움 ( 단 점 )
+， * 데 이 터 액 세 스 가 보 다 간 편 하 고 수 행 SE 좋 음 ( 장 점 ) ㅇ
+ie “VIEW 활 용 및 SUB-TYPE 구 분 없 는 임 의 집 합 의 가 공 용 이 ( 장 점 ) Vere > . ]
+갈 ㆍ 특 정 508-1\?6 의 제 약 사 항 적 용 불 가 ( 단 점 ) 。 -
+* 테 이 블 의 컬 럼 수 , 블 럭 수 , 인 덱 스 크 기 증 가 ( 단 점 )
+ㆍ 다 음 과 같 은 조 건 에 서 유리
+아 크 ( 싸 0) | 전 체 데 이 터 처 리 가 빈 번 aCe . 。 배 es |
+형 태 AS | - SUB-TYPE 처 리 는 독 립 적 으 로 발 생 빼 ! 」 mi |
+~_SUB-TYPE 컬 럼 수 가 많 고 트 랜 잭 션 이 = SUPER-TYPEOIA| 발 생
+|
+논 리 모 델 에 서 AAS 슈 퍼 타 입 과 서 브 타 입 을 물 리 모 델 로 전 환 할 경
+(2) 속 성 - 컬 럼 변 환 우 테 이 블 의 통 합 과 분 리 의 기 준 은 데 이 터 양 과 트 랜 젝 션 패 틴 입 니 다 .
+1. 식 별 자 의 PK 변 환 | | - 데 이 터 양 이 소 량 일 Ae 성 능 에 영 향 을 미 치 지 않 기 때 문에 데 이 티
+
+- PK 일 반 적 인 기 준 ( 개 수 / 타 입 / 부 모 식 별 자 순 서 ) 및
+
+대상 추 출
+
+— PK 제 약 사 항 , 인 조 식 별 자 도 입 에 대 한 검 토
+
+2. 일 반 속 성 변 환
+- 컬 럼 의 명 칭 은 가 능 한 표 준 화 된 약 어 사 용
+
+- SQL 예 약 어 (8656『460 Word) AIS 피 함
+- 데 이 터 타 입 ( 문 자 , 숫 자 , 날 짜 S) 및 길 이 결 정
+
+.
+
+처 리 의 FASS 고 려 하 여 1:1 관 계 를 유 지 하 는 것 이 바 람 직 합 니 다 .
+
+시 스 템 을 운 영 하 는 중 에 도 데 이 터 양 이 증 가 하 지 않 는 다면 트 랜 잭 션
+패 턴 을 고 려 하 지 않 고 전 체 를 하 나 의 테 이 블 로 S& Ac 좋 은 방 법 입
+니 다 .
+
+데 이 터 양 이 많 고 지 속 적 으 로 증 가 하 는 경 우 트 랜 잭 션 패 턴 별 로 세 가
+지 유 형 중 세 심 한 적 용 이 필 요 합 니 다 .
+
+컬 럼 명 은 가 능 한 BS 것 이 좋 습 니 다 . 짧 은 명 징 은 50 파 싱 Hay 시
+간 을 줄 여 줍 니 다 .
+
+-74-
+
+
+
+===== PAGE 150 =====
+
+
+
+===== PAGE 151 =====
+
+(3) 관 계 변 환
+
+1. 1 : 1 관 계 의 컬 럼 전 환
+
+- Mandatory 반 대 쪽 에 있 는 테 이 블 의 PKS MandatoryS
+테 이 블 의 타 < 로
+
+2. 1 : 1 관 계 의 컬 럼 전 환
+
+- 1(000) 에 있 는 PKS M(Many)2] 타 ( 로
+
+- FK 컬 럼 명 칭 은 가 능 한 관 계 명 칭 ( 역 할 명 ) 반 영
+
+- 1 : 0 순 환 관 계 인 SS, 해 당 테 이블 내 에 FK 컬 럼 추 가
+이 때 , FK= 결 코 NOT NULLO| 될 4 없 음
+
+3. 배 타 관 계 의 컬 럼 전 환
+
+방 법 . us
+
+- 엔 터 티 를 테 이 블 로 변 환 한 사 례 는 다 음 과 같 습 니 다 .
+
+* 각 각 의 관 계 를 관 계 컬 럼 으 로 생 성
+
+* 실 제 FK 제 약 조 건 생 성 짜끓권쁘
+타 분 리 * 각 각 의 키 AAS Optional
+* 추 가 적 인 MA 제 약 조 건 필 요
+
+* 각 각 의 관 계 를 하 나 의 관 계 컬 럼 으 로 생 성
+FK 결 합 | * 실 제 FK 제 약 조 건 생 성 불 가 ( 단 점 )
+* 각 각 의 관 계 를 선 택 적 으 로 구 분 하 는 추 가 컬 럼 필 요
+
+테 이블 : MBOARD
+Bae MB ID | CPU 1600 SPEED]
+키 형 태 PK
+Null/Unique|__NN,U NN
+견 본 5011 | 5860× 70
+데 이 터 5032 | 3865× 20
+5058 | 486Dx 30
+5077 ㅣ 58605 80
+테 이블 : PC
+컬 럼 명 ㅣ ?<10| tee | MeM| MB ID
+키 형 태 PK FK
+Null/Unique | NN,U1|_NN NN,U2
+견 본 3001 | 4016| 16 | 5011
+데 이 터 | 3023 | Desk ㅣ 8 | 5032
+3075 | Desk | 8 | 5058
+3091 | NOTE | 32 ㅣ 5077
+타 분 리 사 례 테 이블 : &
+컬 럼 명 AID | col1|BID| cD
+a,;8 키 형 태 PK FK | FK
+‘BB Null/Unique |_NN,U.
+견 본 2234 | 4 | 816
+데 이 터 | 3248 ㅣ 2 632
+콜 테 이블 : ㅅ
+|_ 컬 럼 명 ㅣ ㅅ 10 | COL [861! 미 ㅠ 66
+목 8 키 형 태 ㅣ pK FK
+“B Null/Unique | NN,U NN |_NN
+견 본 2234 | 4 |816 ㅣ 8
+데 이 터 ㅣ 3248 ㅣ 2 | ㅇ 32| ㄷ
+
+~75=
+
+
+
+===== PAGE 152 =====
+
+
+
+===== PAGE 153 =====
+
+3) 반 정 규 화 -
+- 시 스 템 의 SS 향 상 과 개 발 / 운 영 의 단 순 화 기\
+- 테 이블 통 합 / 분 리 , 속 성 중 복 , 속 성 추 가 , 관 계 ses
+- 데 이 터 무 결 성 유 지 방 안 필 요
+
+(1) Hola 분 할 니
+- 하 나 의 테 이 블 을 수 직 또 는 수평 분 할 ( 파 티 셔 닝 )
+
+테 이 블 , 속 성 , 관 계 를 반 정 규 화 의 대 상 으 로 삼 을 수 있 으 며 , 반 드 시 테
+이 블 과 속 성 , 관 계 를 중 복 으 로 가 져 가 는 방 법 만 이 반 정 규 화 가 아 니 라
+테 이 블 , 속 성 , 관 계 를 추 가 , 분 할 , 또 는 제 거 할 수 도 있 습 니 다 .
+
+테 이블 추 가 에 는 집 계 테 이 블 , 이 력 관 리 용 테 이 블 , 인 덱 싱 테 이 블 , 진
+행 테 이 블 , 부 분 통 합 테 이블 등이 있 습 니 다 .
+
+데 이 터 베 이 스 구 축과 운 영 시 가 장 중 요 한 것 은 데 이 터 정 합 성 입 니 다 .
+정 합 성이 유 지 되 지 않 으 면 서 성 능 을 논 할 수 는 없 는 것 입 니 다 .
+
+데 이 터 베 이 스 구 축과 운 영 Al DAS 중 요 도 순 서는 1) 정 합 성 , 2) 성 능 ,
+3) 관 리 용 이 성 , 4) 개 발 편 이성 입 니 다 .
+
+- 컬 럼 의 사 용 빈 도 의 차 이 가 Be aS 니 ”
+- 각 각 의 사 용 자 가 각 기 특 정 한 부 분 만 지 속 적 으 로 사 용 할 때 .
+
+1. 수평 #2 (Horizontal Partitioning) | -
+- 레 코 드 를 기 준 으 로 테 이블 분 할
+
+테 이블 분 할 고 려 시 주 의 사 항 은 다 음 과 같 습 니 다 .
+액 세 스 빈 도나 처 리 할 데 이 터 량이 적 은 경 우 는 분 할 이 불 필 요 합 니 다 .
+
+상 황 에 Chet SUPER-TYPES 모 두 내 려 508-7\/06 별 로 분 할 하 거 나
+SUPER-TYPE 만 을 따 로 테 이블 WAS 수 도 있 습 니 다 .
+
+분 할 된 테 이 블 은 오 히 려 수 행 속 도 를 나 쁘 게 하 기 도 합 니 다 .
+
+데 이 터 프 로 세 싱 관 점 이 아 니 라 검 색 에 초 점 을 맞 추 어 결 정 해 야 합 니
+다 .
+
+- 레 코드 수 가 지 나 치 게 많 고 레 코드 중 특 정 범 위 틀 주 로 |
+액 세 스 하 는 경 우 고 려
+- 테 이블 파 티 션 (83096, List, Hash, Composite)
+
+2. 수 직 분 할 (/6 다 1681 Partitioning)
+
+- 컬 럼 을 기 준 으 로 테 이블 분 할
+
+- 테 이 블 에 컬 럼 수 가 많 은 aS 고 려
+
+- 조 회 성 컬 럼과 갱 신성 컬 럼 으 로 나 누 는 경 우
+- 보 안성 컬 럼 , S+4(LOB) 컬 럼 분 할 고 려
+
+테 이블 : 직 원 상 세
+ae 번 호 성 별 부 서 번 호
+1001
+1002
+1003
+1004
+
+2 pl 12 jor
+Ino 1895 fo fo
+
+~76-
+
+
+
+===== PAGE 154 =====
+
+
+
+===== PAGE 155 =====
+
+(2) 중 복 테 이블 | - 정 규 화 에 충 실 하 면 S44, 활 용 성은 향 상 되 나 다 음 괴
+
+= 문 제 가 발 생 하 는 경 우 반 정 규 화 를 고 려 할 수 있 습 니 다 .
+- 대 량 의 데 이 터 를 대 상 으 로 통 계 정 보 추 출 을 위 한 통 계 = 7
+
+이블 또 는 중 복 테 이블 생 성 - 많 은 범 위 를 자 주 처 리 해 야 하 는 경 우
+le - SB 범 위 의 데 이 터 만 자 주 처 리 되 는 경 우
+| - 처 리 범 위 를 줄 이 지 않 고 는 수 행 속 도 를 개 선 할 수 없 는 경 우
+
+1. 집 계 ( 통 계 ) 테 이블 추 가 - 요 약 자 료 만 주 로 요 구 되 는 경 우
+
+- 단 일 테 이블 GROUP BY - 이 와 같 은 상 황 이 존 재 한 다면 추 가 된 테 이 블 의 처 리 를 위 한 오 버 헤 드
+
+- 여 러 테 이 블 조 인 GROUP BY 문무 벨 위 ala $e 클 리 스 터 을 bed ae 러 이다
+우선 검 토 해 야 합 니 다 .
+
+2. 진 행 테 이블 추 가 |
+
+- 여 러 테 이블 조 인이 빈 번 하 며 처 리 범 위 도 넓 은 경 우 |
+- MM 관 계 가 포 함 된 처 리 의 과 정 을 추 적 , 관 리 하 는 경 우 |
+
+(3) 중 복 컬 럼 - SS 칼 럼 을 이 용 하 면 손 쉽 게 HA See 개 선 할 수 있 으 나 지 나 진
+. SESE 반 드 시 데 이 터 일 관 성 OF 발 생 의 개 연 성 증 가 및 데 이 터
+- 빈 번 한 조 인 발 생 하 는 컬 럼 처 리 오 버 헤 드 증 가 라 는 반 대 급 부 가 있 다 는 것 을 염 두 에 두 고 반 정 규
+- 액 . 주 는 산 화 를 수 행 해 야 합 니 다 .
+SUIS 조 건 으 로 자 주 사 용 되 는 컬 럼 ( 분 산 ) ~ JOIN, SUB-QUERY 액 세 스 경 로 의 AAS 방 안 을 보 다 철 저 히 강 구 해
+- 접근 경 로 단 축 을 위 한 상 위 테 이블 컬 럼 | | 야 합 니 다 .
+
+- 집 계 컬 럼 , 계 산 컬 럼
+
+-77-
+
+
+
+===== PAGE 156 =====
+
+
+
+===== PAGE 157 =====
+
+
+
+===== PAGE 158 =====
+
+jo: %-&
+
+acu
+
+ae 5a eh
+Sens ye Bylyak
+
+OS
+
+Wert Rite
+|AHaRely 69202
+

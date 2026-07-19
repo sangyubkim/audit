@@ -1,0 +1,14 @@
+{
+  "source": "기본강의 교재\\2026_시스템구조1(1).pdf",
+  "method": "tesseract_cli_kor+eng_pdf+txt",
+  "pages_total": 144,
+  "pages_ocrd": 144,
+  "success": true,
+  "notes": "DPI=160, errors=0, pdf_text_layer_ok=True, pdf_only=False",
+  "txt": "기본강의 교재\\ocr\\2026_시스템구조1(1).txt",
+  "searchable_pdf": "기본강의 교재\\ocr\\2026_시스템구조1(1)_searchable.pdf",
+  "elapsed_sec": 1026.5,
+  "finished_at": "2026-07-18T19:30:20.462702+00:00",
+  "hangul_chars": 39710,
+  "page_errors": []
+}

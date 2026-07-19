@@ -1,0 +1,86 @@
+[
+  {
+    "source": "기본강의 교재\\2026_감리(1).pdf",
+    "method": "pymupdf_text_extract",
+    "pages_total": 154,
+    "pages_ocrd": 154,
+    "success": true,
+    "notes": "Native text extract. emptyish_pages=1/154",
+    "txt": "기본강의 교재\\ocr\\2026_감리(1).txt",
+    "searchable_pdf": "기본강의 교재\\ocr\\2026_감리(1)_searchable.pdf",
+    "elapsed_sec": 1.6,
+    "finished_at": "2026-07-18T15:43:44.897738+00:00"
+  },
+  {
+    "source": "기본강의 교재\\2026_감리(2).pdf",
+    "method": "pymupdf_text_extract",
+    "pages_total": 144,
+    "pages_ocrd": 144,
+    "success": true,
+    "notes": "Native text extract. emptyish_pages=1/144",
+    "txt": "기본강의 교재\\ocr\\2026_감리(2).txt",
+    "searchable_pdf": "기본강의 교재\\ocr\\2026_감리(2)_searchable.pdf",
+    "elapsed_sec": 1.4,
+    "finished_at": "2026-07-18T15:43:46.283602+00:00"
+  },
+  {
+    "source": "기출문제\\2025년 감리기출문제1.pdf",
+    "method": "pymupdf_text_extract",
+    "pages_total": 142,
+    "pages_ocrd": 142,
+    "success": true,
+    "notes": "Native text extract. emptyish_pages=1/142",
+    "txt": "기출문제\\ocr\\2025년 감리기출문제1.txt",
+    "searchable_pdf": "기출문제\\ocr\\2025년 감리기출문제1_searchable.pdf",
+    "elapsed_sec": 1.2,
+    "finished_at": "2026-07-18T15:43:47.440240+00:00"
+  },
+  {
+    "source": "기출문제\\2025년 감리기출문제2.pdf",
+    "method": "pymupdf_text_extract",
+    "pages_total": 114,
+    "pages_ocrd": 114,
+    "success": true,
+    "notes": "Native text extract. emptyish_pages=2/114",
+    "txt": "기출문제\\ocr\\2025년 감리기출문제2.txt",
+    "searchable_pdf": "기출문제\\ocr\\2025년 감리기출문제2_searchable.pdf",
+    "elapsed_sec": 1.0,
+    "finished_at": "2026-07-18T15:43:48.400246+00:00"
+  },
+  {
+    "source": "기출문제\\2025년 감리사 자격검정 필기시험 문제-A형(답제거).pdf",
+    "method": "pymupdf_text_extract",
+    "pages_total": 22,
+    "pages_ocrd": 22,
+    "success": true,
+    "notes": "Native text extract. emptyish_pages=0/22",
+    "txt": "기출문제\\ocr\\2025년 감리사 자격검정 필기시험 문제-A형(답제거).txt",
+    "searchable_pdf": "기출문제\\ocr\\2025년 감리사 자격검정 필기시험 문제-A형(답제거)_searchable.pdf",
+    "elapsed_sec": 0.4,
+    "finished_at": "2026-07-18T15:43:48.827131+00:00"
+  },
+  {
+    "source": "기출문제\\2024년(제25회) 감리사 자격검정 필기시험 문제-A형 (1).pdf",
+    "method": "pymupdf_text_extract",
+    "pages_total": 21,
+    "pages_ocrd": 21,
+    "success": true,
+    "notes": "Native text extract. emptyish_pages=0/21",
+    "txt": "기출문제\\ocr\\2024년(제25회) 감리사 자격검정 필기시험 문제-A형 (1).txt",
+    "searchable_pdf": "기출문제\\ocr\\2024년(제25회) 감리사 자격검정 필기시험 문제-A형 (1)_searchable.pdf",
+    "elapsed_sec": 0.2,
+    "finished_at": "2026-07-18T15:43:49.010247+00:00"
+  },
+  {
+    "source": "기출문제\\2023년(제23회) 정보시스템 감리사 필기시험 문제지.pdf",
+    "method": "pymupdf_text_extract",
+    "pages_total": 22,
+    "pages_ocrd": 22,
+    "success": true,
+    "notes": "Native text extract. emptyish_pages=0/22",
+    "txt": "기출문제\\ocr\\2023년(제23회) 정보시스템 감리사 필기시험 문제지.txt",
+    "searchable_pdf": "기출문제\\ocr\\2023년(제23회) 정보시스템 감리사 필기시험 문제지_searchable.pdf",
+    "elapsed_sec": 0.1,
+    "finished_at": "2026-07-18T15:43:49.143519+00:00"
+  }
+]

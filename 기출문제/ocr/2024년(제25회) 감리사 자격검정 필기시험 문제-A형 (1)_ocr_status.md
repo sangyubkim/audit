@@ -1,0 +1,1 @@
+# OCR Status: 2024년(제25회) 감리사 자격검정 필기시험 문제-A형 (1).pdf\n\n- method: pymupdf_text_extract_quality_ok\n- pages: 21\n- success: True\n- notes: hangul_in_5k=3037\n

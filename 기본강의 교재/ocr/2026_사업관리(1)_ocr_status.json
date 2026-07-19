@@ -1,0 +1,14 @@
+{
+  "source": "기본강의 교재\\2026_사업관리(1).pdf",
+  "method": "tesseract_cli_kor+eng_pdf+txt",
+  "pages_total": 174,
+  "pages_ocrd": 174,
+  "success": true,
+  "notes": "DPI=160, errors=0, pdf_text_layer_ok=True, pdf_only=False",
+  "txt": "기본강의 교재\\ocr\\2026_사업관리(1).txt",
+  "searchable_pdf": "기본강의 교재\\ocr\\2026_사업관리(1)_searchable.pdf",
+  "elapsed_sec": 1020.7,
+  "finished_at": "2026-07-18T18:32:46.663437+00:00",
+  "hangul_chars": 50218,
+  "page_errors": []
+}

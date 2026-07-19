@@ -1,0 +1,13 @@
+{
+  "source": "기출문제\\2016년(제17회) 정보시스템 감리사 필기시험 문제 및 답안.pdf",
+  "method": "pymupdf_text_extract_quality_ok",
+  "pages_total": 27,
+  "pages_ocrd": 27,
+  "success": true,
+  "notes": "Native text layer OK; searchable PDF = original copy.",
+  "txt": "기출문제\\ocr\\2016년(제17회) 정보시스템 감리사 필기시험 문제 및 답안.txt",
+  "searchable_pdf": "기출문제\\ocr\\2016년(제17회) 정보시스템 감리사 필기시험 문제 및 답안_searchable.pdf",
+  "elapsed_sec": 0.2,
+  "finished_at": "2026-07-18T17:13:01.224981+00:00",
+  "hangul_chars": 16305
+}

@@ -1,0 +1,11 @@
+{
+  "source": "기출문제\\2025년 감리사 자격검정 필기시험 문제-A형(답제거).pdf",
+  "method": "pymupdf_text_extract_quality_ok",
+  "pages_total": 22,
+  "pages_ocrd": 22,
+  "success": true,
+  "notes": "hangul_in_5k=3590",
+  "txt": "기출문제\\ocr\\2025년 감리사 자격검정 필기시험 문제-A형(답제거).txt",
+  "searchable_pdf": null,
+  "hangul_chars": 15334
+}

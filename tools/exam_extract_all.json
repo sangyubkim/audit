@@ -1,0 +1,110 @@
+[
+  {
+    "source": "기출문제\\2016년(제17회) 정보시스템 감리사 필기시험 문제 및 답안.pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 27,
+    "pages_ocrd": 27,
+    "success": true,
+    "notes": "hangul_in_5k=2863",
+    "txt": "기출문제\\ocr\\2016년(제17회) 정보시스템 감리사 필기시험 문제 및 답안.txt",
+    "searchable_pdf": null
+  },
+  {
+    "source": "기출문제\\2017년(제18회) 정보시스템 감리사 필기시험 문제.pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 23,
+    "pages_ocrd": 23,
+    "success": true,
+    "notes": "hangul_in_5k=2772",
+    "txt": "기출문제\\ocr\\2017년(제18회) 정보시스템 감리사 필기시험 문제.txt",
+    "searchable_pdf": null
+  },
+  {
+    "source": "기출문제\\2018년(제19회)정보시스템 감리사 필기시험 문제.pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 22,
+    "pages_ocrd": 22,
+    "success": true,
+    "notes": "hangul_in_5k=2566",
+    "txt": "기출문제\\ocr\\2018년(제19회)정보시스템 감리사 필기시험 문제.txt",
+    "searchable_pdf": null
+  },
+  {
+    "source": "기출문제\\2019년(제20회)정보시스템 감리사 필기시험 문제.pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 23,
+    "pages_ocrd": 23,
+    "success": true,
+    "notes": "hangul_in_5k=2503",
+    "txt": "기출문제\\ocr\\2019년(제20회)정보시스템 감리사 필기시험 문제.txt",
+    "searchable_pdf": null
+  },
+  {
+    "source": "기출문제\\2020년(제21회) 정보시스템 감리사 필기시험 문제.pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 23,
+    "pages_ocrd": 23,
+    "success": true,
+    "notes": "hangul_in_5k=2912",
+    "txt": "기출문제\\ocr\\2020년(제21회) 정보시스템 감리사 필기시험 문제.txt",
+    "searchable_pdf": null
+  },
+  {
+    "source": "기출문제\\2021년(제22회) 정보시스템 감리사 필기시험 문제.pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 25,
+    "pages_ocrd": 25,
+    "success": true,
+    "notes": "hangul_in_5k=2614",
+    "txt": "기출문제\\ocr\\2021년(제22회) 정보시스템 감리사 필기시험 문제.txt",
+    "searchable_pdf": null
+  },
+  {
+    "source": "기출문제\\2022년(제23회) 정보시스템 감리사 필기시험 문제지.pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 24,
+    "pages_ocrd": 24,
+    "success": true,
+    "notes": "hangul_in_5k=2571",
+    "txt": "기출문제\\ocr\\2022년(제23회) 정보시스템 감리사 필기시험 문제지.txt",
+    "searchable_pdf": null
+  },
+  {
+    "source": "기출문제\\2023년(제23회) 정보시스템 감리사 필기시험 문제지.pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 22,
+    "pages_ocrd": 22,
+    "success": true,
+    "notes": "hangul_in_5k=2518",
+    "txt": "기출문제\\ocr\\2023년(제23회) 정보시스템 감리사 필기시험 문제지.txt",
+    "searchable_pdf": null
+  },
+  {
+    "source": "기출문제\\2024년(제25회) 감리사 자격검정 필기시험 문제-A형 (1).pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 21,
+    "pages_ocrd": 21,
+    "success": true,
+    "notes": "hangul_in_5k=3037",
+    "txt": "기출문제\\ocr\\2024년(제25회) 감리사 자격검정 필기시험 문제-A형 (1).txt",
+    "searchable_pdf": null
+  },
+  {
+    "file": "2025년 감리기출문제1.pdf",
+    "skipped": "large_scan"
+  },
+  {
+    "file": "2025년 감리기출문제2.pdf",
+    "skipped": "large_scan"
+  },
+  {
+    "source": "기출문제\\2025년 감리사 자격검정 필기시험 문제-A형(답제거).pdf",
+    "method": "pymupdf_text_extract_quality_ok",
+    "pages_total": 22,
+    "pages_ocrd": 22,
+    "success": true,
+    "notes": "hangul_in_5k=3590",
+    "txt": "기출문제\\ocr\\2025년 감리사 자격검정 필기시험 문제-A형(답제거).txt",
+    "searchable_pdf": null
+  }
+]
